@@ -7,42 +7,21 @@ namespace StripeSDK\Requests\V1\Invoices\Post\PaymentSettings\PaymentMethodOptio
 final class OptionsUpiRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsUpiRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\OptionsUpiRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'amount' => [
-                            'kind' => 'integer',
-                        ],
-                        'amount_type' => [
-                            'kind' => 'string',
-                            'enum' => [
-                                'fixed',
-                                'maximum',
-                            ],
-                        ],
-                        'description' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 20,
-                            ],
-                        ],
-                        'end_date' => [
-                            'kind' => 'integer',
-                        ],
-                    ],
+            'json' => [
+                'object',
+            ],
+        ],
+        [
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
                 ],
             ],
         ],
-        [
-            'kind' => 'string',
-            'enum' => [
-                '',
-            ],
-        ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

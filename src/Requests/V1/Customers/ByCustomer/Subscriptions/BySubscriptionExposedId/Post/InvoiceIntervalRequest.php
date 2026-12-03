@@ -7,33 +7,32 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptio
 final class InvoiceIntervalRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\InvoiceIntervalRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\InvoiceIntervalRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'interval' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'day',
-                        'month',
-                        'week',
-                        'year',
-                    ],
-                ],
-                'interval_count' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'interval',
             ],
+            'enum' => [
+                'interval' => [
+                    'day',
+                    'month',
+                    'week',
+                    'year',
+                ],
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

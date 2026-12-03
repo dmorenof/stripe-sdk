@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\Payt
 final class OptionsAmountRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['int', \StripeSDK\Enums\AmountVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

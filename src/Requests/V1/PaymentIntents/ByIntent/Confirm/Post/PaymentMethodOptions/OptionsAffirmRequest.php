@@ -7,37 +7,30 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 final class OptionsAffirmRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsAffirmRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\OptionsAffirmRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'capture_method' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'manual',
-                    ],
-                ],
-                'preferred_locale' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 30,
-                    ],
+                    '',
+                    'manual',
                 ],
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'none',
-                    ],
+                    'none',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

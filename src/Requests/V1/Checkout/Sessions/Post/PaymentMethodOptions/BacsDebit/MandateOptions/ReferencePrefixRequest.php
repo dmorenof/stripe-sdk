@@ -7,19 +7,24 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\Bacs
 final class ReferencePrefixRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\PrefixVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 12,
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

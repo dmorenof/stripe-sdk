@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 final class DetailsEmailRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\DetailsEmailRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

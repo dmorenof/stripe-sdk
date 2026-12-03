@@ -7,19 +7,22 @@ namespace StripeSDK\Requests\V1\Products\Post\DefaultPriceData\CurrencyOptionsVa
 final class UpToRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\UpToRequest5Variant1\Request5Variant1Enum::class, 'int'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
-            'enum' => [
-                'inf',
+            'json' => [
+                'string',
             ],
             'rules' => [
                 'maxLength' => 5000,
+                'enum' => [
+                    'inf',
+                ],
             ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

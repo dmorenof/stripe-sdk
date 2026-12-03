@@ -7,27 +7,24 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptio
 final class TransferDataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DataVariant1Request::class, \StripeSDK\Enums\DataVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'amount_percent' => [
-                    'kind' => 'number',
-                ],
-                'destination' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'destination',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

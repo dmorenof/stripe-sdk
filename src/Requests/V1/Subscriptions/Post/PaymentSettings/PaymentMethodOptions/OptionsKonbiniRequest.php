@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post\PaymentSettings\PaymentMethod
 final class OptionsKonbiniRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsKonbiniRequest8Variant1\Request8Variant1Request::class, \StripeSDK\Enums\OptionsKonbiniRequest8Variant2\Request8Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
+            'json' => [
+                'object',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

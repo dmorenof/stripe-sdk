@@ -7,19 +7,24 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequest2Variant1\VisaCompellingEvid
 final class AccountIdRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\AccountIdRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

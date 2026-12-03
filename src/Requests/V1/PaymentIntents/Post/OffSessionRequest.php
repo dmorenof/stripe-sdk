@@ -7,20 +7,23 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post;
 final class OffSessionRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['bool', \StripeSDK\Enums\SessionVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'boolean',
+            'json' => [
+                'boolean',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                'one_off',
-                'recurring',
+            'json' => [
+                'string',
             ],
             'rules' => [
                 'maxLength' => 5000,
+                'enum' => [
+                    'one_off',
+                    'recurring',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

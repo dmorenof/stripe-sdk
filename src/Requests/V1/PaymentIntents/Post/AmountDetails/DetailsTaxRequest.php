@@ -7,24 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\AmountDetails;
 final class DetailsTaxRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\TaxVariant1Request::class, \StripeSDK\Enums\TaxVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'total_tax_amount' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'total_tax_amount',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

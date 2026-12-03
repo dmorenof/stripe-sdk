@@ -7,34 +7,33 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOption
 final class OptionsCashappRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsCashappRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\OptionsCashappRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'capture_method' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'manual',
-                    ],
+                    '',
+                    'manual',
                 ],
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                        'on_session',
-                    ],
+                    '',
+                    'none',
+                    'off_session',
+                    'on_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

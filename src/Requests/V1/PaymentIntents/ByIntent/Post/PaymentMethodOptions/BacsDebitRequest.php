@@ -7,55 +7,29 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOption
 final class BacsDebitRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BacsDebitRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\BacsDebitRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'reference_prefix' => [
-                            'kind' => 'anyOf',
-                            'branches' => [
-                                [
-                                    'kind' => 'string',
-                                    'rules' => [
-                                        'maxLength' => 12,
-                                    ],
-                                ],
-                                [
-                                    'kind' => 'string',
-                                    'enum' => [
-                                        '',
-                                    ],
-                                ],
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                        'on_session',
-                    ],
-                ],
-                'target_date' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
+                    '',
+                    'none',
+                    'off_session',
+                    'on_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

@@ -7,27 +7,16 @@ namespace StripeSDK\DTOs\V1\Issuing\Disputes\Get\Query;
 final class QueryCreatedDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\DTO24Variant1DTO::class, 'int'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'gt' => [
-                    'kind' => 'integer',
-                ],
-                'gte' => [
-                    'kind' => 'integer',
-                ],
-                'lt' => [
-                    'kind' => 'integer',
-                ],
-                'lte' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

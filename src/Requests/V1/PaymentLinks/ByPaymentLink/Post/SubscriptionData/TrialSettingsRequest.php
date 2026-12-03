@@ -7,37 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\SubscriptionData
 final class TrialSettingsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\SettingsVariant1Request::class, \StripeSDK\Enums\SettingsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'end_behavior' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'missing_payment_method' => [
-                            'kind' => 'string',
-                            'enum' => [
-                                'cancel',
-                                'create_invoice',
-                                'pause',
-                            ],
-                        ],
-                    ],
-                    'required' => [
-                        'missing_payment_method',
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'end_behavior',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

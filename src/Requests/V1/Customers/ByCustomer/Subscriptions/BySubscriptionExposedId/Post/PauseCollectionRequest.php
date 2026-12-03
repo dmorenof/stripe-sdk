@@ -7,32 +7,31 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptio
 final class PauseCollectionRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CollectionVariant1Request::class, \StripeSDK\Enums\CollectionVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'behavior' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'keep_as_draft',
-                        'mark_uncollectible',
-                        'void',
-                    ],
-                ],
-                'resumes_at' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'behavior',
             ],
+            'enum' => [
+                'behavior' => [
+                    'keep_as_draft',
+                    'mark_uncollectible',
+                    'void',
+                ],
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

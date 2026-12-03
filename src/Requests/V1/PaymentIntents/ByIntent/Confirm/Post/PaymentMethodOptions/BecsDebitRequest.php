@@ -7,33 +7,29 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 final class BecsDebitRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BecsDebitRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\BecsDebitRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                        'on_session',
-                    ],
-                ],
-                'target_date' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
+                    '',
+                    'none',
+                    'off_session',
+                    'on_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

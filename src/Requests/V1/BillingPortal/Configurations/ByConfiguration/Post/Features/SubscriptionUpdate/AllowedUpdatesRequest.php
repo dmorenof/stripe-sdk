@@ -7,24 +7,33 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
 final class AllowedUpdatesRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\Request4Variant1Collection::class, \StripeSDK\Enums\AllowedUpdatesRequest4Variant2\Request4Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'string',
-                'enum' => [
-                    'price',
-                    'promotion_code',
-                    'quantity',
+                'json' => [
+                    'string',
+                ],
+                'rules' => [
+                    'enum' => [
+                        'price',
+                        'promotion_code',
+                        'quantity',
+                    ],
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

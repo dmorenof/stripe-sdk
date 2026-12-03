@@ -7,32 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
 final class ByPaymentLinkRestrictionsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ByPaymentLinkRestrictionsRequestVariant1\RestrictionsVariant1Request::class, \StripeSDK\Enums\ByPaymentLinkRestrictionsRequestVariant2\RestrictionsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'completed_sessions' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'limit' => [
-                            'kind' => 'integer',
-                        ],
-                    ],
-                    'required' => [
-                        'limit',
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'completed_sessions',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

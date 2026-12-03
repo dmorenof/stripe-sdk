@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\Charges\Post;
 final class ChargesMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ChargesMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\ChargesMetadataRequestVariant2\MetadataVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

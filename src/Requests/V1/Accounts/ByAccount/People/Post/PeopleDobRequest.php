@@ -7,19 +7,10 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post;
 final class PeopleDobRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\PeopleDobRequestVariant1\DobVariant1Request::class, \StripeSDK\Enums\PeopleDobRequestVariant2\DobVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'day' => [
-                    'kind' => 'integer',
-                ],
-                'month' => [
-                    'kind' => 'integer',
-                ],
-                'year' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'day',
@@ -28,11 +19,14 @@ final class PeopleDobRequest extends \Dmorenof\SdkRuntime\AnyOf
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

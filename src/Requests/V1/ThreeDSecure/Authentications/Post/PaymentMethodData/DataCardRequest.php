@@ -7,28 +7,10 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\PaymentMethodD
 final class DataCardRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DataCardRequestVariant1\CardVariant1Request::class, \StripeSDK\Requests\DataCardRequestVariant2\CardVariant2Request::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'cvc' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'exp_month' => [
-                    'kind' => 'integer',
-                ],
-                'exp_year' => [
-                    'kind' => 'integer',
-                ],
-                'number' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'exp_month',
@@ -37,19 +19,12 @@ final class DataCardRequest extends \Dmorenof\SdkRuntime\AnyOf
             ],
         ],
         [
-            'kind' => 'object',
-            'properties' => [
-                'token' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'token',
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

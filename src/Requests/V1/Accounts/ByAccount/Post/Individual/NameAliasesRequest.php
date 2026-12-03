@@ -7,22 +7,21 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Individual;
 final class NameAliasesRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\AliasesVariant1Collection::class, \StripeSDK\Enums\NameAliasesRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
-            'items' => [
-                'kind' => 'string',
-                'rules' => [
-                    'maxLength' => 300,
+            'json' => [
+                'array',
+            ],
+        ],
+        [
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
                 ],
             ],
         ],
-        [
-            'kind' => 'string',
-            'enum' => [
-                '',
-            ],
-        ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

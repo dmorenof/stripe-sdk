@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\WebhookEndpoints\Post;
 final class WebhookEndpointsMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\WebhookEndpointsMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\WebhookEndpointsMetadataRequestVariant2\MetadataVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

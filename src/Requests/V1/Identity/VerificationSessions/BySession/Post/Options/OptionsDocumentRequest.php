@@ -7,38 +7,21 @@ namespace StripeSDK\Requests\V1\Identity\VerificationSessions\BySession\Post\Opt
 final class OptionsDocumentRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsDocumentRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\OptionsDocumentRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'allowed_types' => [
-                    'kind' => 'array',
-                    'items' => [
-                        'kind' => 'string',
-                        'enum' => [
-                            'driving_license',
-                            'id_card',
-                            'passport',
-                        ],
-                    ],
-                ],
-                'require_id_number' => [
-                    'kind' => 'boolean',
-                ],
-                'require_live_capture' => [
-                    'kind' => 'boolean',
-                ],
-                'require_matching_selfie' => [
-                    'kind' => 'boolean',
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

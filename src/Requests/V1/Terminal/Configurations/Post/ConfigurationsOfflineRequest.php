@@ -7,24 +7,24 @@ namespace StripeSDK\Requests\V1\Terminal\Configurations\Post;
 final class ConfigurationsOfflineRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OfflineVariant1Request::class, \StripeSDK\Enums\OfflineVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'enabled' => [
-                    'kind' => 'boolean',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'enabled',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

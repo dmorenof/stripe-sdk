@@ -7,19 +7,10 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Individual;
 final class IndividualDobRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\IndividualDobRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\IndividualDobRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'day' => [
-                    'kind' => 'integer',
-                ],
-                'month' => [
-                    'kind' => 'integer',
-                ],
-                'year' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'day',
@@ -28,11 +19,14 @@ final class IndividualDobRequest extends \Dmorenof\SdkRuntime\AnyOf
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

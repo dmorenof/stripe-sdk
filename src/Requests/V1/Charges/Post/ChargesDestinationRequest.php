@@ -7,27 +7,19 @@ namespace StripeSDK\Requests\V1\Charges\Post;
 final class ChargesDestinationRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DestinationVariant1Request::class, 'string'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'account' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'amount' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'account',
             ],
         ],
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

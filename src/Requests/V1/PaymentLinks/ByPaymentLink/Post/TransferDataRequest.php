@@ -7,38 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
 final class TransferDataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\TransferDataRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\TransferDataRequest3Variant2\Request3Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'amount' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'integer',
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
-                'destination' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'destination',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

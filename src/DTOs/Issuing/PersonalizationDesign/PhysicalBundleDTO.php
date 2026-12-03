@@ -7,62 +7,18 @@ namespace StripeSDK\DTOs\Issuing\PersonalizationDesign;
 final class PhysicalBundleDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Issuing\PhysicalBundle::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => 'issuing.physical_bundle',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'issuing.physical_bundle' => [
-            'kind' => 'object',
-            'properties' => [
-                'features' => [
-                    'kind' => 'reference',
-                    'ref' => 'issuing_physical_bundle_features',
-                ],
-                'id' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'livemode' => [
-                    'kind' => 'boolean',
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'object' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'issuing.physical_bundle',
-                    ],
-                ],
-                'status' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'active',
-                        'inactive',
-                        'review',
-                    ],
-                ],
-                'type' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'custom',
-                        'standard',
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'features',
@@ -73,39 +29,19 @@ final class PhysicalBundleDTO extends \Dmorenof\SdkRuntime\AnyOf
                 'status',
                 'type',
             ],
-        ],
-        'issuing_physical_bundle_features' => [
-            'kind' => 'object',
-            'properties' => [
-                'card_logo' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'optional',
-                        'required',
-                        'unsupported',
-                    ],
+            'enum' => [
+                'object' => [
+                    'issuing.physical_bundle',
                 ],
-                'carrier_text' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'optional',
-                        'required',
-                        'unsupported',
-                    ],
+                'status' => [
+                    'active',
+                    'inactive',
+                    'review',
                 ],
-                'second_line' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'optional',
-                        'required',
-                        'unsupported',
-                    ],
+                'type' => [
+                    'custom',
+                    'standard',
                 ],
-            ],
-            'required' => [
-                'card_logo',
-                'carrier_text',
-                'second_line',
             ],
         ],
     ];

@@ -7,38 +7,28 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post\PaymentSettings\PaymentMethod
 final class AcssDebitRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\AcssDebitRequest8Variant1\Request8Variant1Request::class, \StripeSDK\Enums\AcssDebitRequest8Variant2\Request8Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'transaction_type' => [
-                            'kind' => 'string',
-                            'enum' => [
-                                'business',
-                                'personal',
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'verification_method' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'automatic',
-                        'instant',
-                        'microdeposits',
-                    ],
+                    'automatic',
+                    'instant',
+                    'microdeposits',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

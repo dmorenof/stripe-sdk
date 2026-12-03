@@ -7,38 +7,21 @@ namespace StripeSDK\Requests\V1\CreditNotes\Post\LinesItem;
 final class TaxAmountsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\AmountsVariant1Collection::class, \StripeSDK\Enums\AmountsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
-            'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'amount' => [
-                        'kind' => 'integer',
-                    ],
-                    'tax_rate' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
-                    'taxable_amount' => [
-                        'kind' => 'integer',
-                    ],
-                ],
-                'required' => [
-                    'amount',
-                    'tax_rate',
-                    'taxable_amount',
-                ],
+            'json' => [
+                'array',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

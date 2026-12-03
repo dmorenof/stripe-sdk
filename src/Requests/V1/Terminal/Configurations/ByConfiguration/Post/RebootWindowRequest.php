@@ -7,16 +7,10 @@ namespace StripeSDK\Requests\V1\Terminal\Configurations\ByConfiguration\Post;
 final class RebootWindowRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\WindowVariant1Request::class, \StripeSDK\Enums\WindowVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'end_hour' => [
-                    'kind' => 'integer',
-                ],
-                'start_hour' => [
-                    'kind' => 'integer',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'end_hour',
@@ -24,11 +18,14 @@ final class RebootWindowRequest extends \Dmorenof\SdkRuntime\AnyOf
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

@@ -7,27 +7,29 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post\PaymentSettings\PaymentM
 final class OptionsBancontactRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsBancontactRequest4Variant1\Request4Variant1Request::class, \StripeSDK\Enums\OptionsBancontactRequest4Variant2\Request4Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'preferred_language' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'de',
-                        'en',
-                        'fr',
-                        'nl',
-                    ],
+                    'de',
+                    'en',
+                    'fr',
+                    'nl',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }
