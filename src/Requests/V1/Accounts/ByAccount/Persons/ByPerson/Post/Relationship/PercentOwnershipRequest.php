@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Persons\ByPerson\Post\Relatio
 final class PercentOwnershipRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['float', \StripeSDK\Enums\PercentOwnershipRequest6Variant2\Request6Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'number',
+            'json' => [
+                'number',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

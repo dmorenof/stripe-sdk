@@ -7,27 +7,24 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post;
 final class TransferDataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\TransferDataRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\TransferDataRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'amount' => [
-                    'kind' => 'integer',
-                ],
-                'destination' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'destination',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

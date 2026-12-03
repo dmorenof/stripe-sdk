@@ -7,19 +7,24 @@ namespace StripeSDK\Requests\V1\Terminal\Locations\ByLocation\Post;
 final class ConfigurationOverridesRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\OverridesVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 1000,
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

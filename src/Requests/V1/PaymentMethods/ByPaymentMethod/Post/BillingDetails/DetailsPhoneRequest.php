@@ -7,19 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentMethods\ByPaymentMethod\Post\BillingDetai
 final class DetailsPhoneRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\DetailsPhoneRequest6Variant2\Request6Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

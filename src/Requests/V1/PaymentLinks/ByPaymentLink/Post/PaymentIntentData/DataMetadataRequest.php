@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\PaymentIntentDat
 final class DataMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DataMetadataRequest8Variant1Map\Variant1MapRequest::class, \StripeSDK\Enums\DataMetadataRequest8Variant2\Request8Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

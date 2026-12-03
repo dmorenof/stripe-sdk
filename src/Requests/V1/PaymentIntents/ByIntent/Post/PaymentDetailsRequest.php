@@ -7,52 +7,21 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post;
 final class PaymentDetailsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\PaymentDetailsRequestVariant1\DetailsVariant1Request::class, \StripeSDK\Enums\PaymentDetailsRequestVariant2\DetailsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'customer_reference' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
-                'order_reference' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

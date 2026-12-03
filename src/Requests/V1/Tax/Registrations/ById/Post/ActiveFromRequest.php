@@ -7,19 +7,22 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\ById\Post;
 final class ActiveFromRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\ActiveFromRequest2Variant1\Request2Variant1Enum::class, 'int'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
-            'enum' => [
-                'now',
+            'json' => [
+                'string',
             ],
             'rules' => [
                 'maxLength' => 5000,
+                'enum' => [
+                    'now',
+                ],
             ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

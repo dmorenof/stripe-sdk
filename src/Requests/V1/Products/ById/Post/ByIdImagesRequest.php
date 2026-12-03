@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\Products\ById\Post;
 final class ByIdImagesRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\StringCollection::class, \StripeSDK\Enums\ImagesVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
-            'items' => [
-                'kind' => 'string',
+            'json' => [
+                'array',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

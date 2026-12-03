@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\EvidenceCanceledRequest2Variant1;
 final class PolicyProvidedRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['bool', \StripeSDK\Enums\PolicyProvidedRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'boolean',
+            'json' => [
+                'boolean',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\Refunds\ByRefund\Post;
 final class ByRefundMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ByRefundMetadataRequest2Variant1Map\Variant1MapRequest::class, \StripeSDK\Enums\ByRefundMetadataRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

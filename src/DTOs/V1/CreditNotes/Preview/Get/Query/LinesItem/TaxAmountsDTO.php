@@ -7,38 +7,21 @@ namespace StripeSDK\DTOs\V1\CreditNotes\Preview\Get\Query\LinesItem;
 final class TaxAmountsDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\AmountsDTOVariant1Collection::class, \StripeSDK\Enums\AmountsDTOVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
-            'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'amount' => [
-                        'kind' => 'integer',
-                    ],
-                    'tax_rate' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
-                    'taxable_amount' => [
-                        'kind' => 'integer',
-                    ],
-                ],
-                'required' => [
-                    'amount',
-                    'tax_rate',
-                    'taxable_amount',
-                ],
+            'json' => [
+                'array',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

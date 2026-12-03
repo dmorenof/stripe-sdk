@@ -7,24 +7,21 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post\DefaultSet
 final class BillingThresholdsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BillingThresholdsRequest13Variant1\Request13Variant1Request::class, \StripeSDK\Enums\BillingThresholdsRequest13Variant2\Request13Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'amount_gte' => [
-                    'kind' => 'integer',
-                ],
-                'reset_billing_cycle_anchor' => [
-                    'kind' => 'boolean',
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

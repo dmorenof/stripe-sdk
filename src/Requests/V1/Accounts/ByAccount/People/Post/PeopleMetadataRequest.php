@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post;
 final class PeopleMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\PeopleMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\PeopleMetadataRequestVariant2\MetadataVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

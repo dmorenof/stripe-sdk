@@ -7,25 +7,32 @@ namespace StripeSDK\Requests\V1\Quotes\Post\SubscriptionData;
 final class EffectiveDateRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\DateVariant1Enum::class, 'int', \StripeSDK\Enums\DateVariant3Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
-            'enum' => [
-                'current_period_end',
+            'json' => [
+                'string',
             ],
             'rules' => [
                 'maxLength' => 5000,
+                'enum' => [
+                    'current_period_end',
+                ],
             ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

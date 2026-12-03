@@ -7,19 +7,22 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings\Payouts\Schedule;
 final class DelayDaysRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\DaysVariant1Enum::class, 'int'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
-            'enum' => [
-                'minimum',
+            'json' => [
+                'string',
             ],
             'rules' => [
                 'maxLength' => 5000,
+                'enum' => [
+                    'minimum',
+                ],
             ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

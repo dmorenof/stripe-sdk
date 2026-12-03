@@ -7,43 +7,21 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post\PaymentSettings\PaymentM
 final class CustomerBalanceRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CustomerBalanceRequest4Variant1\Request4Variant1Request::class, \StripeSDK\Enums\CustomerBalanceRequest4Variant2\Request4Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'bank_transfer' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'eu_bank_transfer' => [
-                            'kind' => 'object',
-                            'properties' => [
-                                'country' => [
-                                    'kind' => 'string',
-                                    'rules' => [
-                                        'maxLength' => 5000,
-                                    ],
-                                ],
-                            ],
-                            'required' => [
-                                'country',
-                            ],
-                        ],
-                        'type' => [
-                            'kind' => 'string',
-                        ],
-                    ],
-                ],
-                'funding_type' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

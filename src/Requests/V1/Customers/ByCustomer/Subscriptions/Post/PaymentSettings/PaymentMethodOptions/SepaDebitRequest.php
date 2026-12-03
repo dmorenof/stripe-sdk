@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post\PaymentS
 final class SepaDebitRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\SepaDebitRequestVariant1\DebitVariant1Request::class, \StripeSDK\Enums\SepaDebitRequestVariant2\DebitVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
+            'json' => [
+                'object',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

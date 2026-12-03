@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\AsDescribedRequest2Variant1;
 final class ReceivedAtRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['int', \StripeSDK\Enums\ReceivedAtRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

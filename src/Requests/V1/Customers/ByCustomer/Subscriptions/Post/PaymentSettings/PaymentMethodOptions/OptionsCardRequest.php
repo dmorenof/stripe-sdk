@@ -7,68 +7,43 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post\PaymentS
 final class OptionsCardRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsCardRequestVariant1\CardVariant1Request::class, \StripeSDK\Enums\CardVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'amount' => [
-                            'kind' => 'integer',
-                        ],
-                        'amount_type' => [
-                            'kind' => 'string',
-                            'enum' => [
-                                'fixed',
-                                'maximum',
-                            ],
-                        ],
-                        'description' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 200,
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'network' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'amex',
-                        'cartes_bancaires',
-                        'diners',
-                        'discover',
-                        'eftpos_au',
-                        'girocard',
-                        'interac',
-                        'jcb',
-                        'link',
-                        'mastercard',
-                        'unionpay',
-                        'unknown',
-                        'visa',
-                    ],
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
+                    'amex',
+                    'cartes_bancaires',
+                    'diners',
+                    'discover',
+                    'eftpos_au',
+                    'girocard',
+                    'interac',
+                    'jcb',
+                    'link',
+                    'mastercard',
+                    'unionpay',
+                    'unknown',
+                    'visa',
                 ],
                 'request_three_d_secure' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'any',
-                        'automatic',
-                        'challenge',
-                    ],
+                    'any',
+                    'automatic',
+                    'challenge',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

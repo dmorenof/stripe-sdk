@@ -7,31 +7,35 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
 final class EndConditionsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ConditionsVariant1Collection::class, \StripeSDK\Enums\ConditionsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'type' => [
-                        'kind' => 'string',
-                        'enum' => [
-                            'decreasing_item_amount',
-                            'shortening_interval',
-                        ],
-                    ],
+                'json' => [
+                    'object',
                 ],
                 'required' => [
                     'type',
                 ],
+                'enum' => [
+                    'type' => [
+                        'decreasing_item_amount',
+                        'shortening_interval',
+                    ],
+                ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

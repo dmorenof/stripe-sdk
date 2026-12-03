@@ -7,33 +7,32 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 final class OptionsLinkRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\LinkVariant1Request::class, \StripeSDK\Enums\LinkVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'capture_method' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'manual',
-                    ],
+                    '',
+                    'manual',
                 ],
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                    ],
+                    '',
+                    'none',
+                    'off_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

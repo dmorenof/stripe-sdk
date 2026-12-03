@@ -7,26 +7,28 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOption
 final class OptionsAlipayRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsAlipayRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\OptionsAlipayRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                    ],
+                    '',
+                    'none',
+                    'off_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

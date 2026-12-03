@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\OptionsKonbiniRequest6Variant1;
 final class AfterDaysRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['int', \StripeSDK\Enums\AfterDaysRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

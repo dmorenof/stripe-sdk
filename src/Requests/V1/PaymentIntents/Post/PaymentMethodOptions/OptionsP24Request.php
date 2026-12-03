@@ -7,27 +7,26 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 final class OptionsP24Request extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\P24Variant1Request::class, \StripeSDK\Enums\P24Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'none',
-                    ],
-                ],
-                'tos_shown_and_accepted' => [
-                    'kind' => 'boolean',
+                    'none',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

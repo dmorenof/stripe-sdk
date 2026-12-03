@@ -7,24 +7,33 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails;
 final class CancelAtRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['int', \StripeSDK\Enums\CancelAtRequest3Variant2\Request3Variant2Enum::class, \StripeSDK\Enums\Request3Variant3Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'integer',
-        ],
-        [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'integer',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                'max_billed_until',
-                'max_period_end',
-                'min_period_end',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
+            ],
+        ],
+        [
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    'max_billed_until',
+                    'max_period_end',
+                    'min_period_end',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

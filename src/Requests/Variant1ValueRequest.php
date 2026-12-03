@@ -7,38 +7,36 @@ namespace StripeSDK\Requests;
 final class Variant1ValueRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ValueVariant1Collection::class, \StripeSDK\Enums\ValueVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'payout_method' => [
-                        'kind' => 'string',
-                    ],
-                    'transfer_up_to_amount' => [
-                        'kind' => 'integer',
-                    ],
-                    'type' => [
-                        'kind' => 'string',
-                        'enum' => [
-                            'transfer_all',
-                            'transfer_up_to_amount',
-                        ],
-                    ],
+                'json' => [
+                    'object',
                 ],
                 'required' => [
                     'payout_method',
                     'type',
                 ],
+                'enum' => [
+                    'type' => [
+                        'transfer_all',
+                        'transfer_up_to_amount',
+                    ],
+                ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

@@ -7,39 +7,21 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\Items
 final class ItemsItemDiscountsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ItemsItemDiscountsRequest11Variant1Array\Request11Variant1Collection::class, \StripeSDK\Enums\ItemsItemDiscountsRequest11Variant2\Request11Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
-            'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'coupon' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
-                    'discount' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
-                    'promotion_code' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
+            'json' => [
+                'array',
+            ],
+        ],
+        [
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
                 ],
             ],
         ],
-        [
-            'kind' => 'string',
-            'enum' => [
-                '',
-            ],
-        ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

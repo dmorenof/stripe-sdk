@@ -7,25 +7,27 @@ namespace StripeSDK\Requests\V1\Treasury\OutboundTransfers\Post\DestinationPayme
 final class BankAccountRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\Request21Variant1Request::class, \StripeSDK\Enums\BankAccountRequest21Variant2\Request21Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'network' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'ach',
-                        'us_domestic_wire',
-                    ],
+                    'ach',
+                    'us_domestic_wire',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

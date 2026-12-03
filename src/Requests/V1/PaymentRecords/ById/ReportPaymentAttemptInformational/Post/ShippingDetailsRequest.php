@@ -7,68 +7,21 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttemptInformat
 final class ShippingDetailsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ShippingDetailsRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\ShippingDetailsRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'address' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'city' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        'country' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        'line1' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        'line2' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        'postal_code' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                        'state' => [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 5000,
-                            ],
-                        ],
-                    ],
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'phone' => [
-                    'kind' => 'string',
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

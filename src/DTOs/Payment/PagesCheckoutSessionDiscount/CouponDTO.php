@@ -6,107 +6,19 @@ namespace StripeSDK\DTOs\Payment\PagesCheckoutSessionDiscount;
 
 final class CouponDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
-    protected const array TYPES = ['string', \StripeSDK\DTOs\Coupon::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array TYPES = ['string', \StripeSDK\DTOs\Coupon::class, 'null'];
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => 'coupon',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'coupon' => [
-            'kind' => 'object',
-            'properties' => [
-                'amount_off' => [
-                    'kind' => 'integer',
-                    'nullable' => true,
-                ],
-                'applies_to' => [
-                    'kind' => 'reference',
-                    'ref' => 'coupon_applies_to',
-                ],
-                'created' => [
-                    'kind' => 'integer',
-                ],
-                'currency' => [
-                    'kind' => 'string',
-                    'nullable' => true,
-                ],
-                'currency_options' => [
-                    'kind' => 'object',
-                    'additional' => [
-                        'kind' => 'reference',
-                        'ref' => 'coupon_currency_option',
-                    ],
-                ],
-                'duration' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'forever',
-                        'once',
-                        'repeating',
-                    ],
-                ],
-                'duration_in_months' => [
-                    'kind' => 'integer',
-                    'nullable' => true,
-                ],
-                'id' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'livemode' => [
-                    'kind' => 'boolean',
-                ],
-                'max_redemptions' => [
-                    'kind' => 'integer',
-                    'nullable' => true,
-                ],
-                'metadata' => [
-                    'kind' => 'object',
-                    'nullable' => true,
-                    'additional' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 500,
-                        ],
-                    ],
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'nullable' => true,
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'object' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'coupon',
-                    ],
-                ],
-                'percent_off' => [
-                    'kind' => 'number',
-                    'nullable' => true,
-                ],
-                'redeem_by' => [
-                    'kind' => 'integer',
-                    'nullable' => true,
-                ],
-                'times_redeemed' => [
-                    'kind' => 'integer',
-                ],
-                'valid' => [
-                    'kind' => 'boolean',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'created',
@@ -117,33 +29,20 @@ final class CouponDTO extends \Dmorenof\SdkRuntime\AnyOf
                 'times_redeemed',
                 'valid',
             ],
-        ],
-        'coupon_applies_to' => [
-            'kind' => 'object',
-            'properties' => [
-                'products' => [
-                    'kind' => 'array',
-                    'items' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 5000,
-                        ],
-                    ],
+            'enum' => [
+                'duration' => [
+                    'forever',
+                    'once',
+                    'repeating',
+                ],
+                'object' => [
+                    'coupon',
                 ],
             ],
-            'required' => [
-                'products',
-            ],
         ],
-        'coupon_currency_option' => [
-            'kind' => 'object',
-            'properties' => [
-                'amount_off' => [
-                    'kind' => 'integer',
-                ],
-            ],
-            'required' => [
-                'amount_off',
+        [
+            'json' => [
+                'null',
             ],
         ],
     ];

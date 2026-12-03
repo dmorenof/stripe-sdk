@@ -7,37 +7,30 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 final class AfterpayClearpayRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ClearpayVariant1Request::class, \StripeSDK\Enums\ClearpayVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'capture_method' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'manual',
-                    ],
-                ],
-                'reference' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 128,
-                    ],
+                    '',
+                    'manual',
                 ],
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'none',
-                    ],
+                    'none',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

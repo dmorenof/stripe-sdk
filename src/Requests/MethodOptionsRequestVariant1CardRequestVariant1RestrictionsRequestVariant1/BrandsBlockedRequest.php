@@ -7,25 +7,34 @@ namespace StripeSDK\Requests\MethodOptionsRequestVariant1CardRequestVariant1Rest
 final class BrandsBlockedRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\BlockedVariant1Collection::class, \StripeSDK\Enums\BlockedVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'string',
-                'enum' => [
-                    'american_express',
-                    'discover_global_network',
-                    'mastercard',
-                    'visa',
+                'json' => [
+                    'string',
+                ],
+                'rules' => [
+                    'enum' => [
+                        'american_express',
+                        'discover_global_network',
+                        'mastercard',
+                        'visa',
+                    ],
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

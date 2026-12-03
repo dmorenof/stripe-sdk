@@ -7,27 +7,24 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\CustomText;
 final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ShippingAddressRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\ShippingAddressRequest2Variant2\Request2Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'message' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 1200,
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'message',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

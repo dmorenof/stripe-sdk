@@ -7,49 +7,21 @@ namespace StripeSDK\Requests\V1\Issuing\Disputes\Post\Evidence;
 final class EvidenceFraudulentRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\FraudulentVariant1Request::class, \StripeSDK\Enums\FraudulentVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'additional_documentation' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
-                'explanation' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 2500,
-                            ],
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

@@ -7,40 +7,28 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOption
 final class OptionsBlikRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsBlikRequest6Variant1\Request6Variant1Request::class, \StripeSDK\Enums\OptionsBlikRequest6Variant2\Request6Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'code' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'expires_at' => [
-                            'kind' => 'integer',
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'setup_future_usage' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'none',
-                        'off_session',
-                    ],
+                    '',
+                    'none',
+                    'off_session',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

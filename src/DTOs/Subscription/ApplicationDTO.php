@@ -6,85 +6,51 @@ namespace StripeSDK\DTOs\Subscription;
 
 final class ApplicationDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
-    protected const array TYPES = ['string', \StripeSDK\DTOs\Application::class, \StripeSDK\DTOs\Deleted\Application::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array TYPES = ['string', \StripeSDK\DTOs\Application::class, \StripeSDK\DTOs\Deleted\Application::class, 'null'];
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => 'application',
-        ],
-        [
-            'kind' => 'reference',
-            'ref' => 'deleted_application',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'application' => [
-            'kind' => 'object',
-            'properties' => [
-                'id' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'nullable' => true,
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'object' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'application',
-                    ],
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'id',
                 'object',
             ],
-        ],
-        'deleted_application' => [
-            'kind' => 'object',
-            'properties' => [
-                'deleted' => [
-                    'kind' => 'boolean',
-                    'rules' => [
-                        'jsonSchema' => '{"enum":[true]}',
-                    ],
-                ],
-                'id' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'nullable' => true,
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
+            'enum' => [
                 'object' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'application',
-                    ],
+                    'application',
                 ],
+            ],
+        ],
+        [
+            'json' => [
+                'object',
             ],
             'required' => [
                 'deleted',
                 'id',
                 'object',
+            ],
+            'enum' => [
+                'deleted' => [
+                    true,
+                ],
+                'object' => [
+                    'application',
+                ],
+            ],
+        ],
+        [
+            'json' => [
+                'null',
             ],
         ],
     ];

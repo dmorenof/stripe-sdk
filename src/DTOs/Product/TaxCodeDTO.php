@@ -6,51 +6,19 @@ namespace StripeSDK\DTOs\Product;
 
 final class TaxCodeDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
-    protected const array TYPES = ['string', \StripeSDK\DTOs\TaxCode::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array TYPES = ['string', \StripeSDK\DTOs\TaxCode::class, 'null'];
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 5000,
             ],
         ],
         [
-            'kind' => 'reference',
-            'ref' => 'tax_code',
-        ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'tax_code' => [
-            'kind' => 'object',
-            'properties' => [
-                'description' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'id' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'name' => [
-                    'kind' => 'string',
-                    'rules' => [
-                        'maxLength' => 5000,
-                    ],
-                ],
-                'object' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'tax_code',
-                    ],
-                ],
-                'requirements' => [
-                    'kind' => 'reference',
-                    'ref' => 'tax_code_requirements',
-                ],
+            'json' => [
+                'object',
             ],
             'required' => [
                 'description',
@@ -58,20 +26,15 @@ final class TaxCodeDTO extends \Dmorenof\SdkRuntime\AnyOf
                 'name',
                 'object',
             ],
-        ],
-        'tax_code_requirements' => [
-            'kind' => 'object',
-            'properties' => [
-                'performance_location' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        'optional',
-                        'required',
-                    ],
+            'enum' => [
+                'object' => [
+                    'tax_code',
                 ],
             ],
-            'required' => [
-                'performance_location',
+        ],
+        [
+            'json' => [
+                'null',
             ],
         ],
     ];

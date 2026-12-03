@@ -7,29 +7,38 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features\Subsc
 final class ReasonOptionsRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\OptionsVariant1Collection::class, \StripeSDK\Enums\ReasonOptionsRequestVariant2\OptionsVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'string',
-                'enum' => [
-                    'customer_service',
-                    'low_quality',
-                    'missing_features',
-                    'other',
-                    'switched_service',
-                    'too_complex',
-                    'too_expensive',
-                    'unused',
+                'json' => [
+                    'string',
+                ],
+                'rules' => [
+                    'enum' => [
+                        'customer_service',
+                        'low_quality',
+                        'missing_features',
+                        'other',
+                        'switched_service',
+                        'too_complex',
+                        'too_expensive',
+                        'unused',
+                    ],
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

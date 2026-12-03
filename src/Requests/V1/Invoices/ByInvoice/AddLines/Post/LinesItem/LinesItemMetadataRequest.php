@@ -7,19 +7,21 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\AddLines\Post\LinesItem;
 final class LinesItemMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\LinesItemMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\LinesItemMetadataRequestVariant2\MetadataVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'additional' => [
-                'kind' => 'string',
+            'json' => [
+                'object',
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

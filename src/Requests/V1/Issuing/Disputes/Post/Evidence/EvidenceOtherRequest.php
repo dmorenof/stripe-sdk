@@ -7,74 +7,28 @@ namespace StripeSDK\Requests\V1\Issuing\Disputes\Post\Evidence;
 final class EvidenceOtherRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OtherVariant1Request::class, \StripeSDK\Enums\OtherVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'additional_documentation' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
-                'explanation' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 2500,
-                            ],
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
-                'product_description' => [
-                    'kind' => 'anyOf',
-                    'branches' => [
-                        [
-                            'kind' => 'string',
-                            'rules' => [
-                                'maxLength' => 2500,
-                            ],
-                        ],
-                        [
-                            'kind' => 'string',
-                            'enum' => [
-                                '',
-                            ],
-                        ],
-                    ],
-                ],
+            'json' => [
+                'object',
+            ],
+            'enum' => [
                 'product_type' => [
-                    'kind' => 'string',
-                    'enum' => [
-                        '',
-                        'merchandise',
-                        'service',
-                    ],
+                    '',
+                    'merchandise',
+                    'service',
                 ],
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

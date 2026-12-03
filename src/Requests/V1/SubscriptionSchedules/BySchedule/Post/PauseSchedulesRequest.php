@@ -7,167 +7,47 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post;
 final class PauseSchedulesRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\PauseSchedulesRequestVariant1Array\SchedulesVariant1Collection::class, \StripeSDK\Enums\PauseSchedulesRequestVariant2\SchedulesVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'array',
+            'json' => [
+                'array',
+            ],
             'items' => [
-                'kind' => 'object',
-                'properties' => [
-                    'key' => [
-                        'kind' => 'string',
-                        'rules' => [
-                            'maxLength' => 40,
-                        ],
-                    ],
+                'json' => [
+                    'object',
+                ],
+                'deep' => [
                     'pause' => [
-                        'kind' => 'object',
-                        'properties' => [
+                        'json' => [
+                            'object',
+                        ],
+                        'deep' => [
                             'pause_at' => [
-                                'kind' => 'object',
-                                'properties' => [
-                                    'timestamp' => [
-                                        'kind' => 'integer',
-                                    ],
-                                    'type' => [
-                                        'kind' => 'string',
-                                        'enum' => [
-                                            'now',
-                                            'timestamp',
-                                        ],
-                                    ],
+                                'json' => [
+                                    'object',
                                 ],
                                 'required' => [
                                     'type',
                                 ],
+                                'enum' => [
+                                    'type' => [
+                                        'now',
+                                        'timestamp',
+                                    ],
+                                ],
                             ],
                             'settings' => [
-                                'kind' => 'object',
-                                'properties' => [
-                                    'bill_for' => [
-                                        'kind' => 'object',
-                                        'properties' => [
-                                            'outstanding_usage_through' => [
-                                                'kind' => 'object',
-                                                'properties' => [
-                                                    'type' => [
-                                                        'kind' => 'string',
-                                                        'enum' => [
-                                                            'none',
-                                                            'pause_at',
-                                                        ],
-                                                    ],
-                                                ],
-                                            ],
-                                            'unused_time_from' => [
-                                                'kind' => 'object',
-                                                'properties' => [
-                                                    'type' => [
-                                                        'kind' => 'string',
-                                                        'enum' => [
-                                                            'item_current_period_start',
-                                                            'none',
-                                                            'pause_at',
-                                                        ],
-                                                    ],
-                                                ],
-                                            ],
-                                        ],
-                                    ],
+                                'json' => [
+                                    'object',
+                                ],
+                                'enum' => [
                                     'invoicing_behavior' => [
-                                        'kind' => 'string',
-                                        'enum' => [
-                                            'invoice',
-                                            'pending_invoice_item',
-                                        ],
+                                        'invoice',
+                                        'pending_invoice_item',
                                     ],
                                     'type' => [
-                                        'kind' => 'string',
-                                        'enum' => [
-                                            'subscription',
-                                        ],
+                                        'subscription',
                                     ],
-                                ],
-                            ],
-                        ],
-                    ],
-                    'resume' => [
-                        'kind' => 'anyOf',
-                        'branches' => [
-                            [
-                                'kind' => 'object',
-                                'properties' => [
-                                    'resume_at' => [
-                                        'kind' => 'object',
-                                        'properties' => [
-                                            'duration' => [
-                                                'kind' => 'object',
-                                                'properties' => [
-                                                    'interval' => [
-                                                        'kind' => 'string',
-                                                        'enum' => [
-                                                            'day',
-                                                            'month',
-                                                            'week',
-                                                            'year',
-                                                        ],
-                                                    ],
-                                                    'interval_count' => [
-                                                        'kind' => 'integer',
-                                                    ],
-                                                ],
-                                                'required' => [
-                                                    'interval',
-                                                ],
-                                            ],
-                                            'timestamp' => [
-                                                'kind' => 'integer',
-                                            ],
-                                            'type' => [
-                                                'kind' => 'string',
-                                                'enum' => [
-                                                    'duration',
-                                                    'now',
-                                                    'timestamp',
-                                                ],
-                                            ],
-                                        ],
-                                        'required' => [
-                                            'type',
-                                        ],
-                                    ],
-                                    'settings' => [
-                                        'kind' => 'object',
-                                        'properties' => [
-                                            'billing_cycle_anchor' => [
-                                                'kind' => 'string',
-                                                'enum' => [
-                                                    'resume_at',
-                                                    'unchanged',
-                                                ],
-                                            ],
-                                            'payment_behavior' => [
-                                                'kind' => 'string',
-                                                'enum' => [
-                                                    'resume_on_payment_attempt',
-                                                    'resume_on_payment_success',
-                                                ],
-                                            ],
-                                            'proration_behavior' => [
-                                                'kind' => 'string',
-                                                'enum' => [
-                                                    'always_invoice',
-                                                    'create_prorations',
-                                                    'none',
-                                                ],
-                                            ],
-                                        ],
-                                    ],
-                                ],
-                            ],
-                            [
-                                'kind' => 'string',
-                                'enum' => [
-                                    '',
                                 ],
                             ],
                         ],
@@ -176,11 +56,14 @@ final class PauseSchedulesRequest extends \Dmorenof\SdkRuntime\AnyOf
             ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

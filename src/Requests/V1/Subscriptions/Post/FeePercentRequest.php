@@ -7,16 +7,21 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post;
 final class FeePercentRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['float', \StripeSDK\Enums\FeePercentRequest6Variant2\Request6Variant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'number',
+            'json' => [
+                'number',
+            ],
         ],
         [
-            'kind' => 'string',
-            'enum' => [
-                '',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
+                ],
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

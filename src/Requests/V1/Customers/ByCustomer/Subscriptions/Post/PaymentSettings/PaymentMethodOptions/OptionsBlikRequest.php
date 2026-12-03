@@ -7,26 +7,21 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post\PaymentS
 final class OptionsBlikRequest extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BlikVariant1Request::class, \StripeSDK\Enums\BlikVariant2Enum::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'object',
-            'properties' => [
-                'mandate_options' => [
-                    'kind' => 'object',
-                    'properties' => [
-                        'expires_at' => [
-                            'kind' => 'integer',
-                        ],
-                    ],
+            'json' => [
+                'object',
+            ],
+        ],
+        [
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    '',
                 ],
             ],
         ],
-        [
-            'kind' => 'string',
-            'enum' => [
-                '',
-            ],
-        ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }
