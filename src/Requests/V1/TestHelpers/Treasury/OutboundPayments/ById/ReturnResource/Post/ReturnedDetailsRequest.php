@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\OutboundPayments\ById\Retur
  *
  * Optional hash to set the return code.
  */
-final class ReturnedDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReturnedDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\TestHelpers\Treasury\OutboundPayments\ById\ReturnResource\Post\ReturnedDetails\DetailsCodeEnum $code;
 

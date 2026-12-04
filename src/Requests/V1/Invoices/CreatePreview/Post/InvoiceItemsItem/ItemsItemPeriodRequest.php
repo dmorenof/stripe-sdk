@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\InvoiceItemsItem;
 /**
  * period
  */
-final class ItemsItemPeriodRequest extends \Dmorenof\SdkRuntime\DTO
+final class ItemsItemPeriodRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

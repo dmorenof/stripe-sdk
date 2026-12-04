@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * A billing alert is a resource that notifies you when a certain usage threshold on a meter is crossed. For example, you might create a billing alert to notify you when a certain user made 100 API requests.
  */
-final class Alert extends \Dmorenof\SdkRuntime\DTO
+final class Alert extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'alert_type',

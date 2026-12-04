@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Account;
  *
  * External accounts (bank accounts and debit cards) currently attached to this account. External accounts are only returned for requests where `controller[is_controller]` is true.
  */
-final class ExternalAccountsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ExternalAccountsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

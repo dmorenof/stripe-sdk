@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\TaxIds\Get\Query;
 /**
  * owner_params
  */
-final class QueryOwnerDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryOwnerDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

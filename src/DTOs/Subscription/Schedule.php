@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Subscription;
  *
  * Related guide: [Subscription schedules](https://docs.stripe.com/billing/subscriptions/subscription-schedules)
  */
-final class Schedule extends \Dmorenof\SdkRuntime\DTO
+final class Schedule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_mode',
@@ -157,8 +157,8 @@ final class Schedule extends \Dmorenof\SdkRuntime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Subscription\Schedule\ObjectEnum::from($value) : parent::assignMember($name, $value),
-            'pause_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pause_schedules = new \StripeSDK\Collections\Subscription\Schedule\PauseSchedulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\SchedulesResourcePauseSchedule::class)) : parent::assignMember($name, $value),
-            'phases' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phases = new \StripeSDK\Collections\Subscription\Schedule\PhasesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\SchedulePhaseConfiguration::class)) : parent::assignMember($name, $value),
+            'pause_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pause_schedules = new \StripeSDK\Collections\Subscription\Schedule\PauseSchedulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\SchedulesResourcePauseSchedule::class)) : parent::assignMember($name, $value),
+            'phases' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phases = new \StripeSDK\Collections\Subscription\Schedule\PhasesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\SchedulePhaseConfiguration::class)) : parent::assignMember($name, $value),
             'released_at' => $value === null || is_int($value) ? $this->released_at = $value : parent::assignMember($name, $value),
             'released_subscription' => $value === null || is_string($value) ? $this->released_subscription = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \StripeSDK\Enums\Subscription\Schedule\StatusEnum::from($value) : parent::assignMember($name, $value),

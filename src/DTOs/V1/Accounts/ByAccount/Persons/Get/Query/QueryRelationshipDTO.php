@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Accounts\ByAccount\Persons\Get\Query;
 /**
  * all_people_relationship_specs
  */
-final class QueryRelationshipDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryRelationshipDTO extends \SDKGenerator\Runtime\DTO
 {
     public bool $authorizer;
     public bool $director;

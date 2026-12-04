@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Early Fraud Warning Received event details attached to this payment evaluation.
  */
-final class EarlyFraudWarningReceived extends \Dmorenof\SdkRuntime\DTO
+final class EarlyFraudWarningReceived extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fraud_type',

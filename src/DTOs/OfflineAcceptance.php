@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs;
 /**
  * offline_acceptance
  */
-final class OfflineAcceptance extends \Dmorenof\SdkRuntime\DTO
+final class OfflineAcceptance extends \SDKGenerator\Runtime\DTO
 {
 }

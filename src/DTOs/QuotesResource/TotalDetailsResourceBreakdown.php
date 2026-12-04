@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceTotalDetailsResourceBreakdown
  */
-final class TotalDetailsResourceBreakdown extends \Dmorenof\SdkRuntime\DTO
+final class TotalDetailsResourceBreakdown extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discounts',
@@ -26,8 +26,8 @@ final class TotalDetailsResourceBreakdown extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Item\DiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\DiscountAmount::class)) : parent::assignMember($name, $value),
-            'taxes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxes = new \StripeSDK\Collections\InvoicesResource\ShippingCost\TaxesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\TaxAmount::class)) : parent::assignMember($name, $value),
+            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Item\DiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\DiscountAmount::class)) : parent::assignMember($name, $value),
+            'taxes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxes = new \StripeSDK\Collections\InvoicesResource\ShippingCost\TaxesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\TaxAmount::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

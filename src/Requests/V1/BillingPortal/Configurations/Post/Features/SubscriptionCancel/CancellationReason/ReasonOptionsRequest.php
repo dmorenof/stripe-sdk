@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features\SubscriptionCancel\CancellationReason;
 
-final class ReasonOptionsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ReasonOptionsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\OptionsVariant1Collection::class, \StripeSDK\Enums\ReasonOptionsRequestVariant2\OptionsVariant2Enum::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_mandate_options_acss_debit
  */
-final class IntentPaymentMethodOptionsMandateOptionsAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMandateOptionsAcssDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_mandate_url' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentMethodConfigResourceDisplayPreference
  */
-final class MethodConfigResourceDisplayPreference extends \Dmorenof\SdkRuntime\DTO
+final class MethodConfigResourceDisplayPreference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'preference',

@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Creating subscriptions](https://docs.stripe.com/billing/subscriptions/creating)
  */
-final class Subscription extends \Dmorenof\SdkRuntime\DTO
+final class Subscription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_tax',
@@ -278,7 +278,7 @@ final class Subscription extends \Dmorenof\SdkRuntime\DTO
             'billing_cycle_anchor' => is_int($value) ? $this->billing_cycle_anchor = $value : parent::assignMember($name, $value),
             'billing_cycle_anchor_config' => $value === null || $value instanceof \stdClass ? $this->billing_cycle_anchor_config = $value === null ? null : new \StripeSDK\DTOs\SubscriptionsResource\BillingCycleAnchorConfig($value) : parent::assignMember($name, $value),
             'billing_mode' => $value instanceof \stdClass ? $this->billing_mode = new \StripeSDK\DTOs\SubscriptionsResource\BillingMode($value) : parent::assignMember($name, $value),
-            'billing_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->billing_schedules = new \StripeSDK\Collections\Subscription\BillingSchedulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\SubscriptionsResource\BillingSchedules::class)) : parent::assignMember($name, $value),
+            'billing_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->billing_schedules = new \StripeSDK\Collections\Subscription\BillingSchedulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\SubscriptionsResource\BillingSchedules::class)) : parent::assignMember($name, $value),
             'billing_thresholds' => $value === null || $value instanceof \stdClass ? $this->billing_thresholds = $value === null ? null : new \StripeSDK\DTOs\Subscription\BillingThresholds($value) : parent::assignMember($name, $value),
             'cancel_at' => $value === null || is_int($value) ? $this->cancel_at = $value : parent::assignMember($name, $value),
             'cancel_at_period_end' => is_bool($value) ? $this->cancel_at_period_end = $value : parent::assignMember($name, $value),
@@ -289,7 +289,7 @@ final class Subscription extends \Dmorenof\SdkRuntime\DTO
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'customer_account' => $value === null || is_string($value) ? $this->customer_account = $value : parent::assignMember($name, $value),
             'days_until_due' => $value === null || is_int($value) ? $this->days_until_due = $value : parent::assignMember($name, $value),
-            'default_tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->default_tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'default_tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->default_tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'ended_at' => $value === null || is_int($value) ? $this->ended_at = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

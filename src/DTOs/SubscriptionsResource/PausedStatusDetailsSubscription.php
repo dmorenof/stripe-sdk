@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Information on the `type=subscription` pause.
  */
-final class PausedStatusDetailsSubscription extends \Dmorenof\SdkRuntime\DTO
+final class PausedStatusDetailsSubscription extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

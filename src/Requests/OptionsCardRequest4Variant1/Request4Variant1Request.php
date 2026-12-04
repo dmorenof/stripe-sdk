@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsCardRequest4Variant1;
 /**
  * invoice_payment_method_options_param
  */
-final class Request4Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\OptionsCardRequest4Variant1\OptionsCardRequest4Variant1InstallmentsRequest $installments;
     public \StripeSDK\Enums\OptionsCardRequest4Variant1\DSecureEnum $request_three_d_secure;

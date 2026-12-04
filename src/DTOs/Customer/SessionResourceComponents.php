@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * Configuration for the components supported by this Customer Session.
  */
-final class SessionResourceComponents extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponents extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active_entitlements',

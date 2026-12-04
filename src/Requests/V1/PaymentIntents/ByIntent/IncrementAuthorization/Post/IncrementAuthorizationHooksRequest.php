@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\IncrementAuthorization\P
  *
  * Automations to be run during the PaymentIntent lifecycle
  */
-final class IncrementAuthorizationHooksRequest extends \Dmorenof\SdkRuntime\DTO
+final class IncrementAuthorizationHooksRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\IncrementAuthorization\Post\Hooks\HooksInputsRequest $inputs;
 }

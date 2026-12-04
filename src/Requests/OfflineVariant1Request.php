@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * offline
  */
-final class OfflineVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class OfflineVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

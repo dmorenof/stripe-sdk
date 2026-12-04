@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_bancontact
  */
-final class MethodDetailsBancontact extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsBancontact extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_code' => [

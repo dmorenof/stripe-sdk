@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\BySession\Post;
  *
  * Information about the customer collected within the Checkout Session. Can only be set when updating `embedded_page` or `elements` sessions.
  */
-final class CollectedInformationRequest extends \Dmorenof\SdkRuntime\DTO
+final class CollectedInformationRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\BySession\Post\CollectedInformation\ShippingDetailsRequest $shipping_details;
 }

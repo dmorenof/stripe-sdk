@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Result from a phone check
  */
-final class PhoneReport extends \Dmorenof\SdkRuntime\DTO
+final class PhoneReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

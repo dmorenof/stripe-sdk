@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\RefundDestinationDetails;
 /**
  * refund_destination_details_eu_bank_transfer
  */
-final class EuBankTransfer extends \Dmorenof\SdkRuntime\DTO
+final class EuBankTransfer extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

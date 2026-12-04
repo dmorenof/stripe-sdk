@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedPaymentsFeatures
  */
-final class PaymentsFeatures extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'capture_payments',

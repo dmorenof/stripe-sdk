@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionConsent
  */
-final class PagesCheckoutSessionConsent extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionConsent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If `opt_in`, the customer consents to receiving promotional communications

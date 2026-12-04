@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * You can reverse some [ReceivedDebits](https://docs.stripe.com/api#received_debits) depending on their network and source flow. Reversing a ReceivedDebit leads to the creation of a new object known as a DebitReversal.
  */
-final class DebitReversal extends \Dmorenof\SdkRuntime\DTO
+final class DebitReversal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

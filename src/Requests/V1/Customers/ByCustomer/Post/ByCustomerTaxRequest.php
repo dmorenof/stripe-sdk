@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Post;
  *
  * Tax details about the customer.
  */
-final class ByCustomerTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByCustomerTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Customers\ByCustomer\Post\Tax\IpAddressRequest $ip_address;
     public \StripeSDK\Enums\V1\Customers\ByCustomer\Post\Tax\ValidateLocationEnum $validate_location;

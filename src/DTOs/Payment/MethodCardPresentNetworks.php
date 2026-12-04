@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card_present_networks
  */
-final class MethodCardPresentNetworks extends \Dmorenof\SdkRuntime\DTO
+final class MethodCardPresentNetworks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available',

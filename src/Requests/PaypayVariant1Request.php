@@ -7,6 +7,6 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class PaypayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PaypayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
 }

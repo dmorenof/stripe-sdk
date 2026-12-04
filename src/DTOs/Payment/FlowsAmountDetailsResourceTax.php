@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsResourceTax
  */
-final class FlowsAmountDetailsResourceTax extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsResourceTax extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The total amount of tax on the transaction represented in the [smallest currency unit](https://docs.stripe.com/currencies#zero-decimal). Required for L2 rates. An integer greater than or equal to 0.

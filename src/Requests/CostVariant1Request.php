@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * shipping_cost
  */
-final class CostVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CostVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'shipping_rate' => [

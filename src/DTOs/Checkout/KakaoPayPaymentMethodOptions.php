@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutKakaoPayPaymentMethodOptions
  */
-final class KakaoPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class KakaoPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

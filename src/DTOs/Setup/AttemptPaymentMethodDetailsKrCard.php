@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_kr_card
  */
-final class AttemptPaymentMethodDetailsKrCard extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsKrCard extends \SDKGenerator\Runtime\DTO
 {
 }

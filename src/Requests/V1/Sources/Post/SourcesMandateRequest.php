@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Sources\Post;
  *
  * Information about a mandate possibility attached to a source object (generally for bank debits) as well as its acceptance status.
  */
-final class SourcesMandateRequest extends \Dmorenof\SdkRuntime\DTO
+final class SourcesMandateRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'interval' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
 /**
  * line_items_update_params
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

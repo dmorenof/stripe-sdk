@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\TerminalReaderReaderResource\RefundPaymentAction;
 
-final class RefundDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class RefundDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Refund::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\CreditNotes\Preview\Get\Query;
 /**
  * credit_note_shipping_cost
  */
-final class ShippingCostDTO extends \Dmorenof\SdkRuntime\DTO
+final class ShippingCostDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'shipping_rate' => [

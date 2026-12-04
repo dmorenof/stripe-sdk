@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryInboundTransfersResourceInboundTransferResourceStatusTransitions
  */
-final class InboundTransfersResourceInboundTransferResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class InboundTransfersResourceInboundTransferResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp describing when an InboundTransfer changed status to `canceled`.

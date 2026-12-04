@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Account\Company;
 /**
  * japan_address_kanji_specs
  */
-final class AddressKanjiRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressKanjiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_amazon_pay
  */
-final class AttemptPaymentMethodDetailsAmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsAmazonPay extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `boleto` PaymentMethod, this hash contains details about the Boleto payment method.
  */
-final class PaymentMethodsBoletoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsBoletoRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tax_id',

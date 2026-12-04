@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\TestHelpers\Issuing\Transactions\CreateForceCapture\Post\PurchaseDetails;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapture\Post\PurchaseDetails\DetailsReceiptRequest> */
-final class DetailsReceiptCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapture\Post\PurchaseDetails\DetailsReceiptRequest> */
+final class DetailsReceiptCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapture\Post\PurchaseDetails\DetailsReceiptRequest::class;
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Person;
 /**
  * legal_entity_and_kyc_address_specs
  */
-final class PersonAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class PersonAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

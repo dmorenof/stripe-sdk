@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\ProcessSetupIntent\Pos
  *
  * Configuration overrides for this setup, such as MOTO and customer cancellation settings.
  */
-final class ProcessConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProcessConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enable_customer_cancellation;
 

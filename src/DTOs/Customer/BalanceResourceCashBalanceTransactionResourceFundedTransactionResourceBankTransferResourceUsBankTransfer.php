@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * CustomerBalanceResourceCashBalanceTransactionResourceFundedTransactionResourceBankTransferResourceUsBankTransfer
  */
-final class BalanceResourceCashBalanceTransactionResourceFundedTransactionResourceBankTransferResourceUsBankTransfer extends \Dmorenof\SdkRuntime\DTO
+final class BalanceResourceCashBalanceTransactionResourceFundedTransactionResourceBankTransferResourceUsBankTransfer extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'sender_name' => [

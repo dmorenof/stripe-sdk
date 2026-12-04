@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\BankAccountRequest8Variant1\FinancialConnections;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Enums\BankAccountRequest8Variant1\FinancialConnections\ConnectionsPrefetchEnum> */
-final class ConnectionsPrefetchCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Enums\BankAccountRequest8Variant1\FinancialConnections\ConnectionsPrefetchEnum> */
+final class ConnectionsPrefetchCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Enums\BankAccountRequest8Variant1\FinancialConnections\ConnectionsPrefetchEnum::class;
 }

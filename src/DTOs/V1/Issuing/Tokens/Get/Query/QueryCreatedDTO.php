@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\V1\Issuing\Tokens\Get\Query;
 
-final class QueryCreatedDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class QueryCreatedDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\DTO25Variant1DTO::class, 'int'];
     protected const array SELECTOR = [

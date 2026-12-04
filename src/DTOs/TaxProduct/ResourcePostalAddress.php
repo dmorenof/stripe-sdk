@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourcePostalAddress
  */
-final class ResourcePostalAddress extends \Dmorenof\SdkRuntime\DTO
+final class ResourcePostalAddress extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

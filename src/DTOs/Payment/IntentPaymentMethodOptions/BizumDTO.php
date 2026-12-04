@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\IntentPaymentMethodOptions;
 
-final class BizumDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class BizumDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Payment\MethodOptionsBizum::class, \StripeSDK\DTOs\Payment\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

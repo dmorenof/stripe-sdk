@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomerBalanceRequest9Variant1;
 /**
  * invoice_payment_method_options_param
  */
-final class Request9Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request9Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\CustomerBalanceRequest9Variant1\BankTransferRequest $bank_transfer;
     public string $funding_type;

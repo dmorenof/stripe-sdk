@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * custom_logo
  */
-final class CustomLogo extends \Dmorenof\SdkRuntime\DTO
+final class CustomLogo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

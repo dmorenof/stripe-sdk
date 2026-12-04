@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputePaymentMethodDetailsPaypal
  */
-final class PaymentMethodDetailsPaypal extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodDetailsPaypal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'case_id' => [

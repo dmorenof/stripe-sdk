@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `acss_debit` PaymentMethod, this hash contains details about the ACSS Debit payment method.
  */
-final class AcssDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcssDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

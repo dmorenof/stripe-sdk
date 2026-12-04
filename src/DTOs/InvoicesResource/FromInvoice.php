@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceFromInvoice
  */
-final class FromInvoice extends \Dmorenof\SdkRuntime\DTO
+final class FromInvoice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

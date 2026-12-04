@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingBillResourceInvoicingPricingPricingPriceDetails
  */
-final class BillResourceInvoicingPricingPricingPriceDetails extends \Dmorenof\SdkRuntime\DTO
+final class BillResourceInvoicingPricingPricingPriceDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

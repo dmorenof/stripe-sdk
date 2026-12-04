@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ByPaymentLinkRestrictionsRequestVariant1;
 /**
  * restrictions_params
  */
-final class RestrictionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class RestrictionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'completed_sessions',

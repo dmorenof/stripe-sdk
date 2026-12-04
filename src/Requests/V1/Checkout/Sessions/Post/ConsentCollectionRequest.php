@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Configure fields for the Checkout Session to gather active consent from customers.
  */
-final class ConsentCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConsentCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\ConsentCollection\ReuseAgreementRequest $payment_method_reuse_agreement;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\ConsentCollection\CollectionPromotionsEnum $promotions;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId;
 
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Details about why this subscription was cancelled

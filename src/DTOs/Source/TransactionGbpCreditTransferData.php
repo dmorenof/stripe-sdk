@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceTransactionGbpCreditTransferData
  */
-final class TransactionGbpCreditTransferData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionGbpCreditTransferData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

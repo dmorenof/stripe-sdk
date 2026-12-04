@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
  *
  * Details of the card used for this payment attempt.
  */
-final class CardDetails extends \Dmorenof\SdkRuntime\DTO
+final class CardDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'authorization_code' => [

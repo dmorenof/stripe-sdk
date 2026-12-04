@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Lv;
 /**
  * standard
  */
-final class LvStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class LvStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'place_of_supply_scheme',

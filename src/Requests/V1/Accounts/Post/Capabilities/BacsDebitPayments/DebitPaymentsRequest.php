@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities\BacsDebitPayments;
 /**
  * capability_param
  */
-final class DebitPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DebitPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

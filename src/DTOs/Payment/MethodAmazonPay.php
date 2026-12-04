@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_amazon_pay
  */
-final class MethodAmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodAmazonPay extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityRepresentativeDeclaration
  */
-final class RepresentativeDeclaration extends \Dmorenof\SdkRuntime\DTO
+final class RepresentativeDeclaration extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip' => [

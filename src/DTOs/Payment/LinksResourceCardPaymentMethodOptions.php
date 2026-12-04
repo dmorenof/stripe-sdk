@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCardPaymentMethodOptions
  */
-final class LinksResourceCardPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCardPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Restrictions to apply to the card payment method. For example, you can block specific card brands.

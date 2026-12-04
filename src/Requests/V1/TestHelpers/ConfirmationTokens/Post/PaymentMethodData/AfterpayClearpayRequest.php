@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class AfterpayClearpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class AfterpayClearpayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

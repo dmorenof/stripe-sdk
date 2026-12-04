@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Settings for price localization with [Adaptive Pricing](https://docs.stripe.com/payments/checkout/adaptive-pricing).
  */
-final class AdaptivePricingRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdaptivePricingRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

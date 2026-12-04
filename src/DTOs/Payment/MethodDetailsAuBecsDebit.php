@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_au_becs_debit
  */
-final class MethodDetailsAuBecsDebit extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAuBecsDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bsb_number' => [

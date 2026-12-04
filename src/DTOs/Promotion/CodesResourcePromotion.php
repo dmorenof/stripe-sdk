@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Promotion;
 /**
  * PromotionCodesResourcePromotion
  */
-final class CodesResourcePromotion extends \Dmorenof\SdkRuntime\DTO
+final class CodesResourcePromotion extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

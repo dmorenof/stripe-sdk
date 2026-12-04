@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post\BillingMode;
 /**
  * flexible_params
  */
-final class ModeFlexibleRequest extends \Dmorenof\SdkRuntime\DTO
+final class ModeFlexibleRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Subscriptions\Post\BillingMode\Flexible\ProrationDiscountsEnum $proration_discounts;
 

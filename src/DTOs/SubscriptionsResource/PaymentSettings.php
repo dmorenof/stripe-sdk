@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
 /**
  * SubscriptionsResourcePaymentSettings
  */
-final class PaymentSettings extends \Dmorenof\SdkRuntime\DTO
+final class PaymentSettings extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Payment-method-specific configuration to provide to invoices created by the subscription.

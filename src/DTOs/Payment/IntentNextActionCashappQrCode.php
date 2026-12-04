@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionCashappQRCode
  */
-final class IntentNextActionCashappQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionCashappQrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expires_at',

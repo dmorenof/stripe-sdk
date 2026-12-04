@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_us_bank_account
  */
-final class IntentPaymentMethodOptionsUsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsUsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\LinkedAccountOptionsCommon $financial_connections;
     public \StripeSDK\DTOs\Payment\MethodOptionsUsBankAccountMandateOptions $mandate_options;

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_twint
  */
-final class MethodTwint extends \Dmorenof\SdkRuntime\DTO
+final class MethodTwint extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountPaymentsSettings
  */
-final class PaymentsSettings extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor' => [

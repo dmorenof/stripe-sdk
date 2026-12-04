@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Transfers\ById;
 
-final class Reversals extends \Dmorenof\SdkRuntime\DTO
+final class Reversals extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

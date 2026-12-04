@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * ReceivedDebits represent funds pulled from a [FinancialAccount](https://docs.stripe.com/api#financial_accounts). These are not initiated from the FinancialAccount.
  */
-final class ReceivedDebit extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedDebit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

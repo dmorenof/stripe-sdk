@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components;
 /**
  * active_entitlements_param
  */
-final class ActiveEntitlementsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ActiveEntitlementsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `bizum` PaymentMethod, this hash contains details about the Bizum payment method.
  */
-final class PaymentMethodsBizumRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsBizumRequest extends \SDKGenerator\Runtime\DTO
 {
 }

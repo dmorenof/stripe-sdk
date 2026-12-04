@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Issuing\Card;
 
-final class ReplacedByDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ReplacedByDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Issuing\Card::class, 'null'];
     protected const array SELECTOR = [

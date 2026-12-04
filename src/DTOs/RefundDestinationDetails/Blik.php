@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\RefundDestinationDetails;
 /**
  * refund_destination_details_blik
  */
-final class Blik extends \Dmorenof\SdkRuntime\DTO
+final class Blik extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'network_decline_code' => [

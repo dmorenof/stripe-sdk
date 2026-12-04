@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * setup_intent_param
  */
-final class OptionsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'network' => [

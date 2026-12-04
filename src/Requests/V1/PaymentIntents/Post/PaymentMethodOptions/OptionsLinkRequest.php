@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class OptionsLinkRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsLinkRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\LinkVariant1Request::class, \StripeSDK\Enums\LinkVariant2Enum::class];
     protected const array SELECTOR = [

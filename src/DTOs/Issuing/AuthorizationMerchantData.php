@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationMerchantData
  */
-final class AuthorizationMerchantData extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationMerchantData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'category',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPaymentIntentAsyncWorkflowsResourceInputsResourceTax
  */
-final class FlowsPaymentIntentAsyncWorkflowsResourceInputsResourceTax extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPaymentIntentAsyncWorkflowsResourceInputsResourceTax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'calculation',

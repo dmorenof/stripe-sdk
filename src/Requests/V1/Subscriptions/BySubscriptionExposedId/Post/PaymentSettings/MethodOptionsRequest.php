@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\Payme
 /**
  * payment_method_options
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings\PaymentMethodOptions\AcssDebitRequest $acss_debit;
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings\PaymentMethodOptions\OptionsBancontactRequest $bancontact;

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
  *
  * Encodes whether a FinancialAccount has access to a particular feature, with a status enum and associated `status_details`. Stripe or the platform may control features via the requested field.
  */
-final class ByFinancialAccountFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByFinancialAccountFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\Features\CardIssuingRequest $card_issuing;
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\Features\DepositInsuranceRequest $deposit_insurance;

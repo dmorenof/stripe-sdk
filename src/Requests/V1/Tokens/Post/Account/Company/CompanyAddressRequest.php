@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Account\Company;
 /**
  * legal_entity_and_kyc_address_specs
  */
-final class CompanyAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompanyAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

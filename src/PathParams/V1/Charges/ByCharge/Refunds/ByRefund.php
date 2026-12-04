@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Charges\ByCharge\Refunds;
 
-final class ByRefund extends \Dmorenof\SdkRuntime\DTO
+final class ByRefund extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'charge',

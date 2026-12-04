@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * start_of_day
  */
-final class DayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'timezone' => [

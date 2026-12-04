@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPaymentIntentPresentmentDetails
  */
-final class FlowsPaymentIntentPresentmentDetails extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPaymentIntentPresentmentDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'presentment_amount',

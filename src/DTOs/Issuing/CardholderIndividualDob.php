@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderIndividualDOB
  */
-final class CardholderIndividualDob extends \Dmorenof\SdkRuntime\DTO
+final class CardholderIndividualDob extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The day of birth, between 1 and 31.

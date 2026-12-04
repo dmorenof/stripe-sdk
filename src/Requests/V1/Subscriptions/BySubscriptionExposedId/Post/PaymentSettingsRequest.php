@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
  *
  * Payment settings to pass to invoices created by the subscription.
  */
-final class PaymentSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings\MethodOptionsRequest $payment_method_options;
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings\MethodTypesRequest $payment_method_types;

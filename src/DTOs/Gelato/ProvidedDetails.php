@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoProvidedDetails
  */
-final class ProvidedDetails extends \Dmorenof\SdkRuntime\DTO
+final class ProvidedDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

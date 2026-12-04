@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post\Hooks;
 /**
  * async_workflows_inputs_param
  */
-final class HooksInputsRequest extends \Dmorenof\SdkRuntime\DTO
+final class HooksInputsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post\Hooks\Inputs\InputsTaxRequest $tax;
 }

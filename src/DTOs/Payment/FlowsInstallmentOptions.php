@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsInstallmentOptions
  */
-final class FlowsInstallmentOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsInstallmentOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post
  *
  * EPS is an Austria-based payment method that allows customers to complete transactions online using their bank credentials. EPS is supported by all Austrian banks and is accepted by over 80% of Austrian online retailers. Check this [page](https://docs.stripe.com/payments/eps) for more details.
  */
-final class ByConfigurationEpsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByConfigurationEpsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post\Eps\DisplayPreferenceRequest $display_preference;
 }

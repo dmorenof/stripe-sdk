@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxAssociationTransactionAttemptsResourceErrored
  */
-final class ResourceTaxAssociationTransactionAttemptsResourceErrored extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxAssociationTransactionAttemptsResourceErrored extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reason',

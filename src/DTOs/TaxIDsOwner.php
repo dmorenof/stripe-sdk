@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TaxIDsOwner
  */
-final class TaxIDsOwner extends \Dmorenof\SdkRuntime\DTO
+final class TaxIDsOwner extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

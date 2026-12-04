@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InvoicesPaymentMethodOptions
  */
-final class InvoicesPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class InvoicesPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If paying by `acss_debit`, this sub-hash contains details about the Canadian pre-authorized debit payment method options to pass to the invoice’s PaymentIntent.

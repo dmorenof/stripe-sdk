@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Bh;
 /**
  * standard
  */
-final class BhStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class BhStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tax\Registrations\Post\CountryOptions\Bh\Standard\SupplySchemeEnum $place_of_supply_scheme;
 

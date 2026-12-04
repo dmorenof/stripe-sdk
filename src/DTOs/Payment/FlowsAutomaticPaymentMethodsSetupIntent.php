@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAutomaticPaymentMethodsSetupIntent
  */
-final class FlowsAutomaticPaymentMethodsSetupIntent extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAutomaticPaymentMethodsSetupIntent extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls whether this SetupIntent will accept redirect-based payment methods.

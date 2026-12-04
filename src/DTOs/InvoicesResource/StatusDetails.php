@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceStatusDetails
  */
-final class StatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class StatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\InvoicesResource\UncollectibleStatusDetails $uncollectible;
 

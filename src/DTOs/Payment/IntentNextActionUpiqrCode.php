@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionUPIQRCode
  */
-final class IntentNextActionUpiqrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionUpiqrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expires_at',

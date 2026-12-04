@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * setup_intent_payment_method_options_param
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\UsBankAccount\FinancialConnectionsRequest $financial_connections;
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\UsBankAccount\MandateOptionsRequest $mandate_options;

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ShippingOptionsRequestVariant1Item\ShippingRateData
 /**
  * currency_option
  */
-final class OptionsValueRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsValueRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_intent_payment_method_options_param
  */
-final class EpsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class EpsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsEpsRequestVariant1\FutureUsageEnum $setup_future_usage;
 

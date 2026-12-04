@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductRegistrationsResourceCountryOptionsDefaultInboundGoods
  */
-final class RegistrationsResourceCountryOptionsDefaultInboundGoods extends \Dmorenof\SdkRuntime\DTO
+final class RegistrationsResourceCountryOptionsDefaultInboundGoods extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

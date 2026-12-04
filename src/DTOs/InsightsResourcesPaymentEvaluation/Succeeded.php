@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Details of a succeeded outcome attached to this payment evaluation.
  */
-final class Succeeded extends \Dmorenof\SdkRuntime\DTO
+final class Succeeded extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\SucceededCard $card;
 

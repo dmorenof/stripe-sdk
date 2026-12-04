@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Prices\Post;
  *
  * Apply a transformation to the reported usage or set quantity before computing the billed price. Cannot be combined with `tiers`.
  */
-final class TransformQuantityRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransformQuantityRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'divide_by',

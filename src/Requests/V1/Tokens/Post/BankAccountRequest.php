@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post;
  *
  * The bank account this token will represent.
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings\Treasury;
 /**
  * settings_terms_of_service_specs
  */
-final class TosAcceptanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class TosAcceptanceRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: unix-time

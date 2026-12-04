@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingClocksResourceStatusDetailsAdvancingStatusDetails
  */
-final class ClocksResourceStatusDetailsAdvancingStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class ClocksResourceStatusDetailsAdvancingStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'target_frozen_time',

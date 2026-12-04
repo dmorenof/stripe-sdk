@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Deleted;
 /**
  * DeletedSubscriptionItem
  */
-final class SubscriptionItem extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

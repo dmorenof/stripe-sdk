@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionCardAwaitNotification
  */
-final class IntentNextActionCardAwaitNotification extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionCardAwaitNotification extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time that payment will be attempted. If customer approval is required, they need to provide approval before this time.

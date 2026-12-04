@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents custom text to be displayed when collecting the input using a reader
  */
-final class CustomText extends \Dmorenof\SdkRuntime\DTO
+final class CustomText extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_paypal
  */
-final class MethodPaypal extends \Dmorenof\SdkRuntime\DTO
+final class MethodPaypal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

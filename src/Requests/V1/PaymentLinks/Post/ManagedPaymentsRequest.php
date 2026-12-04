@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
  *
  * Settings for Managed Payments for this Payment Link and resulting [CheckoutSessions](/api/checkout/sessions/object), [PaymentIntents](/api/payment_intents/object), [Invoices](/api/invoices/object), and [Subscriptions](/api/subscriptions/object).
  */
-final class ManagedPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ManagedPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

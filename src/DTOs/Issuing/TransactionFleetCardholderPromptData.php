@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFleetCardholderPromptData
  */
-final class TransactionFleetCardholderPromptData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFleetCardholderPromptData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'driver_id' => [

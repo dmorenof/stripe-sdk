@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Charges\Post;
  *
  * Shipping information for the charge. Helps prevent fraud on charges for physical goods.
  */
-final class ChargesShippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ChargesShippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

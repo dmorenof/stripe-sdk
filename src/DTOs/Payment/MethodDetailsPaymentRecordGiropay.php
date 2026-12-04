@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_giropay
  */
-final class MethodDetailsPaymentRecordGiropay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordGiropay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_code' => [

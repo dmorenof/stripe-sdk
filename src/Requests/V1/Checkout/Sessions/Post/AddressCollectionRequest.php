@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * When set, provides configuration for Checkout to collect a shipping address from a customer.
  */
-final class AddressCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allowed_countries',

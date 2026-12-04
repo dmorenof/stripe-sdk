@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_naver_pay
  */
-final class MethodDetailsPaymentRecordNaverPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordNaverPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

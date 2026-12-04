@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ForwardedRequest;
  *
  * Details about the request forwarded to the destination endpoint.
  */
-final class Details extends \Dmorenof\SdkRuntime\DTO
+final class Details extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',
@@ -45,7 +45,7 @@ final class Details extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'body' => is_string($value) ? $this->body = $value : parent::assignMember($name, $value),
-            'headers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->headers = new \StripeSDK\Collections\ForwardedRequest\Details\HeadersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ForwardedRequest\Header::class)) : parent::assignMember($name, $value),
+            'headers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->headers = new \StripeSDK\Collections\ForwardedRequest\Details\HeadersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ForwardedRequest\Header::class)) : parent::assignMember($name, $value),
             'http_method' => is_string($value) ? $this->http_method = \StripeSDK\Enums\ForwardedRequest\Details\HttpMethodEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

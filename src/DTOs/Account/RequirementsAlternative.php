@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountRequirementsAlternative
  */
-final class RequirementsAlternative extends \Dmorenof\SdkRuntime\DTO
+final class RequirementsAlternative extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'alternative_fields_due',

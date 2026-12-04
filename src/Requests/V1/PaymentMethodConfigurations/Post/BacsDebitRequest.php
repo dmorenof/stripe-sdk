@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * Stripe users in the UK can accept Bacs Direct Debit payments from customers with a UK bank account, check this [page](https://docs.stripe.com/payments/payment-methods/bacs-debit) for more details.
  */
-final class BacsDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\BacsDebit\DisplayPreferenceRequest $display_preference;
 }

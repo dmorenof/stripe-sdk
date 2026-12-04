@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingDisputeTreasury
  */
-final class DisputeTreasury extends \Dmorenof\SdkRuntime\DTO
+final class DisputeTreasury extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'received_debit',

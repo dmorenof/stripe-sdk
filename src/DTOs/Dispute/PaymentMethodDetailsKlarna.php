@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputePaymentMethodDetailsKlarna
  */
-final class PaymentMethodDetailsKlarna extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodDetailsKlarna extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'chargeback_loss_reason_code' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * Meter events represent actions that customers take in your system. You can use meter events to bill a customer based on their usage. Meter events are associated with billing meters, which define both the contents of the event’s payload and how to aggregate those events.
  */
-final class MeterEvent extends \Dmorenof\SdkRuntime\DTO
+final class MeterEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

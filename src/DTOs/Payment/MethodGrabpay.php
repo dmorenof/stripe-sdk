@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_grabpay
  */
-final class MethodGrabpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodGrabpay extends \SDKGenerator\Runtime\DTO
 {
 }

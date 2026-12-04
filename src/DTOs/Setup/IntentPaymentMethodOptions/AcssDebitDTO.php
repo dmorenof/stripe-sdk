@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Setup\IntentPaymentMethodOptions;
 
-final class AcssDebitDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class AcssDebitDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsAcssDebit::class, \StripeSDK\DTOs\Setup\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

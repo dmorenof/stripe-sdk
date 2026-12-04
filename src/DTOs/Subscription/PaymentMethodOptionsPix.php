@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_pix
  */
-final class PaymentMethodOptionsPix extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsPix extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of seconds (between 10 and 1209600) after which Pix payment will expire. Defaults to 86400 seconds.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Issuing\PersonalizationDesigns\Get\Query;
 /**
  * preferences_list_param
  */
-final class QueryPreferencesDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryPreferencesDTO extends \SDKGenerator\Runtime\DTO
 {
     public bool $is_default;
     public bool $is_platform_default;

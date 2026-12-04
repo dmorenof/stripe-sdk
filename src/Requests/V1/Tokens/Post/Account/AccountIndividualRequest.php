@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Account;
 /**
  * individual_specs
  */
-final class AccountIndividualRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountIndividualRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'first_name' => [

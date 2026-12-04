@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData;
 /**
  * flow_data_subscription_update_confirm_param
  */
-final class UpdateConfirmRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateConfirmRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'items',

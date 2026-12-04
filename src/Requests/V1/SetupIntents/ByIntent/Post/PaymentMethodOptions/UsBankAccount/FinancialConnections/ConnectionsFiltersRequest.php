@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\
 /**
  * linked_account_options_filters_param
  */
-final class ConnectionsFiltersRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConnectionsFiltersRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\UsBankAccount\FinancialConnections\Filters\AccountSubcategoriesCollection $account_subcategories;
 }

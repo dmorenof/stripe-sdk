@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * FinancialReportingFinanceReportRunRunParameters
  */
-final class FinancialReportingFinanceReportRunRunParameters extends \Dmorenof\SdkRuntime\DTO
+final class FinancialReportingFinanceReportRunRunParameters extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'connected_account' => [

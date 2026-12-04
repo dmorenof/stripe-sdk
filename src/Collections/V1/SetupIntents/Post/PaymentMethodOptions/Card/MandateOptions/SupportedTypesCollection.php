@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\SetupIntents\Post\PaymentMethodOptions\Card\MandateOptions;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Enums\V1\SetupIntents\Post\PaymentMethodOptions\Card\MandateOptions\SupportedTypesEnum> */
-final class SupportedTypesCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Enums\V1\SetupIntents\Post\PaymentMethodOptions\Card\MandateOptions\SupportedTypesEnum> */
+final class SupportedTypesCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Enums\V1\SetupIntents\Post\PaymentMethodOptions\Card\MandateOptions\SupportedTypesEnum::class;
 }

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class DataOxxoRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataOxxoRequest extends \SDKGenerator\Runtime\DTO
 {
 }

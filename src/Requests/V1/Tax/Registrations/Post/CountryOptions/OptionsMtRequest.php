@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions;
 /**
  * europe
  */
-final class OptionsMtRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsMtRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

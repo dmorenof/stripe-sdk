@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * received_payment_method_details_financial_account
  */
-final class ReceivedPaymentMethodDetailsFinancialAccount extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedPaymentMethodDetailsFinancialAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

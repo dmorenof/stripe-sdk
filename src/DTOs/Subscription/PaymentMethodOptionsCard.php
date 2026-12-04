@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_card
  */
-final class PaymentMethodOptionsCard extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsCard extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Invoice\MandateOptionsCard $mandate_options;
     /**

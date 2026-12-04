@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
  *
  * Behavior after the purchase is complete.
  */
-final class AfterCompletionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AfterCompletionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

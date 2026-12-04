@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsPaytoRequest3Variant1;
 /**
  * mandate_options_param
  */
-final class MandateOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
     public \StripeSDK\Enums\OptionsPaytoRequest3Variant1\MandateOptions\OptionsPurposeEnum $purpose;

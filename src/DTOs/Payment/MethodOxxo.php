@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_oxxo
  */
-final class MethodOxxo extends \Dmorenof\SdkRuntime\DTO
+final class MethodOxxo extends \SDKGenerator\Runtime\DTO
 {
 }

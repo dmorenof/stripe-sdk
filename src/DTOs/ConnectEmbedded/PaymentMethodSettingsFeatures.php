@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedPaymentMethodSettingsFeatures
  */
-final class PaymentMethodSettingsFeatures extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodSettingsFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'disable_stripe_user_authentication',

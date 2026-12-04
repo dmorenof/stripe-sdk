@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * AppliesTo
  */
-final class CouponAppliesTo extends \Dmorenof\SdkRuntime\DTO
+final class CouponAppliesTo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'products',

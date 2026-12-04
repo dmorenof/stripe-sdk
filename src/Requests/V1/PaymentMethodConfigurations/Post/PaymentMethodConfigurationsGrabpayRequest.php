@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * GrabPay is a payment method developed by [Grab](https://www.grab.com/sg/consumer/finance/pay/). GrabPay is a digital wallet - customers maintain a balance in their wallets that they pay out with. Check this [page](https://docs.stripe.com/payments/grabpay) for more details.
  */
-final class PaymentMethodConfigurationsGrabpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsGrabpayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Grabpay\DisplayPreferenceRequest $display_preference;
 }

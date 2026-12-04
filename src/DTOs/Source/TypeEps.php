@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeEps extends \Dmorenof\SdkRuntime\DTO
+final class TypeEps extends \SDKGenerator\Runtime\DTO
 {
     public ?string $reference;
     public ?string $statement_descriptor;

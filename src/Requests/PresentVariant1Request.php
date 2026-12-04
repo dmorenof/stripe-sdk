@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class PresentVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PresentVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\CardPresentRequestVariant1\CaptureMethodEnum $capture_method;
     public bool $request_extended_authorization;

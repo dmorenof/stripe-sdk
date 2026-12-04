@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Balance;
  *
  * Options for customizing account balances and payout settings for a Stripe platform’s connected accounts.
  */
-final class Settings extends \Dmorenof\SdkRuntime\DTO
+final class Settings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'object_',

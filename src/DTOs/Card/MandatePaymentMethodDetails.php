@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Card;
 /**
  * card_mandate_payment_method_details
  */
-final class MandatePaymentMethodDetails extends \Dmorenof\SdkRuntime\DTO
+final class MandatePaymentMethodDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Card\MandatePaymentMethodDetailsIndia $india;
 

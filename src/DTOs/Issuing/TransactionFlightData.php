@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFlightData
  */
-final class TransactionFlightData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFlightData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'passenger_name' => [
@@ -55,7 +55,7 @@ final class TransactionFlightData extends \Dmorenof\SdkRuntime\DTO
             'departure_at' => $value === null || is_int($value) ? $this->departure_at = $value : parent::assignMember($name, $value),
             'passenger_name' => $value === null || is_string($value) ? $this->passenger_name = $value : parent::assignMember($name, $value),
             'refundable' => $value === null || is_bool($value) ? $this->refundable = $value : parent::assignMember($name, $value),
-            'segments' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->segments = $value === null ? null : new \StripeSDK\Collections\Issuing\TransactionFlightData\SegmentsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\TransactionFlightDataLeg::class)) : parent::assignMember($name, $value),
+            'segments' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->segments = $value === null ? null : new \StripeSDK\Collections\Issuing\TransactionFlightData\SegmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\TransactionFlightDataLeg::class)) : parent::assignMember($name, $value),
             'travel_agency' => $value === null || is_string($value) ? $this->travel_agency = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

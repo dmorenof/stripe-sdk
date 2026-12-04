@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ReserveTransaction
  */
-final class ReserveTransaction extends \Dmorenof\SdkRuntime\DTO
+final class ReserveTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

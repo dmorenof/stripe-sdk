@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryTransactionsResourceFlowDetails
  */
-final class TransactionsResourceFlowDetails extends \Dmorenof\SdkRuntime\DTO
+final class TransactionsResourceFlowDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

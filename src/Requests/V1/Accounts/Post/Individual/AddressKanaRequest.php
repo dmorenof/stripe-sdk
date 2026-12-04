@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Individual;
 /**
  * japan_address_kana_specs
  */
-final class AddressKanaRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressKanaRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

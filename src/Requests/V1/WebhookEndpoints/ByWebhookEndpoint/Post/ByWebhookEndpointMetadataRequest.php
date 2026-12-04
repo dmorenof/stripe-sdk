@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\WebhookEndpoints\ByWebhookEndpoint\Post;
 
-final class ByWebhookEndpointMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ByWebhookEndpointMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ByWebhookEndpointMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\ByWebhookEndpointMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

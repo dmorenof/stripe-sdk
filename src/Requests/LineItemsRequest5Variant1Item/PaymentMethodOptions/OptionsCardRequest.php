@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\LineItemsRequest5Variant1Item\PaymentMethodOptions;
 /**
  * payment_intent_amount_details_line_item_payment_method_options_param
  */
-final class OptionsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'commodity_code' => [

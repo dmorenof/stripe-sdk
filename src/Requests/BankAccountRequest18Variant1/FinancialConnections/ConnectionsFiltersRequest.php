@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BankAccountRequest18Variant1\FinancialConnections;
 /**
  * invoice_linked_account_options_filters_param
  */
-final class ConnectionsFiltersRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConnectionsFiltersRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequest18Variant1\FinancialConnections\Filters\AccountSubcategoriesCollection $account_subcategories;
 }

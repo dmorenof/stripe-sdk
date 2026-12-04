@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Subscription;
 
-final class SetupIntentDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SetupIntentDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Setup\Intent::class, 'null'];
     protected const array SELECTOR = [

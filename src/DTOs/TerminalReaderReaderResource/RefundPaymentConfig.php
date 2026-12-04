@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a per-transaction override of a reader configuration
  */
-final class RefundPaymentConfig extends \Dmorenof\SdkRuntime\DTO
+final class RefundPaymentConfig extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Enable customer-initiated cancellation when refunding this payment.

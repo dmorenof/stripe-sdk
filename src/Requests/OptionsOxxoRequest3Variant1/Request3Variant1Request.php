@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsOxxoRequest3Variant1;
 /**
  * payment_method_options_param
  */
-final class Request3Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request3Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public int $expires_after_days;
     public \StripeSDK\Enums\OptionsOxxoRequest3Variant1\FutureUsageEnum $setup_future_usage;

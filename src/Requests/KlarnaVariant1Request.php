@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class KlarnaVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsKlarnaRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Requests\OptionsKlarnaRequestVariant1\OnDemandRequest $on_demand;

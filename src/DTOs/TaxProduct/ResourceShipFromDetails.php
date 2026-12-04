@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceShipFromDetails
  */
-final class ResourceShipFromDetails extends \Dmorenof\SdkRuntime\DTO
+final class ResourceShipFromDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

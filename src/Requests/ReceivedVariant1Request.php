@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * not_received
  */
-final class ReceivedVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\NotReceivedRequestVariant1\AdditionalDocumentationRequest $additional_documentation;
     public \StripeSDK\Requests\NotReceivedRequestVariant1\ExpectedAtRequest $expected_at;

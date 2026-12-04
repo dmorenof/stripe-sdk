@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
 /**
  * financial_addresses
  */
-final class FinancialAddressesRequest extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAddressesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\Features\FinancialAddresses\AddressesAbaRequest $aba;
 }

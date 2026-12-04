@@ -37,7 +37,7 @@ use StripeSDK\Configuration;
 use StripeSDK\StripeAPISDK;
 use StripeSDK\Requests\V1\PaymentIntents\Post as PaymentIntentRequest;
 use StripeSDK\V1\PaymentIntents;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials(['basicAuth' => ['username' => getenv('STRIPE_SECRET_KEY') ?: '', 'password' => '']]);
@@ -78,7 +78,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

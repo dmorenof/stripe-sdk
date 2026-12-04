@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * A line item.
  */
-final class Item extends \Dmorenof\SdkRuntime\DTO
+final class Item extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_discount',
@@ -112,12 +112,12 @@ final class Item extends \Dmorenof\SdkRuntime\DTO
             'amount_total' => is_int($value) ? $this->amount_total = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Item\DiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\DiscountAmount::class)) : parent::assignMember($name, $value),
+            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Item\DiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\DiscountAmount::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Item\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'price' => $value === null || $value instanceof \stdClass ? $this->price = $value === null ? null : new \StripeSDK\DTOs\Price($value) : parent::assignMember($name, $value),
             'quantity' => $value === null || is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
-            'taxes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxes = new \StripeSDK\Collections\InvoicesResource\ShippingCost\TaxesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\TaxAmount::class)) : parent::assignMember($name, $value),
+            'taxes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->taxes = new \StripeSDK\Collections\InvoicesResource\ShippingCost\TaxesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\LineItems\TaxAmount::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

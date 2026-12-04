@@ -10,7 +10,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post;
  * The parameters that you can use to automatically create a transfer after the payment
  * is captured. Learn more about the [use case for connected accounts](https://docs.stripe.com/payments/connected-accounts).
  */
-final class TransferDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
 

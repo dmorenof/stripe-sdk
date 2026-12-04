@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_mandate_options_upi
  */
-final class MethodOptionsMandateOptionsUpi extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsMandateOptionsUpi extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

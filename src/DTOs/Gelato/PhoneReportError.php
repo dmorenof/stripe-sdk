@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoPhoneReportError
  */
-final class PhoneReportError extends \Dmorenof\SdkRuntime\DTO
+final class PhoneReportError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reason' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionNetworkData
  */
-final class TransactionNetworkData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionNetworkData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'authorization_code' => [

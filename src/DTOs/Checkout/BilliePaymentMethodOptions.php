@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutBilliePaymentMethodOptions
  */
-final class BilliePaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class BilliePaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

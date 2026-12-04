@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_affirm
  */
-final class MethodDetailsPaymentRecordAffirm extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordAffirm extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'location' => [

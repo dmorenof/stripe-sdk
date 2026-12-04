@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Documents;
 /**
  * documents_param
  */
-final class ProofAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProofAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequestVariant1\Documents\BankAccountOwnershipVerification\VerificationFilesCollection $files;
 

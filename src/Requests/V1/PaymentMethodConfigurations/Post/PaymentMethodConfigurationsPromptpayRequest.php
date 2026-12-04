@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * PromptPay is a Thailand-based payment method that allows customers to make a payment using their preferred app from participating banks. Check this [page](https://docs.stripe.com/payments/promptpay) for more details.
  */
-final class PaymentMethodConfigurationsPromptpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsPromptpayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Promptpay\DisplayPreferenceRequest $display_preference;
 }

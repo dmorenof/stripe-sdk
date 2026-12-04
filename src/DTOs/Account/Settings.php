@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountSettings
  */
-final class Settings extends \Dmorenof\SdkRuntime\DTO
+final class Settings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'branding',

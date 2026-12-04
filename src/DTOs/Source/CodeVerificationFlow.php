@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceCodeVerificationFlow
  */
-final class CodeVerificationFlow extends \Dmorenof\SdkRuntime\DTO
+final class CodeVerificationFlow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'attempts_remaining',

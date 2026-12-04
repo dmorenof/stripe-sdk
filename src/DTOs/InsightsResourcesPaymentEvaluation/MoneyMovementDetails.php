@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Money Movement details attached to this payment.
  */
-final class MoneyMovementDetails extends \Dmorenof\SdkRuntime\DTO
+final class MoneyMovementDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'money_movement_type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedIssuingCardsListFeatures
  */
-final class IssuingCardsListFeatures extends \Dmorenof\SdkRuntime\DTO
+final class IssuingCardsListFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'card_management',

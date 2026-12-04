@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * klarna_payer_details
  */
-final class KlarnaPayerDetails extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaPayerDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The payer's address

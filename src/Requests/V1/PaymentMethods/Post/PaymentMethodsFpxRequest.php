@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `fpx` PaymentMethod, this hash contains details about the FPX payment method.
  */
-final class PaymentMethodsFpxRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsFpxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_klarna
  */
-final class MethodDetailsKlarna extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsKlarna extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'location' => [

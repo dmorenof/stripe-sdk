@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceUncollectibleStatusDetails
  */
-final class UncollectibleStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class UncollectibleStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The reason why the invoice is uncollectible.

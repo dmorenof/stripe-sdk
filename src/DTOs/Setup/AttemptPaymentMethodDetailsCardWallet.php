@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_card_wallet
  */
-final class AttemptPaymentMethodDetailsCardWallet extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsCardWallet extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

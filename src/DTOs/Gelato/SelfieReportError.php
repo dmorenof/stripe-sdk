@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSelfieReportError
  */
-final class SelfieReportError extends \Dmorenof\SdkRuntime\DTO
+final class SelfieReportError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reason' => [

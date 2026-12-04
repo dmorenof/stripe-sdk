@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionBrandingSettings
  */
-final class PagesCheckoutSessionBrandingSettings extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionBrandingSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'background_color',

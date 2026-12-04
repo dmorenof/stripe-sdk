@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Forwarding\Requests\Get\Query;
 /**
  * created_param
  */
-final class QueryCreatedDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryCreatedDTO extends \SDKGenerator\Runtime\DTO
 {
     public int $gt;
     public int $gte;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\BillingPortal;
 
-final class Configurations extends \Dmorenof\SdkRuntime\DTO
+final class Configurations extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

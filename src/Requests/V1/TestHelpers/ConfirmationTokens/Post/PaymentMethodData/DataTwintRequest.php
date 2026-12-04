@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class DataTwintRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataTwintRequest extends \SDKGenerator\Runtime\DTO
 {
 }

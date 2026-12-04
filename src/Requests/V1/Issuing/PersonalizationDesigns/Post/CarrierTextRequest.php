@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\PersonalizationDesigns\Post;
  *
  * Hash containing carrier text, for use with physical bundles that support carrier text.
  */
-final class CarrierTextRequest extends \Dmorenof\SdkRuntime\DTO
+final class CarrierTextRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Issuing\PersonalizationDesigns\Post\CarrierText\FooterBodyRequest $footer_body;
     public \StripeSDK\Requests\V1\Issuing\PersonalizationDesigns\Post\CarrierText\FooterTitleRequest $footer_title;

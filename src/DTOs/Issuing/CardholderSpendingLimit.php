@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderSpendingLimit
  */
-final class CardholderSpendingLimit extends \Dmorenof\SdkRuntime\DTO
+final class CardholderSpendingLimit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

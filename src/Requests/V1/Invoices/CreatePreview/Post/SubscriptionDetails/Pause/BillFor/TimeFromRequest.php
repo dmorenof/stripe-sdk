@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails\
 /**
  * unused_time_from_param
  */
-final class TimeFromRequest extends \Dmorenof\SdkRuntime\DTO
+final class TimeFromRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

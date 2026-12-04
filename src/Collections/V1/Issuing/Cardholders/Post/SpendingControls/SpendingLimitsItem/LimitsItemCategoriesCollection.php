@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsItem;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsItem\LimitsItemCategoriesEnum> */
-final class LimitsItemCategoriesCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsItem\LimitsItemCategoriesEnum> */
+final class LimitsItemCategoriesCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsItem\LimitsItemCategoriesEnum::class;
     protected const array ITEM_VALIDATION = [

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details about the shipping address for a 3DS Authentication.
  */
-final class ShippingAddress extends \Dmorenof\SdkRuntime\DTO
+final class ShippingAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

@@ -19,7 +19,7 @@ namespace StripeSDK\DTOs\Identity;
  *
  * Related guide: [The Verification Sessions API](https://docs.stripe.com/identity/verification-sessions)
  */
-final class VerificationSession extends \Dmorenof\SdkRuntime\DTO
+final class VerificationSession extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BalanceSettings\Post\Payments;
 /**
  * payouts
  */
-final class PaymentsPayoutsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPayoutsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor' => [

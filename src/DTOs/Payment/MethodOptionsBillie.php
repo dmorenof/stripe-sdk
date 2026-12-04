@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_billie
  */
-final class MethodOptionsBillie extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsBillie extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

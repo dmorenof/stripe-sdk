@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourcePayments
  */
-final class SettingsResourcePayments extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourcePayments extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'settlement_timing',

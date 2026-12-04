@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * An issuing token object is created when an issued card is added to a digital wallet. As a [card issuer](https://docs.stripe.com/issuing), you can [view and manage these tokens](https://docs.stripe.com/issuing/controls/token-management) through Stripe.
  */
-final class Token extends \Dmorenof\SdkRuntime\DTO
+final class Token extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'card',

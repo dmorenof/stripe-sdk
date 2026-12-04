@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * A hash of account group type to tokens. These are account groups this account should be added to.
  */
-final class AccountsGroupsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsGroupsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\Post\Groups\PaymentsPricingRequest $payments_pricing;
 }

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the customer portal is enabled.
  */
-final class SessionResourceComponentsResourceCustomerPortal extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceCustomerPortal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

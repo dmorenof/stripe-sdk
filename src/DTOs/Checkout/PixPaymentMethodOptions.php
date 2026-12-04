@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutPixPaymentMethodOptions
  */
-final class PixPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PixPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Determines if the amount includes the IOF tax.

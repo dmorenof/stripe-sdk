@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOptions;
 
-final class OptionsKonbiniRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsKonbiniRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsKonbiniRequest6Variant1\Request6Variant1Request::class, \StripeSDK\Enums\OptionsKonbiniRequest6Variant2\Request6Variant2Enum::class];
     protected const array SELECTOR = [

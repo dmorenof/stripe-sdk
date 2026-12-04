@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_promptpay
  */
-final class MethodDetailsPromptpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPromptpay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

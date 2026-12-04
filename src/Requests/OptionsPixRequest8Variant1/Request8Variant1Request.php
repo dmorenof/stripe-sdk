@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsPixRequest8Variant1;
 /**
  * subscription_payment_method_options_param
  */
-final class Request8Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request8Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public int $expires_after_seconds;
     public \StripeSDK\Requests\OptionsPixRequest8Variant1\MandateOptionsRequest $mandate_options;

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * Options to configure Radar. See [Radar Session](https://docs.stripe.com/radar/radar-session) for more information.
  */
-final class RadarOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class RadarOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'session' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Account\BrandingSettings;
 
-final class IconDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class IconDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class, 'null'];
     protected const array SELECTOR = [

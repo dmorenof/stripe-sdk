@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\AddLines\Post\LinesItem;
 /**
  * pricing_param
  */
-final class LinesItemPricingRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinesItemPricingRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

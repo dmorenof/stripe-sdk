@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Persons\ByPerson\Post\UsCfpbD
 /**
  * us_cfpb_race_details_specs
  */
-final class RaceDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class RaceDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'race_other' => [

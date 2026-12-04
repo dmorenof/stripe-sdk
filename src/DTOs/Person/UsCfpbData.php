@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Person;
 /**
  * PersonUSCfpbData
  */
-final class UsCfpbData extends \Dmorenof\SdkRuntime\DTO
+final class UsCfpbData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'self_identified_gender' => [

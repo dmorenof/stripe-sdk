@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\AddIn
 /**
  * invoice_item_period_start
  */
-final class PeriodStartRequest extends \Dmorenof\SdkRuntime\DTO
+final class PeriodStartRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

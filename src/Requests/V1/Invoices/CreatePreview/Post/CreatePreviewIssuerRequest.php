@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post;
  *
  * The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
  */
-final class CreatePreviewIssuerRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreatePreviewIssuerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

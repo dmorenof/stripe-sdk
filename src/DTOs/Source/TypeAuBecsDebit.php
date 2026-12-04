@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeAuBecsDebit extends \Dmorenof\SdkRuntime\DTO
+final class TypeAuBecsDebit extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bsb_number;
     public ?string $fingerprint;

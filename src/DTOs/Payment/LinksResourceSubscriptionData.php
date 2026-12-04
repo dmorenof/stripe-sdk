@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceSubscriptionData
  */
-final class LinksResourceSubscriptionData extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceSubscriptionData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'invoice_settings',

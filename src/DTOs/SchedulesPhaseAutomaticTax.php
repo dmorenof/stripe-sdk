@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * SchedulesPhaseAutomaticTax
  */
-final class SchedulesPhaseAutomaticTax extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesPhaseAutomaticTax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

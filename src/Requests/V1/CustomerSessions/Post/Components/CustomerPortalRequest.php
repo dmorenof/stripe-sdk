@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components;
 /**
  * customer_portal_param
  */
-final class CustomerPortalRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerPortalRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

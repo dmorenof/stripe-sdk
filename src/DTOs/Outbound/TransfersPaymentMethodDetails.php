@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Outbound;
 /**
  * OutboundTransfersPaymentMethodDetails
  */
-final class TransfersPaymentMethodDetails extends \Dmorenof\SdkRuntime\DTO
+final class TransfersPaymentMethodDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_details',

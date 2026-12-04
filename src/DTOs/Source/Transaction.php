@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Source;
  * multiple transactions. As such, sources can have multiple associated
  * transactions.
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

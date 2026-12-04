@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InboundTransfers
  */
-final class InboundTransfers extends \Dmorenof\SdkRuntime\DTO
+final class InboundTransfers extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_details',

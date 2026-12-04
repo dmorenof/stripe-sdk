@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoiceitems\ByInvoiceitem\Post;
  *
  * The pricing information for the invoice item.
  */
-final class ByInvoiceitemPricingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByInvoiceitemPricingRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

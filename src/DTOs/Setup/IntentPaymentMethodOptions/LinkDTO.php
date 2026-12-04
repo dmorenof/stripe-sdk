@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Setup\IntentPaymentMethodOptions;
 
-final class LinkDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class LinkDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsLink::class, \StripeSDK\DTOs\Setup\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

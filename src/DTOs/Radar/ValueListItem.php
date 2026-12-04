@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Radar;
  *
  * Related guide: [Managing list items](https://docs.stripe.com/radar/lists#managing-list-items)
  */
-final class ValueListItem extends \Dmorenof\SdkRuntime\DTO
+final class ValueListItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

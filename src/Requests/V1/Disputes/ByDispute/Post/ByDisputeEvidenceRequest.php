@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Disputes\ByDispute\Post;
  *
  * Evidence to upload, to respond to a dispute. Updating any field in the hash will submit all fields in the hash for review. The combined character count of all fields is limited to 150,000.
  */
-final class ByDisputeEvidenceRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByDisputeEvidenceRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'access_activity_log' => [

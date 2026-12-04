@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PauseSchedulesRequestVariant1ItemResumeRequestVaria
 /**
  * resume_settings_params
  */
-final class PauseSchedulesRequestVariant1ItemResumeRequestVariant1SettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PauseSchedulesRequestVariant1ItemResumeRequestVariant1SettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\PauseSchedulesRequestVariant1ItemResumeRequestVariant1\Settings\CycleAnchorEnum $billing_cycle_anchor;
     public \StripeSDK\Enums\PauseSchedulesRequestVariant1ItemResumeRequestVariant1\Settings\PaymentBehaviorEnum $payment_behavior;

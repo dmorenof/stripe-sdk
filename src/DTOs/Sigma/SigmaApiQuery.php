@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Sigma;
  *
  * A saved query object represents a query that can be executed for a run.
  */
-final class SigmaApiQuery extends \Dmorenof\SdkRuntime\DTO
+final class SigmaApiQuery extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

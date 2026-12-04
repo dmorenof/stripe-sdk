@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * setup_intent_payment_method_options_param
  */
-final class AcssDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcssDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodOptions\AcssDebit\DebitCurrencyEnum $currency;
     public \StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodOptions\AcssDebit\MandateOptionsRequest $mandate_options;

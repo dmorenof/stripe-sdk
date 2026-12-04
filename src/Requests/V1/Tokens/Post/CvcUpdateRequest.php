@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post;
  *
  * The updated CVC value this token represents.
  */
-final class CvcUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class CvcUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cvc',

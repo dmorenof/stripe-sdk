@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Details of an rejected outcome attached to this payment evaluation.
  */
-final class Rejected extends \Dmorenof\SdkRuntime\DTO
+final class Rejected extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\RejectedCard $card;
 

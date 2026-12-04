@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities;
 /**
  * capability_param
  */
-final class AppDistributionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AppDistributionRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

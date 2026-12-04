@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutAlmaPaymentMethodOptions
  */
-final class AlmaPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class AlmaPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

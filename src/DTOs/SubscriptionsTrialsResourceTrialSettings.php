@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Configures how this subscription behaves during the trial period.
  */
-final class SubscriptionsTrialsResourceTrialSettings extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsTrialsResourceTrialSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_behavior',

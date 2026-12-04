@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\SubscriptionItems\ByItem\Post;
  *
  * Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline. You can use either `price` or `price_data`, but not both, to set or change this item's price. If you're updating an existing item without changing its price, omit both.
  */
-final class PriceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PriceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

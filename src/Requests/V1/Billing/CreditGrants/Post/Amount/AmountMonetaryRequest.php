@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Billing\CreditGrants\Post\Amount;
 /**
  * monetary_amount_param
  */
-final class AmountMonetaryRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmountMonetaryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

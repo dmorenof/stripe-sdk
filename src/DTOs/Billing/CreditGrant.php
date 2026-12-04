@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * Related guide: [Billing credits](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)
  */
-final class CreditGrant extends \Dmorenof\SdkRuntime\DTO
+final class CreditGrant extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

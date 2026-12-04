@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalLoginPage
  */
-final class LoginPage extends \Dmorenof\SdkRuntime\DTO
+final class LoginPage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

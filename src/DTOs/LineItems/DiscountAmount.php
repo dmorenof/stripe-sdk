@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LineItems;
 /**
  * LineItemsDiscountAmount
  */
-final class DiscountAmount extends \Dmorenof\SdkRuntime\DTO
+final class DiscountAmount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

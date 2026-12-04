@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoVerificationSessionOptions
  */
-final class VerificationSessionOptions extends \Dmorenof\SdkRuntime\DTO
+final class VerificationSessionOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Gelato\SessionDocumentOptions $document;
     public \StripeSDK\DTOs\Gelato\SessionEmailOptions $email;

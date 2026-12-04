@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionTreasury
  */
-final class TransactionTreasury extends \Dmorenof\SdkRuntime\DTO
+final class TransactionTreasury extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'received_credit' => [

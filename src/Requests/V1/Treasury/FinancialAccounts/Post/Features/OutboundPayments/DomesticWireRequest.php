@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features\Outboun
 /**
  * access
  */
-final class DomesticWireRequest extends \Dmorenof\SdkRuntime\DTO
+final class DomesticWireRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

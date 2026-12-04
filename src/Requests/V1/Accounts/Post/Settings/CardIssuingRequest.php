@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings;
 /**
  * card_issuing_settings_specs
  */
-final class CardIssuingRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardIssuingRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\Post\Settings\CardIssuing\TosAcceptanceRequest $tos_acceptance;
 }

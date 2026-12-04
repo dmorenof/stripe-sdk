@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * Iban Records contain E.U. bank account details per the SEPA format.
  */
-final class IbanRecord extends \Dmorenof\SdkRuntime\DTO
+final class IbanRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

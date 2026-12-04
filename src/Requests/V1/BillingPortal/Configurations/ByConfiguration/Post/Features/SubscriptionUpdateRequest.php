@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
 /**
  * subscription_update_updating_param
  */
-final class SubscriptionUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\BillingPortal\Configurations\ByConfiguration\Post\Features\SubscriptionUpdate\CycleAnchorEnum $billing_cycle_anchor;
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\Features\SubscriptionUpdate\AllowedUpdatesRequest $default_allowed_updates;

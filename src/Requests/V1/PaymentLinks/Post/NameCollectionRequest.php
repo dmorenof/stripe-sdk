@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
  *
  * Controls settings applied for collecting the customer's name.
  */
-final class NameCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class NameCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentLinks\Post\NameCollection\CollectionBusinessRequest $business;
     public \StripeSDK\Requests\V1\PaymentLinks\Post\NameCollection\CollectionIndividualRequest $individual;

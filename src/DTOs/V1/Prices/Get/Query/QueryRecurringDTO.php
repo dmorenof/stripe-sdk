@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Prices\Get\Query;
 /**
  * all_prices_recurring_params
  */
-final class QueryRecurringDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryRecurringDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'meter' => [

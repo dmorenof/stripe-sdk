@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
  *
  * We recommend that you review your privacy policy and check with your legal contacts.
  */
-final class NumberCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class NumberCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

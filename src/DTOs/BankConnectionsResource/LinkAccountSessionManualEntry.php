@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceLinkAccountSessionManualEntry
  */
-final class LinkAccountSessionManualEntry extends \Dmorenof\SdkRuntime\DTO
+final class LinkAccountSessionManualEntry extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls how manual entry of bank account details is presented to the user.

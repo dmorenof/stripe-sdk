@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Products\Post;
  *
  * The dimensions of this product for shipping purposes.
  */
-final class PackageDimensionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PackageDimensionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'height',

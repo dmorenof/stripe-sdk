@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsKakaoPayPaymentMethodOptions
  */
-final class FlowsPrivatePaymentMethodsKakaoPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsKakaoPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

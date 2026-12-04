@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * SigmaScheduledQueryRunError
  */
-final class SigmaScheduledQueryRunError extends \Dmorenof\SdkRuntime\DTO
+final class SigmaScheduledQueryRunError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

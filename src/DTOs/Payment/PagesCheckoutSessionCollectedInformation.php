@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCollectedInformation
  */
-final class PagesCheckoutSessionCollectedInformation extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCollectedInformation extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'business_name' => [

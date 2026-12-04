@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutUPIPaymentMethodOptions
  */
-final class UpiPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class UpiPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Mandate\OptionsUpi $mandate_options;
     /**

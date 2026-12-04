@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalSubscriptionCancellationReason
  */
-final class SubscriptionCancellationReason extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionCancellationReason extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

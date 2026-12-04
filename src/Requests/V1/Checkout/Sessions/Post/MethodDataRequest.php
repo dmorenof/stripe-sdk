@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * This parameter allows you to set some attributes on the payment method created during a Checkout session.
  */
-final class MethodDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodData\AllowRedisplayEnum $allow_redisplay;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\BillingPortal;
  *
  * A portal configuration describes the functionality and behavior you embed in a portal session. Related guide: [Configure the customer portal](/customer-management/configure-portal).
  */
-final class Configuration extends \Dmorenof\SdkRuntime\DTO
+final class Configuration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

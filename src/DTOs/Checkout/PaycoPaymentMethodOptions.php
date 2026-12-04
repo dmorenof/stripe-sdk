@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutPaycoPaymentMethodOptions
  */
-final class PaycoPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PaycoPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

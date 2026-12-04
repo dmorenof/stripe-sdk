@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodData\BillingDetails;
 
-final class DetailsAddressRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class DetailsAddressRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DetailsAddressRequest9Variant1\Request9Variant1Request::class, \StripeSDK\Enums\DetailsAddressRequest9Variant2\Request9Variant2Enum::class];
     protected const array SELECTOR = [

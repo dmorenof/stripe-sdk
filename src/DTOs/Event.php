@@ -26,7 +26,7 @@ namespace StripeSDK\DTOs;
  * You can access events through the [Retrieve Event API](https://docs.stripe.com/api/events#retrieve_event)
  * for 30 days.
  */
-final class Event extends \Dmorenof\SdkRuntime\DTO
+final class Event extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

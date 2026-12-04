@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_ideal
  */
-final class AttemptPaymentMethodDetailsIdeal extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsIdeal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'iban_last4' => [

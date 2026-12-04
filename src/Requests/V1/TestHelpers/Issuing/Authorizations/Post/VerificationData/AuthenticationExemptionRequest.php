@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\Verifica
 /**
  * authentication_exemption_specs
  */
-final class AuthenticationExemptionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationExemptionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'claimed_by',

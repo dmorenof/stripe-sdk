@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodData;
 /**
  * billing_details_inner_params
  */
-final class BillingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tax_id' => [

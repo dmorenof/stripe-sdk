@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post;
  *
  * The PII this token represents.
  */
-final class TokensPiiRequest extends \Dmorenof\SdkRuntime\DTO
+final class TokensPiiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id_number' => [

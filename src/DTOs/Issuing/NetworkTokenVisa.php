@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingNetworkTokenVisa
  */
-final class NetworkTokenVisa extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenVisa extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'token_reference_id',

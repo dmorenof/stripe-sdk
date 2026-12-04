@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingPersonalizationDesignPreferences
  */
-final class PersonalizationDesignPreferences extends \Dmorenof\SdkRuntime\DTO
+final class PersonalizationDesignPreferences extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'is_default',

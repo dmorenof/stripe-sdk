@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\SubscriptionData;
 
-final class DataMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class DataMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DataMetadataRequest9Variant1Map\Variant1MapRequest::class, \StripeSDK\Enums\DataMetadataRequest9Variant2\Request9Variant2Enum::class];
     protected const array SELECTOR = [

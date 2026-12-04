@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post;
  *
  * Details about the Client Device Metadata to associate with the payment evaluation.
  */
-final class MetadataDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MetadataDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'radar_session',

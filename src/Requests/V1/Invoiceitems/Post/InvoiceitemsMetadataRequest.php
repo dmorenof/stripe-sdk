@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Invoiceitems\Post;
 
-final class InvoiceitemsMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class InvoiceitemsMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\InvoiceitemsMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\InvoiceitemsMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

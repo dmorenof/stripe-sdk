@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFuelData
  */
-final class TransactionFuelData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFuelData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

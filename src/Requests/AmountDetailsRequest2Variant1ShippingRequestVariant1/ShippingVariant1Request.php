@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\AmountDetailsRequest2Variant1ShippingRequestVariant
 /**
  * amount_details_shipping_param
  */
-final class ShippingVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ShippingVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\AmountDetailsRequest2Variant1ShippingRequestVariant1\AmountDetailsRequest2Variant1ShippingRequestVariant1AmountRequest $amount;
     public \StripeSDK\Requests\AmountDetailsRequest2Variant1ShippingRequestVariant1\PostalCodeRequest $from_postal_code;

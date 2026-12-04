@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationTreasury
  */
-final class AuthorizationTreasury extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationTreasury extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'received_credits',

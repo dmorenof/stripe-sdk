@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `konbini` PaymentMethod, this hash contains details about the Konbini payment method.
  */
-final class PaymentMethodsKonbiniRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsKonbiniRequest extends \SDKGenerator\Runtime\DTO
 {
 }

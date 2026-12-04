@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Setup;
  * SetupAttempts to inspect details of a specific attempt at setting up a
  * payment method using a SetupIntent.
  */
-final class Attempt extends \Dmorenof\SdkRuntime\DTO
+final class Attempt extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

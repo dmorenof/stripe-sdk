@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * InvoiceThresholdReason
  */
-final class ThresholdReason extends \Dmorenof\SdkRuntime\DTO
+final class ThresholdReason extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'item_reasons',
@@ -26,7 +26,7 @@ final class ThresholdReason extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'amount_gte' => $value === null || is_int($value) ? $this->amount_gte = $value : parent::assignMember($name, $value),
-            'item_reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->item_reasons = new \StripeSDK\Collections\Invoice\ThresholdReason\ReasonsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\ItemThresholdReason::class)) : parent::assignMember($name, $value),
+            'item_reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->item_reasons = new \StripeSDK\Collections\Invoice\ThresholdReason\ReasonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\ItemThresholdReason::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

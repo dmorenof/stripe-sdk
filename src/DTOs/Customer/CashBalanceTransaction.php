@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Customer;
  * represent when funds are moved into or out of this balance. This includes funding by the customer, allocation
  * to payments, and refunds to the customer.
  */
-final class CashBalanceTransaction extends \Dmorenof\SdkRuntime\DTO
+final class CashBalanceTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryReceivedDebitsResourceStatusTransitions
  */
-final class ReceivedDebitsResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedDebitsResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp describing when the DebitReversal changed status to `completed`.

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\Subscriptio
 /**
  * subscription_update_confirm_discount_params
  */
-final class ConfirmDiscountsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmDiscountsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'coupon' => [

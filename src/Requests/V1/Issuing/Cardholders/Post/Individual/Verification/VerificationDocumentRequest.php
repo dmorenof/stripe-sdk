@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\Post\Individual\Verification
 /**
  * person_verification_document_param
  */
-final class VerificationDocumentRequest extends \Dmorenof\SdkRuntime\DTO
+final class VerificationDocumentRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'back' => [

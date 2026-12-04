@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the active entitlements is enabled.
  */
-final class SessionResourceComponentsResourceActiveEntitlements extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceActiveEntitlements extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

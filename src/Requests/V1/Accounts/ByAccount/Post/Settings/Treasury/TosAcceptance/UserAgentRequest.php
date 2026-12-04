@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\Treasury\TosAcceptance;
 
-final class UserAgentRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class UserAgentRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\Request4Variant2Enum::class];
     protected const array SELECTOR = [

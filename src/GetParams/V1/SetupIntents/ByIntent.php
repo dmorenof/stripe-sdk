@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\SetupIntents;
 
-final class ByIntent extends \Dmorenof\SdkRuntime\DTO
+final class ByIntent extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

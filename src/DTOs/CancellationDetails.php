@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * CancellationDetails
  */
-final class CancellationDetails extends \Dmorenof\SdkRuntime\DTO
+final class CancellationDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'comment' => [

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_payco
  */
-final class MethodPayco extends \Dmorenof\SdkRuntime\DTO
+final class MethodPayco extends \SDKGenerator\Runtime\DTO
 {
 }

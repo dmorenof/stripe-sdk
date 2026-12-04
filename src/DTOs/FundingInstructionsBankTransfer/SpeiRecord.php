@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * SPEI Records contain Mexico bank account details per the SPEI format.
  */
-final class SpeiRecord extends \Dmorenof\SdkRuntime\DTO
+final class SpeiRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

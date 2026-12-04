@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Treasury\OutboundTransfers\Post\DestinationPaymentMethodOptions;
 
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class BankAccountRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\Request21Variant1Request::class, \StripeSDK\Enums\BankAccountRequest21Variant2\Request21Variant2Enum::class];
     protected const array SELECTOR = [

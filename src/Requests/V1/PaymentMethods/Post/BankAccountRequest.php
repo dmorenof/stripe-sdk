@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an nz_bank_account PaymentMethod, this hash contains details about the nz_bank_account payment method.
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

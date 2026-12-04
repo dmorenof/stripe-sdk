@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\Restrictions;
 /**
  * completed_sessions_params
  */
-final class CompletedSessionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompletedSessionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'limit',

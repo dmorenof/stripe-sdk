@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountTOSAcceptance
  */
-final class TosAcceptance extends \Dmorenof\SdkRuntime\DTO
+final class TosAcceptance extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip' => [

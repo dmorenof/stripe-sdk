@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\Post;
  *
  * Settings for automatic tax lookup for this invoice.
  */
-final class AutomaticTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class AutomaticTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

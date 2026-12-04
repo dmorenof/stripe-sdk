@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_intent_payment_method_options_param
  */
-final class CashappVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CashappVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsCashappRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\OptionsCashappRequestVariant1\FutureUsageEnum $setup_future_usage;

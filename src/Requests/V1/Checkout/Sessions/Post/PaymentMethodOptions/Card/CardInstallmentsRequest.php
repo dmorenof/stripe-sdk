@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\Card
 /**
  * installments_param
  */
-final class CardInstallmentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardInstallmentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

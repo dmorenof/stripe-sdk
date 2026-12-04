@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PersonsDobRequestVariant1;
 /**
  * date_of_birth_specs
  */
-final class DobVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DobVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day',

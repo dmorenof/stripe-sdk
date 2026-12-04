@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Identity;
 
-final class VerificationReports extends \Dmorenof\SdkRuntime\DTO
+final class VerificationReports extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

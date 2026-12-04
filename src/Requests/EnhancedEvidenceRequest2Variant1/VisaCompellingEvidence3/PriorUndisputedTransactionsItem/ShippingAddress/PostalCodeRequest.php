@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EnhancedEvidenceRequest2Variant1\VisaCompellingEvidence3\PriorUndisputedTransactionsItem\ShippingAddress;
 
-final class PostalCodeRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class PostalCodeRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\PostalCodeRequest4Variant2\Request4Variant2Enum::class];
     protected const array SELECTOR = [

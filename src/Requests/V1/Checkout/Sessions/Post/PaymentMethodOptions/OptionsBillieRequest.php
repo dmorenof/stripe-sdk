@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsBillieRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsBillieRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Billie\CaptureMethodEnum $capture_method;
 

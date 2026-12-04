@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Terminal;
  *
  * Returns redirect links used for onboarding onto Tap to Pay on iPhone.
  */
-final class OnboardingLink extends \Dmorenof\SdkRuntime\DTO
+final class OnboardingLink extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'link_options',

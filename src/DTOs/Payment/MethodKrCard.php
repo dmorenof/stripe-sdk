@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_kr_card
  */
-final class MethodKrCard extends \Dmorenof\SdkRuntime\DTO
+final class MethodKrCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'last4' => [

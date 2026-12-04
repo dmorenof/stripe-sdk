@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Billing\CreditBalanceSummary\Get\Query\Filter\Applic
 /**
  * applicable_price_param
  */
-final class ScopePricesDTO extends \Dmorenof\SdkRuntime\DTO
+final class ScopePricesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

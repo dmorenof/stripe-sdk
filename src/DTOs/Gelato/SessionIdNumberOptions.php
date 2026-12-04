@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSessionIdNumberOptions
  */
-final class SessionIdNumberOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionIdNumberOptions extends \SDKGenerator\Runtime\DTO
 {
 }

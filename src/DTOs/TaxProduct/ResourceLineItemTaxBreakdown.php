@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceLineItemTaxBreakdown
  */
-final class ResourceLineItemTaxBreakdown extends \Dmorenof\SdkRuntime\DTO
+final class ResourceLineItemTaxBreakdown extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

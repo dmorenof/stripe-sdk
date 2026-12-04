@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * This hash contains details about the customer acceptance of the Mandate.
  */
-final class MandateDataResourceCustomerAcceptance extends \Dmorenof\SdkRuntime\DTO
+final class MandateDataResourceCustomerAcceptance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * customer_payment_source_bank_account
  */
-final class Request4Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

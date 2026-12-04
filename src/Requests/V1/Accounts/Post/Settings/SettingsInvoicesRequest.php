@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings;
 /**
  * invoices_settings_specs_create
  */
-final class SettingsInvoicesRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsInvoicesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Accounts\Post\Settings\Invoices\MethodSaveEnum $hosted_payment_method_save;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Treasury\ReceivedCredits\Get\Query;
 /**
  * linked_flows_param
  */
-final class LinkedFlowsDTO extends \Dmorenof\SdkRuntime\DTO
+final class LinkedFlowsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source_flow_type',

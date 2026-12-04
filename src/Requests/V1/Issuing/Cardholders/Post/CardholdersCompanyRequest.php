@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\Post;
  *
  * Additional information about a `company` cardholder.
  */
-final class CardholdersCompanyRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardholdersCompanyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tax_id' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities;
 /**
  * capability_param
  */
-final class Value1099KRequest extends \Dmorenof\SdkRuntime\DTO
+final class Value1099KRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

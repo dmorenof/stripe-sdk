@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutNaverPayPaymentMethodOptions
  */
-final class NaverPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class NaverPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

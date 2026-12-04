@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\SavedPaymentMethodOptions
  *
  * Controls saved payment method settings for the session. Only available in `payment` and `subscription` mode.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\Checkout\Sessions\Post\SavedPaymentMethodOptions\RedisplayFiltersCollection $allow_redisplay_filters;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\SavedPaymentMethodOptions\MethodRemoveEnum $payment_method_remove;

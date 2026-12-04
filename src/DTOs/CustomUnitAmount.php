@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * CustomUnitAmount
  */
-final class CustomUnitAmount extends \Dmorenof\SdkRuntime\DTO
+final class CustomUnitAmount extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The maximum unit amount the customer can specify for this item.

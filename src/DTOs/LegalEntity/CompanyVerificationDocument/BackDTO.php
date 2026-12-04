@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\LegalEntity\CompanyVerificationDocument;
 
-final class BackDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class BackDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class, 'null'];
     protected const array SELECTOR = [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\SubscriptionsResource\BillingSchedulesAppliesTo;
 
-final class PriceDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class PriceDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Price::class, 'null'];
     protected const array SELECTOR = [

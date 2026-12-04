@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
 /**
  * SubscriptionsResourceBillingModeFlexible
  */
-final class BillingModeFlexible extends \Dmorenof\SdkRuntime\DTO
+final class BillingModeFlexible extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls how invoices and invoice items display proration amounts and discount amounts.

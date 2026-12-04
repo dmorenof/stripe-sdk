@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedInstantPayoutsPromotionFeatures
  */
-final class InstantPayoutsPromotionFeatures extends \Dmorenof\SdkRuntime\DTO
+final class InstantPayoutsPromotionFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'disable_stripe_user_authentication',

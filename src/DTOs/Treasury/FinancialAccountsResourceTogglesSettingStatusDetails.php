@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Additional details on the FinancialAccount Features information.
  */
-final class FinancialAccountsResourceTogglesSettingStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceTogglesSettingStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

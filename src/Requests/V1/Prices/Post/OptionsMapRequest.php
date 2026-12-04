@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Prices\Post;
 
-/** @extends \Dmorenof\SdkRuntime\Map<\StripeSDK\Requests\V1\Prices\Post\OptionsValueRequest> */
-final class OptionsMapRequest extends \Dmorenof\SdkRuntime\Map
+/** @extends \SDKGenerator\Runtime\Map<\StripeSDK\Requests\V1\Prices\Post\OptionsValueRequest> */
+final class OptionsMapRequest extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = '\\StripeSDK\\Requests\\V1\\Prices\\Post\\OptionsValueRequest';
     protected const bool VALUE_NULLABLE = false;

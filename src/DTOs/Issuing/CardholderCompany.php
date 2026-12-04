@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderCompany
  */
-final class CardholderCompany extends \Dmorenof\SdkRuntime\DTO
+final class CardholderCompany extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tax_id_provided',

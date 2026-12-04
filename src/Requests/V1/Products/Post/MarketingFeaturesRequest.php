@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Products\Post;
 /**
  * features
  */
-final class MarketingFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class MarketingFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

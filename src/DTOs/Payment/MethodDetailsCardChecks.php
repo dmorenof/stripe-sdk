@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_checks
  */
-final class MethodDetailsCardChecks extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardChecks extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1_check' => [

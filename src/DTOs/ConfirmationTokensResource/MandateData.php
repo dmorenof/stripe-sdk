@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * Data used for generating a Mandate.
  */
-final class MandateData extends \Dmorenof\SdkRuntime\DTO
+final class MandateData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer_acceptance',

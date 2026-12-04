@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_sepa_debit
  */
-final class MethodSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class MethodSepaDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_code' => [

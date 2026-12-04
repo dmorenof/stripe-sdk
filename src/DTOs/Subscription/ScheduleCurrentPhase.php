@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionScheduleCurrentPhase
  */
-final class ScheduleCurrentPhase extends \Dmorenof\SdkRuntime\DTO
+final class ScheduleCurrentPhase extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

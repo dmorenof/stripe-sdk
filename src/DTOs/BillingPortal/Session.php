@@ -22,7 +22,7 @@ namespace StripeSDK\DTOs\BillingPortal;
  *
  * Related guide: [Customer management](/customer-management)
  */
-final class Session extends \Dmorenof\SdkRuntime\DTO
+final class Session extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'configuration',

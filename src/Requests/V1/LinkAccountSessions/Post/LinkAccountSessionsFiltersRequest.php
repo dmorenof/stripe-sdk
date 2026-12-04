@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\LinkAccountSessions\Post;
  *
  * Filters to restrict the kinds of accounts to collect.
  */
-final class LinkAccountSessionsFiltersRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinkAccountSessionsFiltersRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

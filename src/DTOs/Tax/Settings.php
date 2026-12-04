@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * Related guide: [Using the Settings API](https://docs.stripe.com/tax/settings-api)
  */
-final class Settings extends \Dmorenof\SdkRuntime\DTO
+final class Settings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'defaults',

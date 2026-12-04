@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\CreditNotes\Preview\Lines\Get\Query\RefundsItem;
 /**
  * payment_record_refund_params
  */
-final class RecordRefundDTO extends \Dmorenof\SdkRuntime\DTO
+final class RecordRefundDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_record',

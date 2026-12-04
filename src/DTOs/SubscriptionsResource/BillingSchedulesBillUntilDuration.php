@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Configures the `bill_until` date based on the provided `interval` and `interval_count`.
  */
-final class BillingSchedulesBillUntilDuration extends \Dmorenof\SdkRuntime\DTO
+final class BillingSchedulesBillUntilDuration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

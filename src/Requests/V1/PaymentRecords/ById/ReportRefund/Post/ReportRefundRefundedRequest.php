@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportRefund\Post;
  *
  * Information about the payment attempt refund.
  */
-final class ReportRefundRefundedRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportRefundRefundedRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'refunded_at',

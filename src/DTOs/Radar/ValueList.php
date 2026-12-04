@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Radar;
  *
  * Related guide: [Default Stripe lists](https://docs.stripe.com/radar/lists#managing-list-items)
  */
-final class ValueList extends \Dmorenof\SdkRuntime\DTO
+final class ValueList extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'alias',

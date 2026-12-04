@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourcePhoneNumberCollection
  */
-final class LinksResourcePhoneNumberCollection extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourcePhoneNumberCollection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

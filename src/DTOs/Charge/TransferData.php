@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Charge;
 /**
  * ChargeTransferData
  */
-final class TransferData extends \Dmorenof\SdkRuntime\DTO
+final class TransferData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

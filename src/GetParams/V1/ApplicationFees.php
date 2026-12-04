@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1;
 
-final class ApplicationFees extends \Dmorenof\SdkRuntime\DTO
+final class ApplicationFees extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

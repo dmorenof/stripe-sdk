@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features;
 /**
  * access
  */
-final class StripeFlowsRequest extends \Dmorenof\SdkRuntime\DTO
+final class StripeFlowsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

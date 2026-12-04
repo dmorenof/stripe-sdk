@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Change to a FinancialAccount's balance
  */
-final class TransactionsResourceBalanceImpact extends \Dmorenof\SdkRuntime\DTO
+final class TransactionsResourceBalanceImpact extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cash',

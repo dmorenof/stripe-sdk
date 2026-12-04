@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsSunbitRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsSunbitRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Sunbit\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Sunbit\FutureUsageEnum $setup_future_usage;

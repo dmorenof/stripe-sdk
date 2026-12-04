@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card_wallet_visa_checkout
  */
-final class MethodCardWalletVisaCheckout extends \Dmorenof\SdkRuntime\DTO
+final class MethodCardWalletVisaCheckout extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

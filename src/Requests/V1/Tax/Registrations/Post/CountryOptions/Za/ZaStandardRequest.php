@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Za;
 /**
  * standard
  */
-final class ZaStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class ZaStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tax\Registrations\Post\CountryOptions\Za\Standard\SupplySchemeEnum $place_of_supply_scheme;
 

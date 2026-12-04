@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Treasury;
 
-final class Transactions extends \Dmorenof\SdkRuntime\DTO
+final class Transactions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'financial_account',

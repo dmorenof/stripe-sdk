@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * ABA Records contain U.S. bank account details per the ABA format.
  */
-final class AbaRecord extends \Dmorenof\SdkRuntime\DTO
+final class AbaRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

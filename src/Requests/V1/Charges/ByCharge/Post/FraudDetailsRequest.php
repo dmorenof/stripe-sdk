@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Charges\ByCharge\Post;
  *
  * A set of key-value pairs you can attach to a charge giving information about its riskiness. If you believe a charge is fraudulent, include a `user_report` key with a value of `fraudulent`. If you believe a charge is safe, include a `user_report` key with a value of `safe`. Stripe will use the information you send to improve our fraud detection algorithms.
  */
-final class FraudDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class FraudDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_report',

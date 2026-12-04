@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * amazon_pay_underlying_payment_method_funding_details
  */
-final class AmazonPayUnderlyingPaymentMethodFundingDetails extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPayUnderlyingPaymentMethodFundingDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodDetailsPassthroughCard $card;
     /**

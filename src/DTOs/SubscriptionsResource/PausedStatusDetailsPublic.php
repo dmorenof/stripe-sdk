@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Indicates when and why the subscription transitioned to the paused status.
  */
-final class PausedStatusDetailsPublic extends \Dmorenof\SdkRuntime\DTO
+final class PausedStatusDetailsPublic extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'subscription',

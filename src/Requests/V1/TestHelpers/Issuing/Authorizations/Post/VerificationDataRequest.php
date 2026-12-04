@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post;
  *
  * Verifications that Stripe performed on information that the cardholder provided to the merchant.
  */
-final class VerificationDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class VerificationDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\TestHelpers\Issuing\Authorizations\Post\VerificationData\Line1CheckEnum $address_line1_check;
     public \StripeSDK\Enums\V1\TestHelpers\Issuing\Authorizations\Post\VerificationData\CodeCheckEnum $address_postal_code_check;

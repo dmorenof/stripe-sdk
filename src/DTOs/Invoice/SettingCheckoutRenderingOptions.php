@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_setting_checkout_rendering_options
  */
-final class SettingCheckoutRenderingOptions extends \Dmorenof\SdkRuntime\DTO
+final class SettingCheckoutRenderingOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'amount_tax_display' => [

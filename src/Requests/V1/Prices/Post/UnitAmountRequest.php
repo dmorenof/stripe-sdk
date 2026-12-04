@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Prices\Post;
  *
  * When set, provides configuration for the amount to be adjusted by the customer during Checkout Sessions and Payment Links.
  */
-final class UnitAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class UnitAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

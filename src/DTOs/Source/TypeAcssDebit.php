@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class TypeAcssDebit extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bank_address_city;
     public ?string $bank_address_line_1;

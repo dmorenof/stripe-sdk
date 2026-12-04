@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\MandateDataRequestVariant1;
 /**
  * customer_acceptance_param
  */
-final class CustomerAcceptanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerAcceptanceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

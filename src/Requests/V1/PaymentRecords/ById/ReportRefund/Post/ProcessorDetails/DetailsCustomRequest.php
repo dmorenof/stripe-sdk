@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportRefund\Post\ProcessorD
 /**
  * custom
  */
-final class DetailsCustomRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsCustomRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'refund_reference',

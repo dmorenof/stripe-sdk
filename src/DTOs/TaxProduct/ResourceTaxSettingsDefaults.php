@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxSettingsDefaults
  */
-final class ResourceTaxSettingsDefaults extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxSettingsDefaults extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'provider',

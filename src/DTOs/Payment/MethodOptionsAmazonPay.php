@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_amazon_pay
  */
-final class MethodOptionsAmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsAmazonPay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

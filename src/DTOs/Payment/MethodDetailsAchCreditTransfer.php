@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_ach_credit_transfer
  */
-final class MethodDetailsAchCreditTransfer extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAchCreditTransfer extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_number' => [

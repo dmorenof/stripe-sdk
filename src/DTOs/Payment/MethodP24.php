@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_p24
  */
-final class MethodP24 extends \Dmorenof\SdkRuntime\DTO
+final class MethodP24 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The customer's bank, if provided.

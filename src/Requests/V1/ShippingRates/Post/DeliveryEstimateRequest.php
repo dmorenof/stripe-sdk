@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ShippingRates\Post;
  *
  * The estimated range for how long shipping will take, meant to be displayable to the customer. This will appear on CheckoutSessions.
  */
-final class DeliveryEstimateRequest extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryEstimateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\ShippingRates\Post\DeliveryEstimate\EstimateMaximumRequest $maximum;
     public \StripeSDK\Requests\V1\ShippingRates\Post\DeliveryEstimate\EstimateMinimumRequest $minimum;

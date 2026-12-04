@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Issuing\Cards\ByCard\Post;
 
-final class ByCardMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ByCardMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ByCardMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\ByCardMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

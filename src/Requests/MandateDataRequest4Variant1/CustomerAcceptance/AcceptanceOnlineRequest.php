@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\MandateDataRequest4Variant1\CustomerAcceptance;
 /**
  * online_param
  */
-final class AcceptanceOnlineRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptanceOnlineRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip_address',

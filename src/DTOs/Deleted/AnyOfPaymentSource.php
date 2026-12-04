@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Deleted;
 
-final class AnyOfPaymentSource extends \Dmorenof\SdkRuntime\AnyOf
+final class AnyOfPaymentSource extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Deleted\BankAccount::class, \StripeSDK\DTOs\Deleted\Card::class];
     protected const array SELECTOR = [

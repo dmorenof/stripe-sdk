@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CardsCardRequestVariant1;
 /**
  * source_deprecated_card_network_token
  */
-final class NetworkTokenRequest extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'number' => [

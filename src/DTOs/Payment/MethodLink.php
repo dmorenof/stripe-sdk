@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_link
  */
-final class MethodLink extends \Dmorenof\SdkRuntime\DTO
+final class MethodLink extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

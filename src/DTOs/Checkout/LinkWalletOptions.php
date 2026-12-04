@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutLinkWalletOptions
  */
-final class LinkWalletOptions extends \Dmorenof\SdkRuntime\DTO
+final class LinkWalletOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Describes whether Checkout should display Link. Defaults to `auto`.

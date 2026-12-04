@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
 /**
  * SubscriptionsResourceSubscriptionPresentmentDetails
  */
-final class SubscriptionPresentmentDetails extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionPresentmentDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'presentment_currency',

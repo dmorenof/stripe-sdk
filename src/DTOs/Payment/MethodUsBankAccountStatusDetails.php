@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_us_bank_account_status_details
  */
-final class MethodUsBankAccountStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class MethodUsBankAccountStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodUsBankAccountBlocked $blocked;
 

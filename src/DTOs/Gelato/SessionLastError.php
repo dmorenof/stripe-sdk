@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Shows last VerificationSession error
  */
-final class SessionLastError extends \Dmorenof\SdkRuntime\DTO
+final class SessionLastError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reason' => [

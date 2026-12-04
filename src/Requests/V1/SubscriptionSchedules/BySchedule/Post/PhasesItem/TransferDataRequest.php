@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post\PhasesItem
 /**
  * transfer_data_specs
  */
-final class TransferDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

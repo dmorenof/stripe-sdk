@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Tax\Registrations\ById\Post;
 
-final class ExpiresAtRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ExpiresAtRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\ExpiresAtRequest6Variant1\Request6Variant1Enum::class, 'int', \StripeSDK\Enums\Request6Variant3Enum::class];
     protected const array SELECTOR = [

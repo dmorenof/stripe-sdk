@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutAfterpayClearpayPaymentMethodOptions
  */
-final class AfterpayClearpayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class AfterpayClearpayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

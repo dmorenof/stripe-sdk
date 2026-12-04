@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * linked_account_options_common
  */
-final class LinkedAccountOptionsCommon extends \Dmorenof\SdkRuntime\DTO
+final class LinkedAccountOptionsCommon extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'return_url' => [

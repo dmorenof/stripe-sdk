@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_bacs_debit
  */
-final class BacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'network_status',

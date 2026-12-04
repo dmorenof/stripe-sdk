@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * InvoiceSettingCustomField
  */
-final class SettingCustomField extends \Dmorenof\SdkRuntime\DTO
+final class SettingCustomField extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

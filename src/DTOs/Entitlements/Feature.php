@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Entitlements;
  * A feature represents a monetizable ability or functionality in your system.
  * Features can be assigned to products, and when those products are purchased, Stripe will create an entitlement to the feature for the purchasing customer.
  */
-final class Feature extends \Dmorenof\SdkRuntime\DTO
+final class Feature extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_revolut_pay
  */
-final class AttemptPaymentMethodDetailsRevolutPay extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsRevolutPay extends \SDKGenerator\Runtime\DTO
 {
 }

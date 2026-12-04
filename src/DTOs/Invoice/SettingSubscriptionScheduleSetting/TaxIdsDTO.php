@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Invoice\SettingSubscriptionScheduleSetting;
 
-final class TaxIdsDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class TaxIdsDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\TaxId::class, \StripeSDK\DTOs\Deleted\TaxId::class];
     protected const array SELECTOR = [

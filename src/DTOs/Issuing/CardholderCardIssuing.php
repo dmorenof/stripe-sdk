@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderCardIssuing
  */
-final class CardholderCardIssuing extends \Dmorenof\SdkRuntime\DTO
+final class CardholderCardIssuing extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Information about cardholder acceptance of Celtic [Authorized User Terms](https://docs.stripe.com/issuing/compliance-us#issuing-terms). Required for cards backed by a Celtic program.

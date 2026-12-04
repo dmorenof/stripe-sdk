@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a reader action to refund a payment
  */
-final class RefundPaymentAction extends \Dmorenof\SdkRuntime\DTO
+final class RefundPaymentAction extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The amount being refunded.

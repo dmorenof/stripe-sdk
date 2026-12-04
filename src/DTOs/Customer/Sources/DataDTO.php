@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Customer\Sources;
 
-final class DataDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DataDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\BankAccount::class, \StripeSDK\DTOs\Card::class, \StripeSDK\DTOs\Source::class];
     protected const array SELECTOR = [

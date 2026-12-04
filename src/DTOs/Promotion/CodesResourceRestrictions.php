@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Promotion;
 /**
  * PromotionCodesResourceRestrictions
  */
-final class CodesResourceRestrictions extends \Dmorenof\SdkRuntime\DTO
+final class CodesResourceRestrictions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'first_time_transaction',

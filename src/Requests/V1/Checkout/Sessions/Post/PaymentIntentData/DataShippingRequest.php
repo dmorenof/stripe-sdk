@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentIntentData;
 /**
  * shipping
  */
-final class DataShippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataShippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

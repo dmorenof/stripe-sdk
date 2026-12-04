@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post\Rendering;
 /**
  * rendering_pdf_param
  */
-final class RenderingPdfRequest extends \Dmorenof\SdkRuntime\DTO
+final class RenderingPdfRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Invoices\ByInvoice\Post\Rendering\Pdf\PageSizeEnum $page_size;
 

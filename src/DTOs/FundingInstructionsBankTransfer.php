@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * FundingInstructionsBankTransfer
  */
-final class FundingInstructionsBankTransfer extends \Dmorenof\SdkRuntime\DTO
+final class FundingInstructionsBankTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',
@@ -43,7 +43,7 @@ final class FundingInstructionsBankTransfer extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
-            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\FundingInstructionsBankTransfer\FinancialAddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\FundingInstructionsBankTransfer\FinancialAddress::class)) : parent::assignMember($name, $value),
+            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\FundingInstructionsBankTransfer\FinancialAddressesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\FundingInstructionsBankTransfer\FinancialAddress::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \StripeSDK\Enums\FundingInstructionsBankTransfer\TypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

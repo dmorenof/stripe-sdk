@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomFieldsRequest9Variant1Item;
 /**
  * custom_field_dropdown_param
  */
-final class CustomFieldsRequest9Variant1ItemDropdownRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsRequest9Variant1ItemDropdownRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'options',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\NotificationEventData;
 
-final class ObjectMap extends \Dmorenof\SdkRuntime\Map
+final class ObjectMap extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = 'mixed';
     protected const bool VALUE_NULLABLE = false;

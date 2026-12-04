@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\ConfirmPaymentIntent\P
  *
  * Configuration overrides for this confirmation, such as surcharge settings and return URL.
  */
-final class ConfirmConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $return_url;
 

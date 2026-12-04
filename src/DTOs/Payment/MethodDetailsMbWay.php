@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_mb_way
  */
-final class MethodDetailsMbWay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsMbWay extends \SDKGenerator\Runtime\DTO
 {
 }

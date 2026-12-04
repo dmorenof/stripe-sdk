@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\Post;
  *
  * Revise an existing invoice. The new invoice will be created in `status=draft`. See the [revision documentation](https://docs.stripe.com/invoicing/invoice-revisions) for more details.
  */
-final class FromInvoiceRequest extends \Dmorenof\SdkRuntime\DTO
+final class FromInvoiceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

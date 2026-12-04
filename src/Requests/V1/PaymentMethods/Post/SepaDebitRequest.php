@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `sepa_debit` PaymentMethod, this hash contains details about the SEPA debit bank account.
  */
-final class SepaDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'iban',

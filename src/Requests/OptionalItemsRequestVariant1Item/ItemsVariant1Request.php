@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionalItemsRequestVariant1Item;
 /**
  * optional_item_params
  */
-final class ItemsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ItemsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

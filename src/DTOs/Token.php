@@ -28,7 +28,7 @@ namespace StripeSDK\DTOs;
  * [Radar](https://docs.stripe.com/radar), our integrated solution for automatic fraud protection,
  * performs best with integrations that use client-side tokenization.
  */
-final class Token extends \Dmorenof\SdkRuntime\DTO
+final class Token extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

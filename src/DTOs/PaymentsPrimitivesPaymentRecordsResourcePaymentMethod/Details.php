@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
  *
  * Details about the Payment Method used in this payment attempt.
  */
-final class Details extends \Dmorenof\SdkRuntime\DTO
+final class Details extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

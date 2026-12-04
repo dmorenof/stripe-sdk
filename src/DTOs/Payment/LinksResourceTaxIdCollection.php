@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceTaxIdCollection
  */
-final class LinksResourceTaxIdCollection extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceTaxIdCollection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

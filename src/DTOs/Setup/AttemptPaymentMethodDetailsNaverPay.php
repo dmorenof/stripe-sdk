@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_naver_pay
  */
-final class AttemptPaymentMethodDetailsNaverPay extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsNaverPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOptions;
 
-final class CustomerBalanceRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class CustomerBalanceRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CustomerBalanceRequest6Variant1\Request6Variant1Request::class, \StripeSDK\Enums\CustomerBalanceRequest6Variant2\Request6Variant2Enum::class];
     protected const array SELECTOR = [

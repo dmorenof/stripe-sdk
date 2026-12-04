@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Payment;
  *
  * Related guide: [Payment Links API](https://docs.stripe.com/payment-links)
  */
-final class Link extends \Dmorenof\SdkRuntime\DTO
+final class Link extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',
@@ -215,7 +215,7 @@ final class Link extends \Dmorenof\SdkRuntime\DTO
             'billing_address_collection' => is_string($value) ? $this->billing_address_collection = \StripeSDK\Enums\Payment\Link\AddressCollectionEnum::from($value) : parent::assignMember($name, $value),
             'consent_collection' => $value === null || $value instanceof \stdClass ? $this->consent_collection = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourceConsentCollection($value) : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \StripeSDK\Collections\Payment\Link\CustomFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceCustomFields::class)) : parent::assignMember($name, $value),
+            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \StripeSDK\Collections\Payment\Link\CustomFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceCustomFields::class)) : parent::assignMember($name, $value),
             'custom_text' => $value instanceof \stdClass ? $this->custom_text = new \StripeSDK\DTOs\Payment\LinksResourceCustomText($value) : parent::assignMember($name, $value),
             'customer_creation' => is_string($value) ? $this->customer_creation = \StripeSDK\Enums\Payment\Link\CustomerCreationEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
@@ -225,14 +225,14 @@ final class Link extends \Dmorenof\SdkRuntime\DTO
             'managed_payments' => $value === null || $value instanceof \stdClass ? $this->managed_payments = $value === null ? null : new \StripeSDK\DTOs\Payment\PagesCheckoutSessionManagedPayments($value) : parent::assignMember($name, $value),
             'name_collection' => $value instanceof \stdClass ? $this->name_collection = new \StripeSDK\DTOs\Payment\LinksResourceNameCollection($value) : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Payment\Link\ObjectEnum::from($value) : parent::assignMember($name, $value),
-            'optional_items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->optional_items = $value === null ? null : new \StripeSDK\Collections\Payment\Link\OptionalItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceOptionalItem::class)) : parent::assignMember($name, $value),
+            'optional_items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->optional_items = $value === null ? null : new \StripeSDK\Collections\Payment\Link\OptionalItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceOptionalItem::class)) : parent::assignMember($name, $value),
             'payment_intent_data' => $value === null || $value instanceof \stdClass ? $this->payment_intent_data = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourcePaymentIntentData($value) : parent::assignMember($name, $value),
             'payment_method_collection' => is_string($value) ? $this->payment_method_collection = \StripeSDK\Enums\Payment\Link\MethodCollectionEnum::from($value) : parent::assignMember($name, $value),
             'payment_method_options' => $value === null || $value instanceof \stdClass ? $this->payment_method_options = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourcePaymentMethodOptions($value) : parent::assignMember($name, $value),
             'phone_number_collection' => $value instanceof \stdClass ? $this->phone_number_collection = new \StripeSDK\DTOs\Payment\LinksResourcePhoneNumberCollection($value) : parent::assignMember($name, $value),
             'restrictions' => $value === null || $value instanceof \stdClass ? $this->restrictions = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourceRestrictions($value) : parent::assignMember($name, $value),
             'shipping_address_collection' => $value === null || $value instanceof \stdClass ? $this->shipping_address_collection = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourceShippingAddressCollection($value) : parent::assignMember($name, $value),
-            'shipping_options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->shipping_options = new \StripeSDK\Collections\Payment\Link\ShippingOptionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceShippingOption::class)) : parent::assignMember($name, $value),
+            'shipping_options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->shipping_options = new \StripeSDK\Collections\Payment\Link\ShippingOptionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceShippingOption::class)) : parent::assignMember($name, $value),
             'submit_type' => is_string($value) ? $this->submit_type = \StripeSDK\Enums\Payment\Link\SubmitTypeEnum::from($value) : parent::assignMember($name, $value),
             'subscription_data' => $value === null || $value instanceof \stdClass ? $this->subscription_data = $value === null ? null : new \StripeSDK\DTOs\Payment\LinksResourceSubscriptionData($value) : parent::assignMember($name, $value),
             'tax_id_collection' => $value instanceof \stdClass ? $this->tax_id_collection = new \StripeSDK\DTOs\Payment\LinksResourceTaxIdCollection($value) : parent::assignMember($name, $value),

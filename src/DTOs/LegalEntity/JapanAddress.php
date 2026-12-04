@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityJapanAddress
  */
-final class JapanAddress extends \Dmorenof\SdkRuntime\DTO
+final class JapanAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_billie
  */
-final class PaymentMethodOptionsBillie extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBillie extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Subscription\PaymentMethodOptionsBillieCompanyDetails $company_details;
 

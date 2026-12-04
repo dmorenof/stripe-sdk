@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsAffirmRequest3Variant1;
 /**
  * payment_method_options_param
  */
-final class Request3Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request3Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred_locale' => [

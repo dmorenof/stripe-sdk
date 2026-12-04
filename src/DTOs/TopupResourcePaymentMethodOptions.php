@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TopupResourcePaymentMethodOptions
  */
-final class TopupResourcePaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class TopupResourcePaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If this top-up is to be used with a `us_bank_account` payment method, this sub-hash contains configuration for it.

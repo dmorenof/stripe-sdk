@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\ByPaymentMethod\Post;
  *
  * If this is an `us_bank_account` PaymentMethod, this hash contains details about the US bank account payment method.
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\PaymentMethods\ByPaymentMethod\Post\UsBankAccount\HolderTypeEnum $account_holder_type;
     public \StripeSDK\Enums\V1\PaymentMethods\ByPaymentMethod\Post\UsBankAccount\AccountTypeEnum $account_type;

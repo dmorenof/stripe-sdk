@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class P24Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class P24Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsP24RequestVariant1\FutureUsageEnum $setup_future_usage;
     public bool $tos_shown_and_accepted;

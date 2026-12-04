@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceRestrictions
  */
-final class LinksResourceRestrictions extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceRestrictions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'completed_sessions',

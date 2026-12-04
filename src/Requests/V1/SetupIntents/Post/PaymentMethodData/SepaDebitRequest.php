@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodData;
 /**
  * param
  */
-final class SepaDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'iban',

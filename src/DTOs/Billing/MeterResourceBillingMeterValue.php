@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingMeterResourceBillingMeterValue
  */
-final class MeterResourceBillingMeterValue extends \Dmorenof\SdkRuntime\DTO
+final class MeterResourceBillingMeterValue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event_payload_key',

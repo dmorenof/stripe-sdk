@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * financial_account_transactions_config_param
  */
-final class AccountTransactionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountTransactionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

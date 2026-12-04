@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceEnterprisePEAPWifi
  */
-final class TerminalConfigurationConfigurationResourceEnterprisePeapWifi extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceEnterprisePeapWifi extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

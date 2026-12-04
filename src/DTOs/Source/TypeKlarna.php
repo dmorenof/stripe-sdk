@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeKlarna extends \Dmorenof\SdkRuntime\DTO
+final class TypeKlarna extends \SDKGenerator\Runtime\DTO
 {
     public string $background_image_url;
     public ?string $client_token;

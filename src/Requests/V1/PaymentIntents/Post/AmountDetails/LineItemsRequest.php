@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\AmountDetails;
 
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class LineItemsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ItemsVariant1Collection::class, \StripeSDK\Enums\ItemsVariant2Enum::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Quotes\Post\AutomaticTax;
 /**
  * param
  */
-final class TaxLiabilityRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxLiabilityRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

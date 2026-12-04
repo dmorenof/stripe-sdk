@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1;
 
-final class PaymentAttemptRecords extends \Dmorenof\SdkRuntime\DTO
+final class PaymentAttemptRecords extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_record',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeGiropay extends \Dmorenof\SdkRuntime\DTO
+final class TypeGiropay extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bank_code;
     public ?string $bank_name;

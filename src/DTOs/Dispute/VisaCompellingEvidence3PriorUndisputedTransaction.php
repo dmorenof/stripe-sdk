@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeVisaCompellingEvidence3PriorUndisputedTransaction
  */
-final class VisaCompellingEvidence3PriorUndisputedTransaction extends \Dmorenof\SdkRuntime\DTO
+final class VisaCompellingEvidence3PriorUndisputedTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'charge',

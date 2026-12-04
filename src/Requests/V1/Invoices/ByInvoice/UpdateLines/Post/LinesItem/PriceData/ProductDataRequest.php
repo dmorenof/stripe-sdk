@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\UpdateLines\Post\LinesItem\Pr
 /**
  * product_data
  */
-final class ProductDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProductDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

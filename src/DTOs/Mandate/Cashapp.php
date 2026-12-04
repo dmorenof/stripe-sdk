@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_cashapp
  */
-final class Cashapp extends \Dmorenof\SdkRuntime\DTO
+final class Cashapp extends \SDKGenerator\Runtime\DTO
 {
 }

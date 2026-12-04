@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\InvoiceCreation\InvoiceData;
 /**
  * param
  */
-final class DataIssuerRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataIssuerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Charge;
 /**
  * ChargeOutcome
  */
-final class Outcome extends \Dmorenof\SdkRuntime\DTO
+final class Outcome extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

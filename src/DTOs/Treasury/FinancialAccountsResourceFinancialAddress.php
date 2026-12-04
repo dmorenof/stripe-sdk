@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * FinancialAddresses contain identifying information that resolves to a FinancialAccount.
  */
-final class FinancialAccountsResourceFinancialAddress extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceFinancialAddress extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

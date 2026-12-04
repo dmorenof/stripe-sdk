@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Forwarding\Requests\Post\Request;
 /**
  * header_param
  */
-final class RequestsHeadersRequest extends \Dmorenof\SdkRuntime\DTO
+final class RequestsHeadersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

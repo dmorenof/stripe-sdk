@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class BoletoVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class BoletoVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public int $expires_after_days;
     public \StripeSDK\Enums\OptionsBoletoRequestVariant1\FutureUsageEnum $setup_future_usage;

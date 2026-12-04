@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * Refer to the [Specify a flow preference section of the standalone 3DS guide](/payments/3d-secure/standalone-3d-secure#specify-a-flow-preference) for more information.
  */
-final class FlowPreferenceRequest extends \Dmorenof\SdkRuntime\DTO
+final class FlowPreferenceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Checkout\Sessions\Get\Query;
 /**
  * customer_details_params
  */
-final class CustomerDetailsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

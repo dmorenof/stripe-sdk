@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Credit;
 /**
  * Credit Note Refund
  */
-final class NoteRefund extends \Dmorenof\SdkRuntime\DTO
+final class NoteRefund extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_refunded',

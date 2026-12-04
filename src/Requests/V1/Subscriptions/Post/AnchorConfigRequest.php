@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post;
  *
  * Mutually exclusive with billing_cycle_anchor and only valid with monthly and yearly price intervals. When provided, the billing_cycle_anchor is set to the next occurrence of the day_of_month at the hour, minute, and second UTC.
  */
-final class AnchorConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class AnchorConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day_of_month',

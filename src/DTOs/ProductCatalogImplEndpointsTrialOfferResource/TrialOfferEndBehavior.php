@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ProductCatalogImplEndpointsTrialOfferResource;
 /**
  * ProductCatalogImplEndpointsTrialOfferResourceTrialOfferEndBehavior
  */
-final class TrialOfferEndBehavior extends \Dmorenof\SdkRuntime\DTO
+final class TrialOfferEndBehavior extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

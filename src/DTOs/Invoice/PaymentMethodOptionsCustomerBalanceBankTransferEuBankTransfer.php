@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_customer_balance_bank_transfer_eu_bank_transfer
  */
-final class PaymentMethodOptionsCustomerBalanceBankTransferEuBankTransfer extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsCustomerBalanceBankTransferEuBankTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

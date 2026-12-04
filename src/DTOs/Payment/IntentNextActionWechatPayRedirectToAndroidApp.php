@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionWechatPayRedirectToAndroidApp
  */
-final class IntentNextActionWechatPayRedirectToAndroidApp extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionWechatPayRedirectToAndroidApp extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'app_id',

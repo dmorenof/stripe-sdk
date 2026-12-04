@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceAccountholder
  */
-final class Accountholder extends \Dmorenof\SdkRuntime\DTO
+final class Accountholder extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

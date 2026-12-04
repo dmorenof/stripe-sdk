@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_klarna
  */
-final class MethodOptionsKlarna extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsKlarna extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred_locale' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\BankAccounts\ById\Post;
 /**
  * owner
  */
-final class ByIdOwnerRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByIdOwnerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

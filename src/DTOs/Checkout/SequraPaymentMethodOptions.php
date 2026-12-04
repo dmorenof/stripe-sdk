@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSequraPaymentMethodOptions
  */
-final class SequraPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SequraPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

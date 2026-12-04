@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Locations\Post;
  *
  * The full address of the location.
  */
-final class LocationsAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class LocationsAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodCardDetailsResourceWalletResourceGooglePay
  */
-final class CardDetailsResourceWalletResourceGooglePay extends \Dmorenof\SdkRuntime\DTO
+final class CardDetailsResourceWalletResourceGooglePay extends \SDKGenerator\Runtime\DTO
 {
 }

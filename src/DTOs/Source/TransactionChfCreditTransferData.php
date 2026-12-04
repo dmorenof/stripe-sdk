@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceTransactionChfCreditTransferData
  */
-final class TransactionChfCreditTransferData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionChfCreditTransferData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

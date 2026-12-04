@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BalanceSettings\Post\Payments\Payouts;
 /**
  * payout_schedule
  */
-final class PayoutsScheduleRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayoutsScheduleRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\BalanceSettings\Post\Payments\Payouts\Schedule\ScheduleIntervalEnum $interval;
     public \StripeSDK\Collections\IntegerCollection $monthly_payout_days;

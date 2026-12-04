@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Dispute opened event details attached to this payment evaluation.
  */
-final class DisputeOpened extends \Dmorenof\SdkRuntime\DTO
+final class DisputeOpened extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

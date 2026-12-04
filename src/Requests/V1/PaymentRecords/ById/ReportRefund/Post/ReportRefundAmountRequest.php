@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportRefund\Post;
  *
  * A positive integer in the [smallest currency unit](https://docs.stripe.com/currencies#zero-decimal) representing how much of this payment to refund. Can refund only up to the remaining, unrefunded amount of the payment.
  */
-final class ReportRefundAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportRefundAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

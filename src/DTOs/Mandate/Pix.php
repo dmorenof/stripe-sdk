@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_pix
  */
-final class Pix extends \Dmorenof\SdkRuntime\DTO
+final class Pix extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'end_date' => [

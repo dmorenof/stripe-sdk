@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * trial_settings_config
  */
-final class SettingsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SettingsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_behavior',

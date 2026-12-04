@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeVisaCompellingEvidence3DisputedTransaction
  */
-final class VisaCompellingEvidence3DisputedTransaction extends \Dmorenof\SdkRuntime\DTO
+final class VisaCompellingEvidence3DisputedTransaction extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer_account_id' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutCardInstallmentsOptions
  */
-final class CardInstallmentsOptions extends \Dmorenof\SdkRuntime\DTO
+final class CardInstallmentsOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if installments are enabled

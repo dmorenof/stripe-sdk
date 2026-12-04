@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_eps
  */
-final class IntentPaymentMethodOptionsEps extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsEps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

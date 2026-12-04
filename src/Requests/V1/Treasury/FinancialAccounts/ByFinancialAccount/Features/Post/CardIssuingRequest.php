@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Fe
  *
  * Encodes the FinancialAccount's ability to be used with the Issuing product, including attaching cards to and drawing funds from the FinancialAccount.
  */
-final class CardIssuingRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardIssuingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

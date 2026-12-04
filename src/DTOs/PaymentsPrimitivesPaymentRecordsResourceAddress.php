@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * A representation of a physical address.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceAddress extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

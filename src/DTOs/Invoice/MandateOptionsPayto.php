@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_mandate_options_payto
  */
-final class MandateOptionsPayto extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsPayto extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The maximum amount that can be collected in a single invoice. If you don't specify a maximum, then there is no limit.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_boleto
  */
-final class MethodBoleto extends \Dmorenof\SdkRuntime\DTO
+final class MethodBoleto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tax_id',

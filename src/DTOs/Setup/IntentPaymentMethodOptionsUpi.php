@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_upi
  */
-final class IntentPaymentMethodOptionsUpi extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsUpi extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodOptionsMandateOptionsUpi $mandate_options;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
 /**
  * DataShareDetailsResource
  */
-final class DataShareDetails extends \Dmorenof\SdkRuntime\DTO
+final class DataShareDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

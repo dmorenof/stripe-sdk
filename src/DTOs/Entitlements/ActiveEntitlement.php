@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Entitlements;
  *
  * An active entitlement describes access to a feature for a customer.
  */
-final class ActiveEntitlement extends \Dmorenof\SdkRuntime\DTO
+final class ActiveEntitlement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'feature',

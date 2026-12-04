@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * revolut_pay_underlying_payment_method_funding_details
  */
-final class RevolutPayUnderlyingPaymentMethodFundingDetails extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayUnderlyingPaymentMethodFundingDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodDetailsPassthroughCard $card;
     /**

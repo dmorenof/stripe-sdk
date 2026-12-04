@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities\RevolutPayPayments;
 /**
  * capability_param
  */
-final class PayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

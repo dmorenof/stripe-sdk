@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Subscription;
 
-final class DefaultSourceDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DefaultSourceDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\BankAccount::class, \StripeSDK\DTOs\Card::class, \StripeSDK\DTOs\Source::class, 'null'];
     protected const array SELECTOR = [

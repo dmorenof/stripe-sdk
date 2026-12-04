@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\CreditNotes\Preview\Lines\Get\Query;
 /**
  * credit_note_refund_params
  */
-final class QueryRefundsDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryRefundsDTO extends \SDKGenerator\Runtime\DTO
 {
     public int $amount_refunded;
     public \StripeSDK\DTOs\V1\CreditNotes\Preview\Lines\Get\Query\RefundsItem\RecordRefundDTO $payment_record_refund;

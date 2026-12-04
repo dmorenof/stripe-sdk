@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Promotion\CodesResourcePromotion;
 
-final class CouponDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CouponDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Coupon::class, 'null'];
     protected const array SELECTOR = [

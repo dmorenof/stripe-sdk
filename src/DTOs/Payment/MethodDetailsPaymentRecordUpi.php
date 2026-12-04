@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_upi
  */
-final class MethodDetailsPaymentRecordUpi extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordUpi extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'vpa' => [

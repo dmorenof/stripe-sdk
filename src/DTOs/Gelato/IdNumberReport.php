@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Result from an id_number check
  */
-final class IdNumberReport extends \Dmorenof\SdkRuntime\DTO
+final class IdNumberReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvide
 /**
  * visa_compelling_evidence3_disputed_transaction
  */
-final class DisputedTransactionRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisputedTransactionRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\DisputedTransaction\AccountIdRequest $customer_account_id;
     public \StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\DisputedTransaction\DeviceFingerprintRequest $customer_device_fingerprint;

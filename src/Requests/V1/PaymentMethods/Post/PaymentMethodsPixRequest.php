@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `pix` PaymentMethod, this hash contains details about the Pix payment method.
  */
-final class PaymentMethodsPixRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsPixRequest extends \SDKGenerator\Runtime\DTO
 {
 }

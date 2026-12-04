@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\TaxProduct\RegistrationsResourceCountryOptionsUsStateSalesTax;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\DTOs\TaxProduct\RegistrationsResourceCountryOptionsUsStateSalesTaxElection> */
-final class ElectionsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\DTOs\TaxProduct\RegistrationsResourceCountryOptionsUsStateSalesTaxElection> */
+final class ElectionsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\DTOs\TaxProduct\RegistrationsResourceCountryOptionsUsStateSalesTaxElection::class;
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_au_becs_debit
  */
-final class AuBecsDebit extends \Dmorenof\SdkRuntime\DTO
+final class AuBecsDebit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

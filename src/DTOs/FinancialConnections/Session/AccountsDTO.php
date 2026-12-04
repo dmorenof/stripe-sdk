@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections\Session;
  *
  * The accounts that were collected as part of this Session.
  */
-final class AccountsDTO extends \Dmorenof\SdkRuntime\DTO
+final class AccountsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',
@@ -57,7 +57,7 @@ final class AccountsDTO extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\FinancialConnections\Session\Accounts\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\FinancialConnections\Account::class)) : parent::assignMember($name, $value),
+            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\FinancialConnections\Session\Accounts\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\FinancialConnections\Account::class)) : parent::assignMember($name, $value),
             'has_more' => is_bool($value) ? $this->has_more = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\FinancialConnections\Session\Accounts\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

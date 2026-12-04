@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceTransactionAchCreditTransferData
  */
-final class TransactionAchCreditTransferData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionAchCreditTransferData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer_data' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
 /**
  * Shipping
  */
-final class Shipping extends \Dmorenof\SdkRuntime\DTO
+final class Shipping extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

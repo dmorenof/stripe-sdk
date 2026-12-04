@@ -9,6 +9,6 @@ namespace StripeSDK\DTOs\Terminal;
  *
  * A Refund object returned by the Terminal refunds API.
  */
-final class Refund extends \Dmorenof\SdkRuntime\DTO
+final class Refund extends \SDKGenerator\Runtime\DTO
 {
 }

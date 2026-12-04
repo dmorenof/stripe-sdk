@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceTransferData
  */
-final class LinksResourceTransferData extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceTransferData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

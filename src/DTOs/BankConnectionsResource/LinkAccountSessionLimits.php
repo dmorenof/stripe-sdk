@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceLinkAccountSessionLimits
  */
-final class LinkAccountSessionLimits extends \Dmorenof\SdkRuntime\DTO
+final class LinkAccountSessionLimits extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accounts',

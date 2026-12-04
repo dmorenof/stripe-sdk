@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Payment;
  * in order to mark an Invoice as paid and a Subscription as active. Payment Records consist of one or
  * more Payment Attempt Records, which represent individual attempts made on a payment network.
  */
-final class Record extends \Dmorenof\SdkRuntime\DTO
+final class Record extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

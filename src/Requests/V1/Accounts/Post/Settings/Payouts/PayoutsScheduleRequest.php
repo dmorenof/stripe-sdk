@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings\Payouts;
 /**
  * transfer_schedule_specs
  */
-final class PayoutsScheduleRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayoutsScheduleRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'interval' => [

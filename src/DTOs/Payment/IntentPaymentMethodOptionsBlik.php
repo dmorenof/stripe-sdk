@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_blik
  */
-final class IntentPaymentMethodOptionsBlik extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsBlik extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\IntentPaymentMethodOptionsMandateOptionsBlik $mandate_options;
     /**

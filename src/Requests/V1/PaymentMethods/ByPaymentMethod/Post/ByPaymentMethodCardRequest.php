@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\ByPaymentMethod\Post;
  *
  * If this is a `card` PaymentMethod, this hash contains the user's card details.
  */
-final class ByPaymentMethodCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByPaymentMethodCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $exp_month;
     public int $exp_year;

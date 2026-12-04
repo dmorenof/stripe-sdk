@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_boleto
  */
-final class MethodDetailsPaymentRecordBoleto extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordBoleto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tax_id' => [

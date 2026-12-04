@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Information about the customer for this payment.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceCustomerDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceCustomerDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer' => [

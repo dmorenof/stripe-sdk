@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_naver_pay
  */
-final class MethodNaverPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodNaverPay extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'funding',

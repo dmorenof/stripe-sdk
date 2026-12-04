@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodData;
 /**
  * param
  */
-final class KakaoPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class KakaoPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

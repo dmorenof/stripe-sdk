@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Terminal\Readers\ByReader\PresentPay
  *
  * Simulated data for the interac_present payment method.
  */
-final class InteracPresentRequest extends \Dmorenof\SdkRuntime\DTO
+final class InteracPresentRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'number' => [

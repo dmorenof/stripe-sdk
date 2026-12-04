@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionShippingOption
  */
-final class PagesCheckoutSessionShippingOption extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionShippingOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'shipping_amount',

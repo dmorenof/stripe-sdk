@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains additional details about the acquirer for a 3DS Authentication.
  */
-final class AcquirerDetails extends \Dmorenof\SdkRuntime\DTO
+final class AcquirerDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'acquirer_bin' => [

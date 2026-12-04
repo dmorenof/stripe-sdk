@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCustomText
  */
-final class LinksResourceCustomText extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCustomText extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Custom text that should be displayed after the payment confirmation button.

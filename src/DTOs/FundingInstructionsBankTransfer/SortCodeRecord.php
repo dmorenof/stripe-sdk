@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * Sort Code Records contain U.K. bank account details per the sort code format.
  */
-final class SortCodeRecord extends \Dmorenof\SdkRuntime\DTO
+final class SortCodeRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

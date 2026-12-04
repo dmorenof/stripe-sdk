@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\RefundDestinationDetails;
 /**
  * refund_destination_details_paypal
  */
-final class Paypal extends \Dmorenof\SdkRuntime\DTO
+final class Paypal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'network_decline_code' => [

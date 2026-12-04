@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsPaypalRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsPaypalRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'billing_agreement_id' => [

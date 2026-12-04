@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEnhancedEligibilityMastercardCompliance
  */
-final class EnhancedEligibilityMastercardCompliance extends \Dmorenof\SdkRuntime\DTO
+final class EnhancedEligibilityMastercardCompliance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

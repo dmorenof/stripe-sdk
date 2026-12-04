@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
 /**
  * shipping_option_params
  */
-final class ShippingOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'shipping_rate' => [

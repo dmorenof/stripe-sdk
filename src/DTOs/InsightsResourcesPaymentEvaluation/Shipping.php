@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Shipping details attached to this payment.
  */
-final class Shipping extends \Dmorenof\SdkRuntime\DTO
+final class Shipping extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

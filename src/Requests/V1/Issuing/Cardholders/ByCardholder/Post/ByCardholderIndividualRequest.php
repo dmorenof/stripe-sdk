@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\ByCardholder\Post;
  *
  * Additional information about an `individual` cardholder.
  */
-final class ByCardholderIndividualRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByCardholderIndividualRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Issuing\Cardholders\ByCardholder\Post\Individual\CardIssuingRequest $card_issuing;
     public \StripeSDK\Requests\V1\Issuing\Cardholders\ByCardholder\Post\Individual\IndividualDobRequest $dob;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourcePersonalPSKWifi
  */
-final class TerminalConfigurationConfigurationResourcePersonalPskWifi extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourcePersonalPskWifi extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

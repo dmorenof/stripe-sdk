@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionSwishHandleRedirectOrDisplayQrCode
  */
-final class IntentNextActionSwishHandleRedirectOrDisplayQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionSwishHandleRedirectOrDisplayQrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hosted_instructions_url',

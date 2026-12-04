@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsBancontactRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsBancontactRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Bancontact\FutureUsageEnum $setup_future_usage;
 

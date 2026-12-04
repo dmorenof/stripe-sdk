@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs;
  * Learn more about [Radar](/radar) and reviewing payments
  * [here](https://docs.stripe.com/radar/reviews).
  */
-final class Review extends \Dmorenof\SdkRuntime\DTO
+final class Review extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

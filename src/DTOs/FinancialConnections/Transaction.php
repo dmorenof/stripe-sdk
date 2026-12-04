@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections;
  *
  * A Transaction represents a real transaction that affects a Financial Connections Account balance.
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

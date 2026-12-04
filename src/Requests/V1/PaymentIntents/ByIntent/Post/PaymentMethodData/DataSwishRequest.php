@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataSwishRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataSwishRequest extends \SDKGenerator\Runtime\DTO
 {
 }

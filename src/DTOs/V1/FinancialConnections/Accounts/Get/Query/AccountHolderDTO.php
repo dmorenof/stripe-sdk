@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\FinancialConnections\Accounts\Get\Query;
 /**
  * accountholder_params
  */
-final class AccountHolderDTO extends \Dmorenof\SdkRuntime\DTO
+final class AccountHolderDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account' => [

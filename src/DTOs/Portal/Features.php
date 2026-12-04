@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFeatures
  */
-final class Features extends \Dmorenof\SdkRuntime\DTO
+final class Features extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer_update',

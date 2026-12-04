@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityDOB
  */
-final class Dob extends \Dmorenof\SdkRuntime\DTO
+final class Dob extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The day of birth, between 1 and 31.

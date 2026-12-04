@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails;
 /**
  * billing_mode
  */
-final class BillingModeRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingModeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

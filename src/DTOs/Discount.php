@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Applying discounts to subscriptions](https://docs.stripe.com/billing/subscriptions/discounts)
  */
-final class Discount extends \Dmorenof\SdkRuntime\DTO
+final class Discount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

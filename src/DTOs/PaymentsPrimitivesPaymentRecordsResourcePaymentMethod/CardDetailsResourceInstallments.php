@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodCardDetailsResourceInstallments
  */
-final class CardDetailsResourceInstallments extends \Dmorenof\SdkRuntime\DTO
+final class CardDetailsResourceInstallments extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Installment plan selected for the payment.

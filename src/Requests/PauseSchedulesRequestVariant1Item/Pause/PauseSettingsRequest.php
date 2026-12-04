@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PauseSchedulesRequestVariant1Item\Pause;
 /**
  * pause_settings_params
  */
-final class PauseSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PauseSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\PauseSchedulesRequestVariant1Item\Pause\Settings\BillForRequest $bill_for;
     public \StripeSDK\Enums\PauseSchedulesRequestVariant1Item\Pause\Settings\InvoicingBehaviorEnum $invoicing_behavior;

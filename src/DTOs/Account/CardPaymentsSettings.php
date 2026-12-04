@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountCardPaymentsSettings
  */
-final class CardPaymentsSettings extends \Dmorenof\SdkRuntime\DTO
+final class CardPaymentsSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor_prefix' => [

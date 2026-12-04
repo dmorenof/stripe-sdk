@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Link type options associated with the current onboarding link object.
  */
-final class TerminalOnboardingLinkLinkOptions extends \Dmorenof\SdkRuntime\DTO
+final class TerminalOnboardingLinkLinkOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The options associated with the Apple Terms and Conditions link type.

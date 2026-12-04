@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Climate\Order;
 
-final class ProductDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ProductDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Climate\Product::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_bacs_debit
  */
-final class MethodBacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class MethodBacsDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

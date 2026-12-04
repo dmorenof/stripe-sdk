@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Billing\Alerts\Post\UsageThreshold;
 /**
  * usage_alert_filter
  */
-final class ThresholdFiltersRequest extends \Dmorenof\SdkRuntime\DTO
+final class ThresholdFiltersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_card
  */
-final class AttemptPaymentMethodDetailsCard extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

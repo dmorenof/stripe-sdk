@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class KakaoPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class KakaoPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\KakaoPay\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\KakaoPay\FutureUsageEnum $setup_future_usage;

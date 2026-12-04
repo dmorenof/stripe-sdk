@@ -10,7 +10,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post;
  * When included, this hash creates a PaymentMethod that is set as the [`payment_method`](https://docs.stripe.com/api/setup_intents/object#setup_intent_object-payment_method)
  * value in the SetupIntent.
  */
-final class MethodDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

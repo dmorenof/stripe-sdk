@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderIndividual
  */
-final class CardholderIndividual extends \Dmorenof\SdkRuntime\DTO
+final class CardholderIndividual extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'first_name' => [

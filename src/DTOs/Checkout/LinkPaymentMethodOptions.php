@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutLinkPaymentMethodOptions
  */
-final class LinkPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class LinkPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

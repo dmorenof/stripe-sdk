@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * SWIFT Records contain U.S. bank account details per the SWIFT format.
  */
-final class SwiftRecord extends \Dmorenof\SdkRuntime\DTO
+final class SwiftRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * The shipping address requested by the cardholder. You should try to include as complete address information as possible.
  */
-final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

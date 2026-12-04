@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\ScheduleDetails\Phas
 /**
  * recurring_price_data
  */
-final class PriceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PriceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

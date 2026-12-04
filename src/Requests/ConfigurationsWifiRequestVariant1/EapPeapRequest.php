@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ConfigurationsWifiRequestVariant1;
 /**
  * enterprise_peap_config
  */
-final class EapPeapRequest extends \Dmorenof\SdkRuntime\DTO
+final class EapPeapRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

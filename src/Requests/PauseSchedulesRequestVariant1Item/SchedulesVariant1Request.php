@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PauseSchedulesRequestVariant1Item;
 /**
  * pause_schedules_update_params
  */
-final class SchedulesVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [

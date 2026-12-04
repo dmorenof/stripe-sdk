@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Transactions\CreateReversal\Post;
 /**
  * transaction_line_item_reversal
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

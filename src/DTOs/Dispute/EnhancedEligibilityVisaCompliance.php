@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEnhancedEligibilityVisaCompliance
  */
-final class EnhancedEligibilityVisaCompliance extends \Dmorenof\SdkRuntime\DTO
+final class EnhancedEligibilityVisaCompliance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

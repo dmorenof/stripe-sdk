@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\Invoi
 /**
  * param
  */
-final class SettingsIssuerRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsIssuerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Client device metadata attached to this payment evaluation.
  */
-final class ClientDeviceMetadata extends \Dmorenof\SdkRuntime\DTO
+final class ClientDeviceMetadata extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'radar_session',

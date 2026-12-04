@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Products\Post;
  *
  * Data used to generate a new [Price](https://docs.stripe.com/api/prices) object. This Price will be set as the default price for this product.
  */
-final class PriceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PriceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

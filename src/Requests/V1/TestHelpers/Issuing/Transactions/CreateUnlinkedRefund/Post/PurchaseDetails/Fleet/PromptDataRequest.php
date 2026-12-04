@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateUnlinkedR
 /**
  * fleet_cardholder_prompt_data_specs
  */
-final class PromptDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PromptDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'driver_id' => [

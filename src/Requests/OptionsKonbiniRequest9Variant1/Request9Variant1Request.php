@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\OptionsKonbiniRequest9Variant1;
 /**
  * invoice_payment_method_options_param
  */
-final class Request9Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request9Variant1Request extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Settings\Post\HeadOffice;
 /**
  * validated_country_address
  */
-final class OfficeAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class OfficeAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

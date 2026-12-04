@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_affirm
  */
-final class MethodAffirm extends \Dmorenof\SdkRuntime\DTO
+final class MethodAffirm extends \SDKGenerator\Runtime\DTO
 {
 }

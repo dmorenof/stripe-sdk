@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\LineItemsItem\PriceData\P
 /**
  * tax_details
  */
-final class TaxDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'performance_location' => [

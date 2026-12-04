@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_card_present_routing
  */
-final class MethodOptionsCardPresentRouting extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsCardPresentRouting extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Requested routing priority

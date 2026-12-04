@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_us_bank_account
  */
-final class PaymentMethodOptionsUsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsUsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Invoice\PaymentMethodOptionsUsBankAccountLinkedAccountOptions $financial_connections;
     /**

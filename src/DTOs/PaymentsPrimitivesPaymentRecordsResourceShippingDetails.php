@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * The customer's shipping information associated with this payment.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceShippingDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceShippingDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

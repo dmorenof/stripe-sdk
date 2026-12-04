@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\NotificationBann
 /**
  * account_features_param
  */
-final class BannerFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class BannerFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $disable_stripe_user_authentication;
     public bool $external_account_collection;

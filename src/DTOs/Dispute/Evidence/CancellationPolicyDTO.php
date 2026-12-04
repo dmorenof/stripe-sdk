@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Dispute\Evidence;
 
-final class CancellationPolicyDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CancellationPolicyDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class, 'null'];
     protected const array SELECTOR = [

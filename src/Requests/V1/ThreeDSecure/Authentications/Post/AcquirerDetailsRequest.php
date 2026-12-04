@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * Refer to the [Pass acquirer details and directory server section of the standalone 3DS guide](/payments/3d-secure/standalone-3d-secure#pass-acquirer-details-and-directory-server) for more information.
  */
-final class AcquirerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcquirerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'acquirer_bin',

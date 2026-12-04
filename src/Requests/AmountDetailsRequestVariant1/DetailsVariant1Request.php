@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\AmountDetailsRequestVariant1;
 /**
  * amount_details_param
  */
-final class DetailsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DetailsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\AmountDetailsRequestVariant1\DiscountAmountRequest $discount_amount;
     public bool $enforce_arithmetic_validation;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCustomFieldsDropdown
  */
-final class LinksResourceCustomFieldsDropdown extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCustomFieldsDropdown extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'options',
@@ -37,7 +37,7 @@ final class LinksResourceCustomFieldsDropdown extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'default_value' => $value === null || is_string($value) ? $this->default_value = $value : parent::assignMember($name, $value),
-            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \StripeSDK\Collections\Payment\LinksResourceCustomFieldsDropdown\OptionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceCustomFieldsDropdownOption::class)) : parent::assignMember($name, $value),
+            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \StripeSDK\Collections\Payment\LinksResourceCustomFieldsDropdown\OptionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Payment\LinksResourceCustomFieldsDropdownOption::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

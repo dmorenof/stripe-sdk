@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Radar;
 /**
  * RadarReviewResourceLocation
  */
-final class ReviewResourceLocation extends \Dmorenof\SdkRuntime\DTO
+final class ReviewResourceLocation extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

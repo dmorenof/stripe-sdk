@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\TaxDetailsRequestVariant1;
 /**
  * tax_details
  */
-final class DetailsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DetailsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'performance_location' => [

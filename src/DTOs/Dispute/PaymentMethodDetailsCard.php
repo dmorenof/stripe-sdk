@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputePaymentMethodDetailsCard
  */
-final class PaymentMethodDetailsCard extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodDetailsCard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brand',

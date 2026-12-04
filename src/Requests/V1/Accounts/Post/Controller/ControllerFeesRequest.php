@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Controller;
 /**
  * controller_fees_specs
  */
-final class ControllerFeesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ControllerFeesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Accounts\Post\Controller\Fees\FeesPayerEnum $payer;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Transfer;
 /**
  * TransferSchedule
  */
-final class Schedule extends \Dmorenof\SdkRuntime\DTO
+final class Schedule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'delay_days',

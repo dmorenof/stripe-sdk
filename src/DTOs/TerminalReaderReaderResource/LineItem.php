@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a line item to be displayed on the reader
  */
-final class LineItem extends \Dmorenof\SdkRuntime\DTO
+final class LineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

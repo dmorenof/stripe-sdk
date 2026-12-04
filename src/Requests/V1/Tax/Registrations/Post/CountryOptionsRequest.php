@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post;
  *
  * Specific options for a registration in the specified `country`.
  */
-final class CountryOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CountryOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\OptionsAeRequest $ae;
     public \StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\OptionsAlRequest $al;

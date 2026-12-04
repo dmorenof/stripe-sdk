@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_paynow
  */
-final class MethodDetailsPaynow extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaynow extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'location' => [

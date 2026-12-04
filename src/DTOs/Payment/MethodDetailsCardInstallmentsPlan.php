@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_installments_plan
  */
-final class MethodDetailsCardInstallmentsPlan extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardInstallmentsPlan extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

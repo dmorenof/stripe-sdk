@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CurrencyOptionsRequestVariant1Value;
 /**
  * currency_option
  */
-final class Variant1ValueRequest extends \Dmorenof\SdkRuntime\DTO
+final class Variant1ValueRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\CurrencyOptionsRequestVariant1Value\UnitAmountRequest $custom_unit_amount;
     public \StripeSDK\Enums\CurrencyOptionsRequestVariant1Value\TaxBehaviorEnum $tax_behavior;

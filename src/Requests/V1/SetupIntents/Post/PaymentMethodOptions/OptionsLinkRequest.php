@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * setup_intent_payment_method_options_param
  */
-final class OptionsLinkRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsLinkRequest extends \SDKGenerator\Runtime\DTO
 {
 }

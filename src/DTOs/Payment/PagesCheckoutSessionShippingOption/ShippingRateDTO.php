@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\PagesCheckoutSessionShippingOption;
 
-final class ShippingRateDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ShippingRateDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\ShippingRate::class];
     protected const array SELECTOR = [

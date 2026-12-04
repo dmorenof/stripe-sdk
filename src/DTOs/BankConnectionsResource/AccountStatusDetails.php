@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceAccountStatusDetails
  */
-final class AccountStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class AccountStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\BankConnectionsResource\AccountStatusDetailsApiResourceActiveStatusDetails $active;
 

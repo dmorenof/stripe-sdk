@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionBusinessName
  */
-final class PagesCheckoutSessionBusinessName extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionBusinessName extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

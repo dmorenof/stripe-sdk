@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Payment;
  * method. Payment Attempt Records are attached to Payment Records. Only one attempt per Payment Record
  * can have guaranteed funds.
  */
-final class AttemptRecord extends \Dmorenof\SdkRuntime\DTO
+final class AttemptRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

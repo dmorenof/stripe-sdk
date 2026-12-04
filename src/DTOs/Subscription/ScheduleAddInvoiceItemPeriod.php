@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionScheduleAddInvoiceItemPeriod
  */
-final class ScheduleAddInvoiceItemPeriod extends \Dmorenof\SdkRuntime\DTO
+final class ScheduleAddInvoiceItemPeriod extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

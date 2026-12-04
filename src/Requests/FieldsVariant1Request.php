@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * custom_field_params
  */
-final class FieldsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class FieldsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * Related guide: [Using the Registrations API](https://docs.stripe.com/tax/registrations-api)
  */
-final class Registration extends \Dmorenof\SdkRuntime\DTO
+final class Registration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active_from',

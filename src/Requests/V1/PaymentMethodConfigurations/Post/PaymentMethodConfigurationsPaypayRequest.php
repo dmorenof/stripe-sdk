@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * Customers can pay with PayPay online or using the PayPay app.
  */
-final class PaymentMethodConfigurationsPaypayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsPaypayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Paypay\DisplayPreferenceRequest $display_preference;
 }

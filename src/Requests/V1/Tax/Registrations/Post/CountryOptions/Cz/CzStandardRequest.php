@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Cz;
 /**
  * standard
  */
-final class CzStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class CzStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'place_of_supply_scheme',

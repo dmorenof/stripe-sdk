@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components;
 /**
  * buy_button_param
  */
-final class BuyButtonRequest extends \Dmorenof\SdkRuntime\DTO
+final class BuyButtonRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

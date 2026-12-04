@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Documents\ProofOfRegistr
 /**
  * signer_name_param
  */
-final class RegistrationSignerRequest extends \Dmorenof\SdkRuntime\DTO
+final class RegistrationSignerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'person' => [

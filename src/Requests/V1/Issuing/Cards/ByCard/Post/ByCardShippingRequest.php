@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\ByCard\Post;
  *
  * Updated shipping information for the card.
  */
-final class ByCardShippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByCardShippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

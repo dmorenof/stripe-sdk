@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomFieldsRequest9Variant1Item;
 /**
  * custom_field_label_param
  */
-final class CustomFieldsRequest9Variant1ItemLabelRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsRequest9Variant1ItemLabelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'custom',

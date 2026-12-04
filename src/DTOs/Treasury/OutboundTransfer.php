@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Related guide: [Moving money with Treasury using OutboundTransfer objects](https://docs.stripe.com/docs/treasury/moving-money/financial-accounts/out-of/outbound-transfers)
  */
-final class OutboundTransfer extends \Dmorenof\SdkRuntime\DTO
+final class OutboundTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

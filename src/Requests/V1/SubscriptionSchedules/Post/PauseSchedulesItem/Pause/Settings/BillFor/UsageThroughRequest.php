@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post\PauseSchedulesItem\Pa
 /**
  * pause_settings_bill_for_outstanding_usage_through_params
  */
-final class UsageThroughRequest extends \Dmorenof\SdkRuntime\DTO
+final class UsageThroughRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\SubscriptionSchedules\Post\PauseSchedulesItem\Pause\Settings\BillFor\OutstandingUsageThrough\ThroughTypeEnum $type;
 

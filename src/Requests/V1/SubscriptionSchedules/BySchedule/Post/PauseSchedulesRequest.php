@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post;
 
-final class PauseSchedulesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class PauseSchedulesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\PauseSchedulesRequestVariant1Array\SchedulesVariant1Collection::class, \StripeSDK\Enums\PauseSchedulesRequestVariant2\SchedulesVariant2Enum::class];
     protected const array SELECTOR = [

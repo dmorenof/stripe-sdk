@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\OptionalItemsItem;
 /**
  * optional_item_adjustable_quantity_params
  */
-final class AdjustableQuantityRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdjustableQuantityRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

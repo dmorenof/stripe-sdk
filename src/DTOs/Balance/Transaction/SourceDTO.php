@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Balance\Transaction;
 
-final class SourceDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SourceDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\ApplicationFee::class, \StripeSDK\DTOs\Charge::class, \StripeSDK\DTOs\ConnectCollectionTransfer::class, \StripeSDK\DTOs\Customer\CashBalanceTransaction::class, \StripeSDK\DTOs\Dispute::class, \StripeSDK\DTOs\FeeRefund::class, \StripeSDK\DTOs\Issuing\Authorization::class, \StripeSDK\DTOs\Issuing\Dispute::class, \StripeSDK\DTOs\Issuing\Transaction::class, \StripeSDK\DTOs\Payout::class, \StripeSDK\DTOs\Refund::class, \StripeSDK\DTOs\ReserveTransaction::class, \StripeSDK\DTOs\TaxDeductedAtSource::class, \StripeSDK\DTOs\Topup::class, \StripeSDK\DTOs\Transfer::class, \StripeSDK\DTOs\Transfer\Reversal::class, 'null'];
     protected const array SELECTOR = [

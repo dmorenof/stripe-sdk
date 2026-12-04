@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_sunbit
  */
-final class MethodSunbit extends \Dmorenof\SdkRuntime\DTO
+final class MethodSunbit extends \SDKGenerator\Runtime\DTO
 {
 }

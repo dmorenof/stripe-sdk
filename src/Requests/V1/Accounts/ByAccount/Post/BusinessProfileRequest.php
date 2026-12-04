@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post;
  *
  * Business information about the account.
  */
-final class BusinessProfileRequest extends \Dmorenof\SdkRuntime\DTO
+final class BusinessProfileRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'mcc' => [

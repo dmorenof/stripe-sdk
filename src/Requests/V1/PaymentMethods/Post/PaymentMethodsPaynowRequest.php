@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `paynow` PaymentMethod, this hash contains details about the PayNow payment method.
  */
-final class PaymentMethodsPaynowRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsPaynowRequest extends \SDKGenerator\Runtime\DTO
 {
 }

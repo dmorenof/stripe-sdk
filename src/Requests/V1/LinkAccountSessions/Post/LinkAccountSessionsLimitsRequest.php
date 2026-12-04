@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\LinkAccountSessions\Post;
  *
  * Settings for configuring Session-specific limits.
  */
-final class LinkAccountSessionsLimitsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinkAccountSessionsLimitsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accounts',

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_kr_card
  */
-final class KrCard extends \Dmorenof\SdkRuntime\DTO
+final class KrCard extends \SDKGenerator\Runtime\DTO
 {
 }

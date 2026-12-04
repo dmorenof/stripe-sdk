@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Calculations\Post;
  *
  * Shipping cost details to be used for the calculation.
  */
-final class ShippingCostRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingCostRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'shipping_rate' => [

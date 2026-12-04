@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Details of an succeeded card outcome attached to this payment evaluation.
  */
-final class SucceededCard extends \Dmorenof\SdkRuntime\DTO
+final class SucceededCard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address_line1_check',

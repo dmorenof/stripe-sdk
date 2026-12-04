@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post\Pa
 /**
  * billing_details
  */
-final class BillingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * Naver Pay is a popular local wallet available in South Korea.
  */
-final class NaverPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class NaverPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\NaverPay\DisplayPreferenceRequest $display_preference;
 }

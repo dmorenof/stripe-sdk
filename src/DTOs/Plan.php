@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Set up a subscription](https://docs.stripe.com/billing/subscriptions/set-up-subscription) and more about [products and prices](https://docs.stripe.com/products-prices/overview).
  */
-final class Plan extends \Dmorenof\SdkRuntime\DTO
+final class Plan extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',
@@ -165,7 +165,7 @@ final class Plan extends \Dmorenof\SdkRuntime\DTO
             'meter' => $value === null || is_string($value) ? $this->meter = $value : parent::assignMember($name, $value),
             'nickname' => $value === null || is_string($value) ? $this->nickname = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Plan\ObjectEnum::from($value) : parent::assignMember($name, $value),
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\Plan\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\PlanTier::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\Plan\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\PlanTier::class)) : parent::assignMember($name, $value),
             'tiers_mode' => $value === null || is_string($value) ? $this->tiers_mode = $value === null ? null : \StripeSDK\Enums\Plan\TiersModeEnum::from($value) : parent::assignMember($name, $value),
             'transform_usage' => $value === null || $value instanceof \stdClass ? $this->transform_usage = $value === null ? null : new \StripeSDK\DTOs\TransformUsage($value) : parent::assignMember($name, $value),
             'trial_period_days' => $value === null || is_int($value) ? $this->trial_period_days = $value : parent::assignMember($name, $value),

@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `satispay` PaymentMethod, this hash contains details about the Satispay payment method.
  */
-final class PaymentMethodsSatispayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsSatispayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

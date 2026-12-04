@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class IdealVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class IdealVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsIdealRequestVariant1\FutureUsageEnum $setup_future_usage;
 

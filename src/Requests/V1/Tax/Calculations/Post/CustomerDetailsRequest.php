@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Calculations\Post;
  *
  * Details about the customer, including address and tax IDs.
  */
-final class CustomerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Tax\Calculations\Post\CustomerDetails\DetailsAddressRequest $address;
     public \StripeSDK\Enums\V1\Tax\Calculations\Post\CustomerDetails\AddressSourceEnum $address_source;

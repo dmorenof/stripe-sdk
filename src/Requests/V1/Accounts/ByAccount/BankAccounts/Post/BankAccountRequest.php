@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Accounts\ByAccount\BankAccounts\Post;
 
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class BankAccountRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BankAccountRequest2Variant1\Request2Variant1Request::class, 'string'];
     protected const array SELECTOR = [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Checkout\Sessions\BySession;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Information about the customer collected within the Checkout Session. Can only be set when updating `embedded_page` or `elements` sessions.

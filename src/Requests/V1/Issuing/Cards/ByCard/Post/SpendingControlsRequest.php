@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\ByCard\Post;
  *
  * Rules that control spending for this card. Refer to our [documentation](https://docs.stripe.com/issuing/controls/spending-controls) for more details.
  */
-final class SpendingControlsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SpendingControlsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\Issuing\Cards\ByCard\Post\SpendingControls\CardPresencesCollection $allowed_card_presences;
     public \StripeSDK\Collections\V1\Issuing\Cards\ByCard\Post\SpendingControls\AllowedCategoriesCollection $allowed_categories;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Person;
 /**
  * PersonRelationship
  */
-final class Relationship extends \Dmorenof\SdkRuntime\DTO
+final class Relationship extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'title' => [

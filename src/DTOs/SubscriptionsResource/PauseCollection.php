@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  * The Pause Collection settings determine how we will pause collection for this subscription and for how long the subscription
  * should be paused.
  */
-final class PauseCollection extends \Dmorenof\SdkRuntime\DTO
+final class PauseCollection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'behavior',

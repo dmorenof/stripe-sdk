@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_multibanco
  */
-final class MethodDetailsMultibanco extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsMultibanco extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'entity' => [

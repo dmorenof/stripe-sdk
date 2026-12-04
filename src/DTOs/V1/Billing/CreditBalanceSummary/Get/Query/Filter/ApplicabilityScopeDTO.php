@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Billing\CreditBalanceSummary\Get\Query\Filter;
 /**
  * scope_param
  */
-final class ApplicabilityScopeDTO extends \Dmorenof\SdkRuntime\DTO
+final class ApplicabilityScopeDTO extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Billing\CreditBalanceSummary\Get\Query\Filter\ApplicabilityScope\PriceTypeEnum $price_type;
     public \StripeSDK\Collections\V1\Billing\CreditBalanceSummary\Get\Query\Filter\ApplicabilityScope\ScopePricesCollection $prices;

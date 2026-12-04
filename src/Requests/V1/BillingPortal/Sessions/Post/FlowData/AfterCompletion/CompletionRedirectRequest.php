@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\AfterComple
 /**
  * after_completion_redirect_param
  */
-final class CompletionRedirectRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompletionRedirectRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'return_url',

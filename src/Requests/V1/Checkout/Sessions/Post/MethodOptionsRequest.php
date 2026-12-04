@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Payment-method-specific configuration.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\AcssDebitRequest $acss_debit;
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\OptionsAffirmRequest $affirm;

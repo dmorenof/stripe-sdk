@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsAlmaDetailsResourceInstallments
  */
-final class FlowsPrivatePaymentMethodsAlmaDetailsResourceInstallments extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsAlmaDetailsResourceInstallments extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

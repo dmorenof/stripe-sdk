@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\DisputedTransaction;
 
-final class AccountIdRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class AccountIdRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\IdVariant2Enum::class];
     protected const array SELECTOR = [

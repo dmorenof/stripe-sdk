@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests;
 
-final class Variant1ValueRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class Variant1ValueRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ValueVariant1Collection::class, \StripeSDK\Enums\ValueVariant2Enum::class];
     protected const array SELECTOR = [

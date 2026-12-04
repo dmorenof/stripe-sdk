@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Result from a email check
  */
-final class EmailReport extends \Dmorenof\SdkRuntime\DTO
+final class EmailReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

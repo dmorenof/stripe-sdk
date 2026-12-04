@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsKlarnaDOB
  */
-final class FlowsPrivatePaymentMethodsKlarnaDob extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsKlarnaDob extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The day of birth, between 1 and 31.

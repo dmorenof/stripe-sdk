@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Documents;
 /**
  * documents_param
  */
-final class MinisterialDecreeRequest extends \Dmorenof\SdkRuntime\DTO
+final class MinisterialDecreeRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequestVariant1\Documents\BankAccountOwnershipVerification\VerificationFilesCollection $files;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * DiscountsResourceStackableDiscountWithDiscountEnd
  */
-final class DiscountsResourceStackableDiscountWithDiscountEnd extends \Dmorenof\SdkRuntime\DTO
+final class DiscountsResourceStackableDiscountWithDiscountEnd extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the coupon to create a new discount for.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InvoicesPaymentSettings
  */
-final class InvoicesPaymentSettings extends \Dmorenof\SdkRuntime\DTO
+final class InvoicesPaymentSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_mandate' => [

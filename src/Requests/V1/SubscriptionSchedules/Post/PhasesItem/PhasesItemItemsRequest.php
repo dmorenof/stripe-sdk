@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post\PhasesItem;
 /**
  * configuration_item_params
  */
-final class PhasesItemItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PhasesItemItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

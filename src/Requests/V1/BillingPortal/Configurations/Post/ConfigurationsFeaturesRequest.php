@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post;
  *
  * Information about the features available in the portal.
  */
-final class ConfigurationsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfigurationsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features\CustomerUpdateRequest $customer_update;
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features\InvoiceHistoryRequest $invoice_history;

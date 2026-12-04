@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceShippingAddressCollection
  */
-final class LinksResourceShippingAddressCollection extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceShippingAddressCollection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allowed_countries',

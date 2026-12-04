@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ForwardedRequest;
  *
  * Metadata about the forwarded request.
  */
-final class Context extends \Dmorenof\SdkRuntime\DTO
+final class Context extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination_duration',

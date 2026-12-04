@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoVerificationReportOptions
  */
-final class VerificationReportOptions extends \Dmorenof\SdkRuntime\DTO
+final class VerificationReportOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Gelato\ReportDocumentOptions $document;
     public \StripeSDK\DTOs\Gelato\ReportIdNumberOptions $id_number;

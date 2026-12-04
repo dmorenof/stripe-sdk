@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapt
  *
  * Details about the seller (grocery store, e-commerce website, etc.) where the card authorization happened.
  */
-final class MerchantDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MerchantDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'category' => [

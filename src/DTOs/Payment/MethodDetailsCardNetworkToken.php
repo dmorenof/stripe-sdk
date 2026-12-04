@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_network_token
  */
-final class MethodDetailsCardNetworkToken extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardNetworkToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'used',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\FinancialConnections\Account;
 
-final class OwnershipDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class OwnershipDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\FinancialConnections\AccountOwnership::class, 'null'];
     protected const array SELECTOR = [

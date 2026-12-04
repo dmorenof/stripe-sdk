@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_card_mandate_options
  */
-final class MethodOptionsCardMandateOptions extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsCardMandateOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryReceivedDebitsResourceDebitReversalLinkedFlows
  */
-final class ReceivedDebitsResourceDebitReversalLinkedFlows extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedDebitsResourceDebitReversalLinkedFlows extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'issuing_dispute' => [

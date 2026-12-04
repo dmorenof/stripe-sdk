@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionAfterExpirationRecovery
  */
-final class PagesCheckoutSessionAfterExpirationRecovery extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionAfterExpirationRecovery extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allow_promotion_codes',

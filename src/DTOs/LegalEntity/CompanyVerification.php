@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityCompanyVerification
  */
-final class CompanyVerification extends \Dmorenof\SdkRuntime\DTO
+final class CompanyVerification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'document',

@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs;
  * A product_feature represents an attachment between a feature and a product.
  * When a product is purchased that has a feature attached, Stripe will create an entitlement to the feature for the purchasing customer.
  */
-final class ProductFeature extends \Dmorenof\SdkRuntime\DTO
+final class ProductFeature extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'entitlement_feature',

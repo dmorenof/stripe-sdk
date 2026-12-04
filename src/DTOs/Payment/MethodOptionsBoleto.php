@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_boleto
  */
-final class MethodOptionsBoleto extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsBoleto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expires_after_days',

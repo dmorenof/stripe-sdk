@@ -36,7 +36,7 @@ namespace StripeSDK\DTOs;
  *
  * *Using this Exchange Rates API beta for any purpose other than to transact on Stripe is strictly prohibited and constitutes a violation of Stripe's terms of service.*
  */
-final class ExchangeRate extends \Dmorenof\SdkRuntime\DTO
+final class ExchangeRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

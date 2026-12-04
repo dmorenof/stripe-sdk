@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\Documents;
 /**
  * base_features_param
  */
-final class DocumentsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class DocumentsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
 }

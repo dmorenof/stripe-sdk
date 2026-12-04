@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Billing\BillResourceInvoicingParentsInvoiceSubscriptionParent;
 
-final class SubscriptionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SubscriptionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Subscription::class];
     protected const array SELECTOR = [

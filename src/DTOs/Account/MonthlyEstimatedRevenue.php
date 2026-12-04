@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountMonthlyEstimatedRevenue
  */
-final class MonthlyEstimatedRevenue extends \Dmorenof\SdkRuntime\DTO
+final class MonthlyEstimatedRevenue extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

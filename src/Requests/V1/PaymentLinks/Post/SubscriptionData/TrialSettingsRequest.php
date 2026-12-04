@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\SubscriptionData;
 /**
  * trial_settings_config
  */
-final class TrialSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrialSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_behavior',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Terminal\Reader;
 
-final class LocationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class LocationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Terminal\Location::class, 'null'];
     protected const array SELECTOR = [

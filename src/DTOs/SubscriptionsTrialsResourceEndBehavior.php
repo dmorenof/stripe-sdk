@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Defines how a subscription behaves when a free trial ends.
  */
-final class SubscriptionsTrialsResourceEndBehavior extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsTrialsResourceEndBehavior extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'missing_payment_method',

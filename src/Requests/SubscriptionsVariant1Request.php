@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * setup_intent_subscription_param
  */
-final class SubscriptionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

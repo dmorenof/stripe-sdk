@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsSatispaySetupAttemptDetails
  */
-final class FlowsPrivatePaymentMethodsSatispaySetupAttemptDetails extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsSatispaySetupAttemptDetails extends \SDKGenerator\Runtime\DTO
 {
 }

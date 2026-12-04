@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post\PaymentDetails;
 /**
  * shipping_details
  */
-final class ShippingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

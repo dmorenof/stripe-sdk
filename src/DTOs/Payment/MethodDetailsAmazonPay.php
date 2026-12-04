@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_amazon_pay
  */
-final class MethodDetailsAmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAmazonPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

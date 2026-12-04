@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a per-setup override of a reader configuration
  */
-final class ProcessSetupConfig extends \Dmorenof\SdkRuntime\DTO
+final class ProcessSetupConfig extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Enable customer-initiated cancellation when processing this SetupIntent.

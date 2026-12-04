@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData;
 /**
  * flow_data_subscription_update_param
  */
-final class SubscriptionUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'subscription',

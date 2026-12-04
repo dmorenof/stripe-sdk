@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Issuing\Cardholders\Post\Individual\CardIssuing\UserTermsAcceptance;
 
-final class UserAgentRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class UserAgentRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\UserAgentRequest9Variant2\Request9Variant2Enum::class];
     protected const array SELECTOR = [

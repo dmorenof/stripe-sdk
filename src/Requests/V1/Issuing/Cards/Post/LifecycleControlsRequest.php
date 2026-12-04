@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\Post;
  *
  * Rules that control the lifecycle of this card, such as automatic cancellation. Refer to our [documentation](/issuing/controls/lifecycle-controls) for more details.
  */
-final class LifecycleControlsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LifecycleControlsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cancel_after',

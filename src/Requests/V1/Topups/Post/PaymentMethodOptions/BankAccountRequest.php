@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Topups\Post\PaymentMethodOptions;
 /**
  * us_bank_account_param
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'network',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\Items
 /**
  * recurring_adhoc
  */
-final class DataRecurringRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataRecurringRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

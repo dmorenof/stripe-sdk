@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_wallet_link
  */
-final class MethodDetailsCardWalletLink extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardWalletLink extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'funding_source_group' => [

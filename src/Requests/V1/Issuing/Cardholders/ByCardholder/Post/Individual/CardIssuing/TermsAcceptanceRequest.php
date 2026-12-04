@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\ByCardholder\Post\Individual
 /**
  * terms_acceptance_param
  */
-final class TermsAcceptanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class TermsAcceptanceRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: unix-time

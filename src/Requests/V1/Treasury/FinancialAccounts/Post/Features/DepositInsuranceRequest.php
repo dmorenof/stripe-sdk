@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features;
 /**
  * access
  */
-final class DepositInsuranceRequest extends \Dmorenof\SdkRuntime\DTO
+final class DepositInsuranceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

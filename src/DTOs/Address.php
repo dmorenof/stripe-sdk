@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * Address
  */
-final class Address extends \Dmorenof\SdkRuntime\DTO
+final class Address extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

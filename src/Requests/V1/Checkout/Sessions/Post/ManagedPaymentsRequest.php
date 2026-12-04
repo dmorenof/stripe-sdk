@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Settings for Managed Payments for this Checkout Session and resulting [PaymentIntents](/api/payment_intents/object), [Invoices](/api/invoices/object), and [Subscriptions](/api/subscriptions/object).
  */
-final class ManagedPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ManagedPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

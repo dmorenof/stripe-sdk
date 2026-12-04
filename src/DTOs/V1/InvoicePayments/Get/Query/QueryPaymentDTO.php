@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\InvoicePayments\Get\Query;
 /**
  * payment_param
  */
-final class QueryPaymentDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryPaymentDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

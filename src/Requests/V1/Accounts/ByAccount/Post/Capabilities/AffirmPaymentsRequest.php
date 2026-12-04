@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities;
 /**
  * capability_param
  */
-final class AffirmPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AffirmPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

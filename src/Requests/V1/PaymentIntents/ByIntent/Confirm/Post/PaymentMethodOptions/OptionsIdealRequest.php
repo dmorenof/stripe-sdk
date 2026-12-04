@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMethodOptions;
 
-final class OptionsIdealRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsIdealRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsIdealRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\OptionsIdealRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

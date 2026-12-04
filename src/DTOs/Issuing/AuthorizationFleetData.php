@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationFleetData
  */
-final class AuthorizationFleetData extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationFleetData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Answers to prompts presented to the cardholder at the point of sale. Prompted fields vary depending on the configuration of your physical fleet cards. Typical points of sale support only numeric entry.

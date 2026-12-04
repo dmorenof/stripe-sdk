@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceFromQuote
  */
-final class FromQuote extends \Dmorenof\SdkRuntime\DTO
+final class FromQuote extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'is_revision',

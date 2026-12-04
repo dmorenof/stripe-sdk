@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingMeterResourceBillingMeterStatusTransitions
  */
-final class MeterResourceBillingMeterStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class MeterResourceBillingMeterStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time the meter was deactivated, if any. Measured in seconds since Unix epoch.

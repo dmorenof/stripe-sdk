@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Deleted;
 /**
  * NotificationWebhookEndpointDeleted
  */
-final class WebhookEndpoint extends \Dmorenof\SdkRuntime\DTO
+final class WebhookEndpoint extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

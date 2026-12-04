@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsSamsungPayPaymentMethodOptions
  */
-final class FlowsPrivatePaymentMethodsSamsungPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsSamsungPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

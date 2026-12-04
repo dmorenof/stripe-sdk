@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Card;
 /**
  * setup_intent_payment_method_options_param
  */
-final class DSecureRequest extends \Dmorenof\SdkRuntime\DTO
+final class DSecureRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'cryptogram' => [

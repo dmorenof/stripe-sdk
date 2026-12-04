@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountGroupMembership
  */
-final class GroupMembership extends \Dmorenof\SdkRuntime\DTO
+final class GroupMembership extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'payments_pricing' => [

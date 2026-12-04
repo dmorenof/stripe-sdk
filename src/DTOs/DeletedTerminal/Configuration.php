@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\DeletedTerminal;
 /**
  * TerminalConfigurationDeletedConfiguration
  */
-final class Configuration extends \Dmorenof\SdkRuntime\DTO
+final class Configuration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

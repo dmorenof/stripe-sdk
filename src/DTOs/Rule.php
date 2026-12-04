@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * RadarRule
  */
-final class Rule extends \Dmorenof\SdkRuntime\DTO
+final class Rule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

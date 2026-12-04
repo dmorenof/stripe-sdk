@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\ScheduleDetails\Phas
 /**
  * recurring_adhoc
  */
-final class DataRecurringRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataRecurringRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

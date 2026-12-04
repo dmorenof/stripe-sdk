@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Products\Post;
  *
  * Tax details for this product, including the [tax code](/tax/tax-codes) and an optional performance location.
  */
-final class TaxDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'performance_location' => [

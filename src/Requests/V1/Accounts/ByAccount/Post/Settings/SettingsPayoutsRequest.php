@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings;
 /**
  * payout_settings_specs
  */
-final class SettingsPayoutsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsPayoutsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor' => [

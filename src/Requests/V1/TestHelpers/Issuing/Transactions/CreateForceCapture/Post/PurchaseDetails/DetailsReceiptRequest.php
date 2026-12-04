@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapt
 /**
  * receipt_specs
  */
-final class DetailsReceiptRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsReceiptRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

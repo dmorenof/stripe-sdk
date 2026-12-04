@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_card
  */
-final class IntentPaymentMethodOptionsCard extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsCard extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Configuration options for setting up an eMandate for cards issued in India.

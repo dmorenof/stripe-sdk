@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Card\Thre
 /**
  * network_options_param
  */
-final class NetworkOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class NetworkOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Card\ThreeDSecure\NetworkOptions\CartesBancairesRequest $cartes_bancaires;
 }

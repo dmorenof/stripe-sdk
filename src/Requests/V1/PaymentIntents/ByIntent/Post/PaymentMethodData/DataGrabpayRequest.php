@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataGrabpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataGrabpayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

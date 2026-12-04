@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\ByPerson\Post\Verifica
 /**
  * person_verification_document_specs
  */
-final class AdditionalDocumentRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdditionalDocumentRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'back' => [

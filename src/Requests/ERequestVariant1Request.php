@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * bbpos_wise_pose
  */
-final class ERequestVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ERequestVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\WiseposERequestVariant1\WiseposERequestVariant1SplashscreenRequest $splashscreen;
 }

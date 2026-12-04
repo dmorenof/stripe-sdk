@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
 /**
  * lodging_specs
  */
-final class DetailsLodgingRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsLodgingRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: unix-time

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentProcessingCustomerNotification
  */
-final class IntentProcessingCustomerNotification extends \Dmorenof\SdkRuntime\DTO
+final class IntentProcessingCustomerNotification extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Whether customer approval has been requested for this payment. For payments greater than INR 15000 or mandate amount, the customer must provide explicit approval of the payment with their bank.

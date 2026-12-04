@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceTransactionSepaCreditTransferData
  */
-final class TransactionSepaCreditTransferData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionSepaCreditTransferData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests;
  *
  * This hash contains details about the Mandate to create
  */
-final class Request4Variant3Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant3Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer_acceptance',

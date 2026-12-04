@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceLinkAccountSessionFilters
  */
-final class LinkAccountSessionFilters extends \Dmorenof\SdkRuntime\DTO
+final class LinkAccountSessionFilters extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

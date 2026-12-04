@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities\GbBankTransferPayment
 /**
  * capability_param
  */
-final class TransferPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

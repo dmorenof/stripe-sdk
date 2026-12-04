@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a TWINT PaymentMethod, this hash contains details about the TWINT payment method.
  */
-final class PaymentMethodsTwintRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsTwintRequest extends \SDKGenerator\Runtime\DTO
 {
 }

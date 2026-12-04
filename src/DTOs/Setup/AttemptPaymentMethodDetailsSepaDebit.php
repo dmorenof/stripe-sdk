@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_sepa_debit
  */
-final class AttemptPaymentMethodDetailsSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsSepaDebit extends \SDKGenerator\Runtime\DTO
 {
 }

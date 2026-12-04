@@ -22,7 +22,7 @@ namespace StripeSDK\DTOs;
  * until you create an [Account Link](/api/account_links) or [Account Session](/api/account_sessions)
  * to start Connect Onboarding. Learn about the [differences between accounts](/connect/accounts).
  */
-final class Account extends \Dmorenof\SdkRuntime\DTO
+final class Account extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

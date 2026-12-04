@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Money Movement card details attached to this payment.
  */
-final class MoneyMovementCard extends \Dmorenof\SdkRuntime\DTO
+final class MoneyMovementCard extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Describes the presence of the customer during the payment.

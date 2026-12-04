@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\CreditNotes\Preview;
 
-final class Lines extends \Dmorenof\SdkRuntime\DTO
+final class Lines extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'invoice',

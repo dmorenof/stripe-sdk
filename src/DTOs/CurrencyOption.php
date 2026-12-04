@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * CurrencyOption
  */
-final class CurrencyOption extends \Dmorenof\SdkRuntime\DTO
+final class CurrencyOption extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When set, provides configuration for the amount to be adjusted by the customer during Checkout Sessions and Payment Links.
@@ -36,7 +36,7 @@ final class CurrencyOption extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'custom_unit_amount' => $value === null || $value instanceof \stdClass ? $this->custom_unit_amount = $value === null ? null : new \StripeSDK\DTOs\CustomUnitAmount($value) : parent::assignMember($name, $value),
             'tax_behavior' => $value === null || is_string($value) ? $this->tax_behavior = $value === null ? null : \StripeSDK\Enums\CurrencyOption\TaxBehaviorEnum::from($value) : parent::assignMember($name, $value),
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\CurrencyOption\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\PriceTier::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\CurrencyOption\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\PriceTier::class)) : parent::assignMember($name, $value),
             'unit_amount' => $value === null || is_int($value) ? $this->unit_amount = $value : parent::assignMember($name, $value),
             'unit_amount_decimal' => $value === null || is_string($value) ? $this->unit_amount_decimal = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

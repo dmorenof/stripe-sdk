@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Calculations\Post;
 /**
  * calculation_line_item
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

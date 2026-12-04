@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPaymentIntentAsyncWorkflowsResourceInputs
  */
-final class FlowsPaymentIntentAsyncWorkflowsResourceInputs extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPaymentIntentAsyncWorkflowsResourceInputs extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\FlowsPaymentIntentAsyncWorkflowsResourceInputsResourceTax $tax;
 

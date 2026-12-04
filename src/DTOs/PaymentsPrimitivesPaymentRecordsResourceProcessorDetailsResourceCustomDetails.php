@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs;
  * the Stripe API. This resource consists of details about the custom processor
  * used for this payment attempt.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceProcessorDetailsResourceCustomDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceProcessorDetailsResourceCustomDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'payment_reference' => [

@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs;
  * runs. The webhook contains a `ScheduledQueryRun` object, which you can use to
  * retrieve the query results.
  */
-final class ScheduledQueryRun extends \Dmorenof\SdkRuntime\DTO
+final class ScheduledQueryRun extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

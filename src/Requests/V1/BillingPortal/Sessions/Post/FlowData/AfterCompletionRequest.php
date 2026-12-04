@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData;
 /**
  * flow_data_after_completion_param
  */
-final class AfterCompletionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AfterCompletionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

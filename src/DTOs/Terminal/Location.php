@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Terminal;
  *
  * Related guide: [Fleet management](https://docs.stripe.com/terminal/fleet/locations)
  */
-final class Location extends \Dmorenof\SdkRuntime\DTO
+final class Location extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

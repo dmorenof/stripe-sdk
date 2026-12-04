@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Quotes\Post;
 /**
  * line_item_create_params
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

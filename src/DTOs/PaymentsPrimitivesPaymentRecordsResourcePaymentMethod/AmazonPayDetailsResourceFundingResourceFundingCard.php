@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodAmazonPayDetailsResourceFundingResourceFundingCard
  */
-final class AmazonPayDetailsResourceFundingResourceFundingCard extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPayDetailsResourceFundingResourceFundingCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionPermissions
  */
-final class PagesCheckoutSessionPermissions extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionPermissions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Determines which entity is allowed to update the shipping details.

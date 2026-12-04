@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodMobilepayDetailsResourceCard
  */
-final class MobilepayDetailsResourceCard extends \Dmorenof\SdkRuntime\DTO
+final class MobilepayDetailsResourceCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings;
 
-final class MethodTypesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class MethodTypesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\MethodTypesRequest2Variant1Array\Request2Variant1Collection::class, \StripeSDK\Enums\MethodTypesRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

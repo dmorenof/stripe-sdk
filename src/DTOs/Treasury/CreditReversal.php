@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * You can reverse some [ReceivedCredits](https://docs.stripe.com/api#received_credits) depending on their network and source flow. Reversing a ReceivedCredit leads to the creation of a new object known as a CreditReversal.
  */
-final class CreditReversal extends \Dmorenof\SdkRuntime\DTO
+final class CreditReversal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

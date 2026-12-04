@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Details about the response from the destination endpoint.
  */
-final class ForwardedResponseDetails extends \Dmorenof\SdkRuntime\DTO
+final class ForwardedResponseDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',
@@ -45,7 +45,7 @@ final class ForwardedResponseDetails extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'body' => is_string($value) ? $this->body = $value : parent::assignMember($name, $value),
-            'headers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->headers = new \StripeSDK\Collections\ForwardedRequest\Details\HeadersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ForwardedRequest\Header::class)) : parent::assignMember($name, $value),
+            'headers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->headers = new \StripeSDK\Collections\ForwardedRequest\Details\HeadersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ForwardedRequest\Header::class)) : parent::assignMember($name, $value),
             'status' => is_int($value) ? $this->status = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

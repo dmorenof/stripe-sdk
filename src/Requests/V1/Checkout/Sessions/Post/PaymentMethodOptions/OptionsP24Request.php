@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsP24Request extends \Dmorenof\SdkRuntime\DTO
+final class OptionsP24Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\P24\FutureUsageEnum $setup_future_usage;
     public bool $tos_shown_and_accepted;

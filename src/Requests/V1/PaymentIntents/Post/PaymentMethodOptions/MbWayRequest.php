@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class MbWayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class MbWayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\WayVariant1Request::class, \StripeSDK\Enums\WayVariant2Enum::class];
     protected const array SELECTOR = [

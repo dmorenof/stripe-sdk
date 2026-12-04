@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\PaypayPayments\
 /**
  * paypay_site_restricted_specs
  */
-final class SiteRestrictedRequest extends \Dmorenof\SdkRuntime\DTO
+final class SiteRestrictedRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'payment_flow_file' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * payment_disputes_config_param
  */
-final class PaymentDisputesRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentDisputesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

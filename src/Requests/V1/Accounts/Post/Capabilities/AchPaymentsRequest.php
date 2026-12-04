@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities;
 /**
  * capability_param
  */
-final class AchPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AchPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

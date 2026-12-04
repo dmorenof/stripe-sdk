@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * CreditedItemsInvoiceLineItems
  */
-final class CreditedItemsInvoiceLineItems extends \Dmorenof\SdkRuntime\DTO
+final class CreditedItemsInvoiceLineItems extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'invoice',

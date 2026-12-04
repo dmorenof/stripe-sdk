@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutWechatPayPaymentMethodOptions
  */
-final class WechatPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class WechatPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'app_id' => [

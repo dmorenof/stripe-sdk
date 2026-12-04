@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\PersonalizationDesigns\ByPersonalization
  *
  * Information on whether this personalization design is used to create cards when one is not specified.
  */
-final class ByPersonalizationDesignPreferencesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByPersonalizationDesignPreferencesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'is_default',

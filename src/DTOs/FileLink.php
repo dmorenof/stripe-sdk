@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs;
  * create a `FileLink`. `FileLink`s contain a URL that you can use to
  * retrieve the contents of the file without authentication.
  */
-final class FileLink extends \Dmorenof\SdkRuntime\DTO
+final class FileLink extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionSchedulesResourceDefaultSettingsAutomaticTax
  */
-final class SchedulesResourceDefaultSettingsAutomaticTax extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesResourceDefaultSettingsAutomaticTax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

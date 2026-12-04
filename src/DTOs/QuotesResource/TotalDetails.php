@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceTotalDetails
  */
-final class TotalDetails extends \Dmorenof\SdkRuntime\DTO
+final class TotalDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_discount',

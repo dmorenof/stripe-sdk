@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class Request21Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request21Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\BankAccountRequest21Variant1\BankAccountRequest21Variant1NetworkEnum $network;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Configurations\Post;
  *
  * Reboot time settings for readers. that support customized reboot time configuration.
  */
-final class RebootWindowRequest extends \Dmorenof\SdkRuntime\DTO
+final class RebootWindowRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_hour',

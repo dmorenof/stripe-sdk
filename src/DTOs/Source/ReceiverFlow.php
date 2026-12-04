@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceReceiverFlow
  */
-final class ReceiverFlow extends \Dmorenof\SdkRuntime\DTO
+final class ReceiverFlow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_charged',

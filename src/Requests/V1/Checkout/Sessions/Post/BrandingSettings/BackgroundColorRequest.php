@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\BrandingSettings;
 
-final class BackgroundColorRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class BackgroundColorRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\ColorVariant2Enum::class];
     protected const array SELECTOR = [

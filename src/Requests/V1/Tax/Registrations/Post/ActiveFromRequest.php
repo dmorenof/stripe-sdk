@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Tax\Registrations\Post;
 
-final class ActiveFromRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ActiveFromRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Enums\FromVariant1Enum::class, 'int'];
     protected const array SELECTOR = [

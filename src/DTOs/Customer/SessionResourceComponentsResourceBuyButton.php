@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the buy button is enabled.
  */
-final class SessionResourceComponentsResourceBuyButton extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceBuyButton extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

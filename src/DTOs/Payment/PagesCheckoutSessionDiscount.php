@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionDiscount
  */
-final class PagesCheckoutSessionDiscount extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionDiscount extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Coupon attached to the Checkout Session.

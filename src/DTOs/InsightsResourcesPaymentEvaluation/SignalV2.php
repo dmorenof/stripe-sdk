@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * A payment evaluation signal with evaluated_at, risk_level, and score fields.
  */
-final class SignalV2 extends \Dmorenof\SdkRuntime\DTO
+final class SignalV2 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'evaluated_at',

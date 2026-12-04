@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\SubscriptionData\TrialSettings
 /**
  * end_behavior
  */
-final class EndBehaviorRequest extends \Dmorenof\SdkRuntime\DTO
+final class EndBehaviorRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'missing_payment_method',

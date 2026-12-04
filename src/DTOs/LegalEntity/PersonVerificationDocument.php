@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityPersonVerificationDocument
  */
-final class PersonVerificationDocument extends \Dmorenof\SdkRuntime\DTO
+final class PersonVerificationDocument extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'details' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\LinkAccountSessions\Post;
  *
  * The account holder to link accounts for.
  */
-final class AccountHolderRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountHolderRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

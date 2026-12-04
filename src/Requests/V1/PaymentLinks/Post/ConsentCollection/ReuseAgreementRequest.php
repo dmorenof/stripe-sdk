@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\ConsentCollection;
 /**
  * payment_method_reuse_agreement_params
  */
-final class ReuseAgreementRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReuseAgreementRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'position',

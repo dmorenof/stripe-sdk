@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card_wallet_masterpass
  */
-final class MethodCardWalletMasterpass extends \Dmorenof\SdkRuntime\DTO
+final class MethodCardWalletMasterpass extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

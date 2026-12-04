@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_momo
  */
-final class MethodDetailsPaymentRecordMomo extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordMomo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

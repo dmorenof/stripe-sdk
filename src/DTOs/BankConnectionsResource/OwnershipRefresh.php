@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceOwnershipRefresh
  */
-final class OwnershipRefresh extends \Dmorenof\SdkRuntime\DTO
+final class OwnershipRefresh extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'last_attempted_at',

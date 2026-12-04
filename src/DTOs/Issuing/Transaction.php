@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * Related guide: [Issued card transactions](https://docs.stripe.com/issuing/purchases/transactions)
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

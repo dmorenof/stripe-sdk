@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_fpx
  */
-final class MethodFpx extends \Dmorenof\SdkRuntime\DTO
+final class MethodFpx extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank',

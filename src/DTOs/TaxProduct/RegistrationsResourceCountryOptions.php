@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductRegistrationsResourceCountryOptions
  */
-final class RegistrationsResourceCountryOptions extends \Dmorenof\SdkRuntime\DTO
+final class RegistrationsResourceCountryOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\TaxProduct\RegistrationsResourceCountryOptionsDefaultInboundGoods $ae;
     public \StripeSDK\DTOs\TaxProduct\RegistrationsResourceCountryOptionsDefault $al;

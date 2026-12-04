@@ -15,7 +15,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Bank debits and transfers](/payments/bank-debits-transfers)
  */
-final class BankAccount extends \Dmorenof\SdkRuntime\DTO
+final class BankAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

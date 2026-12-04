@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\InboundTransfers\ById\Fail\
  *
  * Details about a failed InboundTransfer.
  */
-final class FailureDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class FailureDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\TestHelpers\Treasury\InboundTransfers\ById\Fail\Post\FailureDetails\DetailsCodeEnum $code;
 

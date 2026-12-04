@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\ReceivedCredits\Post;
  *
  * Initiating payment method details for the object.
  */
-final class MethodDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

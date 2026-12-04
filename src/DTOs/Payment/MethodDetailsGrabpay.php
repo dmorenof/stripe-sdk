@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_grabpay
  */
-final class MethodDetailsGrabpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsGrabpay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post;
  *
  * Shipping information for this payment.
  */
-final class ShippingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

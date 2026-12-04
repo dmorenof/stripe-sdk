@@ -16,7 +16,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post;
  * Required when [account.controller.stripe_dashboard.type](/api/accounts/create#create_account-controller-dashboard-type)
  * is `none`, which includes Custom accounts.
  */
-final class ByAccountCapabilitiesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByAccountCapabilitiesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities\DebitPaymentsRequest $acss_debit_payments;
     public \StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities\AffirmPaymentsRequest $affirm_payments;

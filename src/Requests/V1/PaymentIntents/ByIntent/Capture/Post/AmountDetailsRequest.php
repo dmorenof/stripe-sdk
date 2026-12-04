@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post;
  *
  * Provides industry-specific information about the amount.
  */
-final class AmountDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmountDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post\AmountDetails\DiscountAmountRequest $discount_amount;
     public bool $enforce_arithmetic_validation;

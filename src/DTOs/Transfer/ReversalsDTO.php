@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Transfer;
  *
  * A list of reversals that have been applied to the transfer.
  */
-final class ReversalsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ReversalsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',
@@ -56,7 +56,7 @@ final class ReversalsDTO extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Transfer\Reversals\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Transfer\Reversal::class)) : parent::assignMember($name, $value),
+            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Transfer\Reversals\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Transfer\Reversal::class)) : parent::assignMember($name, $value),
             'has_more' => is_bool($value) ? $this->has_more = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Transfer\Reversals\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

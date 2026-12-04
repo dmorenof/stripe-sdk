@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * Payment-method-specific configuration
  */
-final class PaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * This hash contains the card payment method options.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_payto
  */
-final class IntentPaymentMethodOptionsPayto extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsPayto extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsMandateOptionsPayto $mandate_options;
 

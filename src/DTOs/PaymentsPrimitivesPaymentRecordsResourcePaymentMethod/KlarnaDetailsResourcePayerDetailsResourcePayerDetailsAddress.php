@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodKlarnaDetailsResourcePayerDetailsResourcePayerDetailsAddress
  */
-final class KlarnaDetailsResourcePayerDetailsResourcePayerDetailsAddress extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaDetailsResourcePayerDetailsResourcePayerDetailsAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

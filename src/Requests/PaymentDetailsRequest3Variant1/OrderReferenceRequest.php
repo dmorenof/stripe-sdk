@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\PaymentDetailsRequest3Variant1;
 
-final class OrderReferenceRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OrderReferenceRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\OrderReferenceRequest4Variant2\Request4Variant2Enum::class];
     protected const array SELECTOR = [

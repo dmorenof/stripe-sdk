@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * PriceTier
  */
-final class PriceTier extends \Dmorenof\SdkRuntime\DTO
+final class PriceTier extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Price for the entire tier.

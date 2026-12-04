@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * transfer_data_specs
  */
-final class DataVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DataVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

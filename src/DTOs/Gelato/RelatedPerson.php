@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoRelatedPerson
  */
-final class RelatedPerson extends \Dmorenof\SdkRuntime\DTO
+final class RelatedPerson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

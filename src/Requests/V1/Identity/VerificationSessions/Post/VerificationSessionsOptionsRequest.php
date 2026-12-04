@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Identity\VerificationSessions\Post;
  *
  * A set of options for the session’s verification checks.
  */
-final class VerificationSessionsOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class VerificationSessionsOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Identity\VerificationSessions\Post\Options\OptionsDocumentRequest $document;
 }

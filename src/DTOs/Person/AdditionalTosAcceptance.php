@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Person;
 /**
  * PersonAdditionalTOSAcceptance
  */
-final class AdditionalTosAcceptance extends \Dmorenof\SdkRuntime\DTO
+final class AdditionalTosAcceptance extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip' => [

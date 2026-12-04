@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post\UsCfpbData;
 /**
  * us_cfpb_ethnicity_details_specs
  */
-final class EthnicityDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class EthnicityDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ethnicity_other' => [

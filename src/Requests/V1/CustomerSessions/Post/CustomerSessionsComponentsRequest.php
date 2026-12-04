@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post;
  *
  * Configuration for each component. At least 1 component must be enabled.
  */
-final class CustomerSessionsComponentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerSessionsComponentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\CustomerSessions\Post\Components\ActiveEntitlementsRequest $active_entitlements;
     public \StripeSDK\Requests\V1\CustomerSessions\Post\Components\BuyButtonRequest $buy_button;

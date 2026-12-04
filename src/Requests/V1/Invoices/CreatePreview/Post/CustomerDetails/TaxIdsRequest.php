@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\CustomerDetails;
 /**
  * data_params
  */
-final class TaxIdsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxIdsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

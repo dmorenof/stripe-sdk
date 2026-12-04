@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\ShippingOptionsItem;
 /**
  * create_params
  */
-final class RateDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class RateDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'display_name',

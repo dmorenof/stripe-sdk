@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * three_d_secure_details_charge
  */
-final class ThreeDSecureDetailsCharge extends \Dmorenof\SdkRuntime\DTO
+final class ThreeDSecureDetailsCharge extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

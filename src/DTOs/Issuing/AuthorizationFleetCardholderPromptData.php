@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationFleetCardholderPromptData
  */
-final class AuthorizationFleetCardholderPromptData extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationFleetCardholderPromptData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'alphanumeric_id' => [

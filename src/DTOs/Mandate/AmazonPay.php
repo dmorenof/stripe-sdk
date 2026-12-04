@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_amazon_pay
  */
-final class AmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPay extends \SDKGenerator\Runtime\DTO
 {
 }

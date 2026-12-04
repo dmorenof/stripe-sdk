@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * AppServiceResourceInstallContentSecurityPolicy
  */
-final class AppServiceResourceInstallContentSecurityPolicy extends \Dmorenof\SdkRuntime\DTO
+final class AppServiceResourceInstallContentSecurityPolicy extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'connect_src',

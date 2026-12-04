@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * payouts_config_param
  */
-final class ComponentsPayoutsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ComponentsPayoutsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * Details of the PaymentMethod collected by Payment Element
  */
-final class PaymentMethodPreview extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodPreview extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_details',

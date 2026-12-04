@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BankAccountRequest15Variant1;
 /**
  * mandate_options_param
  */
-final class MandateOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\BankAccountRequest15Variant1\MandateOptions\CollectionMethodEnum $collection_method;
 

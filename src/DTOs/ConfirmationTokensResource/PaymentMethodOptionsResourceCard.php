@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * This hash contains the card payment method options.
  */
-final class PaymentMethodOptionsResourceCard extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsResourceCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'cvc_token' => [

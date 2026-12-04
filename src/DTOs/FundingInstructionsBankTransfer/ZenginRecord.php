@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FundingInstructionsBankTransfer;
  *
  * Zengin Records contain Japan bank account details per the Zengin format.
  */
-final class ZenginRecord extends \Dmorenof\SdkRuntime\DTO
+final class ZenginRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_address',

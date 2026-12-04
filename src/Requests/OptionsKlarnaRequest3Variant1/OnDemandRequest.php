@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsKlarnaRequest3Variant1;
 /**
  * on_demand_param
  */
-final class OnDemandRequest extends \Dmorenof\SdkRuntime\DTO
+final class OnDemandRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $average_amount;
     public int $maximum_amount;

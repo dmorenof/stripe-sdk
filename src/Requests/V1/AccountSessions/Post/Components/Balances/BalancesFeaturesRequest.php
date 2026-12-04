@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\Balances;
 /**
  * payouts_features_param
  */
-final class BalancesFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class BalancesFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $disable_stripe_user_authentication;
     public bool $edit_payout_schedule;

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features;
 /**
  * outbound_transfers
  */
-final class OutboundTransfersRequest extends \Dmorenof\SdkRuntime\DTO
+final class OutboundTransfersRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features\OutboundTransfers\TransfersAchRequest $ach;
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features\OutboundTransfers\DomesticWireRequest $us_domestic_wire;

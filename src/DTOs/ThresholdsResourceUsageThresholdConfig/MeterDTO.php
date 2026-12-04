@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\ThresholdsResourceUsageThresholdConfig;
 
-final class MeterDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class MeterDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Billing\Meter::class];
     protected const array SELECTOR = [

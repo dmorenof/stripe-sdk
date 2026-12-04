@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Related guide: [Moving money with Treasury using InboundTransfer objects](https://docs.stripe.com/docs/treasury/moving-money/financial-accounts/into/inbound-transfers)
  */
-final class InboundTransfer extends \Dmorenof\SdkRuntime\DTO
+final class InboundTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

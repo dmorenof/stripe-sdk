@@ -40,7 +40,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Send invoices to customers](https://docs.stripe.com/billing/invoices/sending)
  */
-final class Invoice extends \Dmorenof\SdkRuntime\DTO
+final class Invoice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_due',
@@ -536,7 +536,7 @@ final class Invoice extends \Dmorenof\SdkRuntime\DTO
             'confirmation_secret' => $value === null || $value instanceof \stdClass ? $this->confirmation_secret = $value === null ? null : new \StripeSDK\DTOs\InvoicesResource\ConfirmationSecret($value) : parent::assignMember($name, $value),
             'created' => is_int($value) ? $this->created = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'custom_fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->custom_fields = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\SettingCustomField::class)) : parent::assignMember($name, $value),
+            'custom_fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->custom_fields = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\SettingCustomField::class)) : parent::assignMember($name, $value),
             'customer_account' => $value === null || is_string($value) ? $this->customer_account = $value : parent::assignMember($name, $value),
             'customer_address' => $value === null || $value instanceof \stdClass ? $this->customer_address = $value === null ? null : new \StripeSDK\DTOs\Address($value) : parent::assignMember($name, $value),
             'customer_email' => $value === null || is_string($value) ? $this->customer_email = $value : parent::assignMember($name, $value),
@@ -544,8 +544,8 @@ final class Invoice extends \Dmorenof\SdkRuntime\DTO
             'customer_phone' => $value === null || is_string($value) ? $this->customer_phone = $value : parent::assignMember($name, $value),
             'customer_shipping' => $value === null || $value instanceof \stdClass ? $this->customer_shipping = $value === null ? null : new \StripeSDK\DTOs\Shipping($value) : parent::assignMember($name, $value),
             'customer_tax_exempt' => $value === null || is_string($value) ? $this->customer_tax_exempt = $value === null ? null : \StripeSDK\Enums\Invoice\TaxExemptEnum::from($value) : parent::assignMember($name, $value),
-            'customer_tax_ids' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->customer_tax_ids = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomerTaxIdsArray\TaxIdsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\InvoicesResource\InvoiceTaxId::class)) : parent::assignMember($name, $value),
-            'default_tax_rates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->default_tax_rates = new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'customer_tax_ids' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->customer_tax_ids = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomerTaxIdsArray\TaxIdsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\InvoicesResource\InvoiceTaxId::class)) : parent::assignMember($name, $value),
+            'default_tax_rates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->default_tax_rates = new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'due_date' => $value === null || is_int($value) ? $this->due_date = $value : parent::assignMember($name, $value),
             'effective_at' => $value === null || is_int($value) ? $this->effective_at = $value : parent::assignMember($name, $value),
@@ -580,10 +580,10 @@ final class Invoice extends \Dmorenof\SdkRuntime\DTO
             'subtotal_excluding_tax' => $value === null || is_int($value) ? $this->subtotal_excluding_tax = $value : parent::assignMember($name, $value),
             'threshold_reason' => $value instanceof \stdClass ? $this->threshold_reason = new \StripeSDK\DTOs\Invoice\ThresholdReason($value) : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
-            'total_discount_amounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_discount_amounts = $value === null ? null : new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
+            'total_discount_amounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_discount_amounts = $value === null ? null : new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
             'total_excluding_tax' => $value === null || is_int($value) ? $this->total_excluding_tax = $value : parent::assignMember($name, $value),
-            'total_pretax_credit_amounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_pretax_credit_amounts = $value === null ? null : new \StripeSDK\Collections\Invoice\CreditAmountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\InvoicesResource\PretaxCreditAmount::class)) : parent::assignMember($name, $value),
-            'total_taxes' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_taxes = $value === null ? null : new \StripeSDK\Collections\Credit\Note\TotalTaxesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Billing\BillResourceInvoicingTaxesTax::class)) : parent::assignMember($name, $value),
+            'total_pretax_credit_amounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_pretax_credit_amounts = $value === null ? null : new \StripeSDK\Collections\Invoice\CreditAmountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\InvoicesResource\PretaxCreditAmount::class)) : parent::assignMember($name, $value),
+            'total_taxes' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_taxes = $value === null ? null : new \StripeSDK\Collections\Credit\Note\TotalTaxesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Billing\BillResourceInvoicingTaxesTax::class)) : parent::assignMember($name, $value),
             'webhooks_delivered_at' => $value === null || is_int($value) ? $this->webhooks_delivered_at = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

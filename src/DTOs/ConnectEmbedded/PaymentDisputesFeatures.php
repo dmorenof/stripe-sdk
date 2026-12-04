@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedPaymentDisputesFeatures
  */
-final class PaymentDisputesFeatures extends \Dmorenof\SdkRuntime\DTO
+final class PaymentDisputesFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination_on_behalf_of_charge_management',

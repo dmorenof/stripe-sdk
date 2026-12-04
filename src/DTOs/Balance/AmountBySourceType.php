@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceAmountBySourceType
  */
-final class AmountBySourceType extends \Dmorenof\SdkRuntime\DTO
+final class AmountBySourceType extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Amount coming from [legacy US ACH payments](https://docs.stripe.com/ach-deprecated).

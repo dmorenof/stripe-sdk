@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_mandate_options_card
  */
-final class MandateOptionsCard extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

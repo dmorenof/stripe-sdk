@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationVerificationData
  */
-final class AuthorizationVerificationData extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationVerificationData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address_line1_check',

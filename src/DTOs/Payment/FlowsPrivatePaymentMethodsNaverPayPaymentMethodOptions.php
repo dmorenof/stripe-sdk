@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsNaverPayPaymentMethodOptions
  */
-final class FlowsPrivatePaymentMethodsNaverPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsNaverPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

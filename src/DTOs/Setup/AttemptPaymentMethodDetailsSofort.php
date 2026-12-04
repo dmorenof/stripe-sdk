@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_sofort
  */
-final class AttemptPaymentMethodDetailsSofort extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsSofort extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_code' => [

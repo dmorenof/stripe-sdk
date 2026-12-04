@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\SubscriptionData;
 /**
  * cycle_anchor_config_param
  */
-final class AnchorConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class AnchorConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day_of_month',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationFuelData
  */
-final class AuthorizationFuelData extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationFuelData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'industry_product_code' => [

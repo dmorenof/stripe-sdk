@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\CustomFieldsItem;
 /**
  * custom_field_label_param
  */
-final class FieldsItemLabelRequest extends \Dmorenof\SdkRuntime\DTO
+final class FieldsItemLabelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'custom',

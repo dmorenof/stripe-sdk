@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ShippingCostRequestVariant1\ShippingRateData;
 /**
  * fixed_amount
  */
-final class FixedAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class FixedAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

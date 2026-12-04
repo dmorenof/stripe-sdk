@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Products\Post\DefaultPriceData\CurrencyOptionsVa
 /**
  * custom_unit_amount
  */
-final class UnitAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class UnitAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

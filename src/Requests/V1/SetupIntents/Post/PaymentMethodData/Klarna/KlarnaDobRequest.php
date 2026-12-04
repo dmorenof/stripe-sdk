@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodData\Klarna;
 /**
  * date_of_birth
  */
-final class KlarnaDobRequest extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaDobRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\LineItemsRequest3Variant1Item;
 /**
  * amount_details_line_item_payment_method_options_param
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\LineItemsRequest3Variant1Item\PaymentMethodOptions\OptionsCardRequest $card;
     public \StripeSDK\Requests\LineItemsRequest3Variant1Item\PaymentMethodOptions\CardPresentRequest $card_present;

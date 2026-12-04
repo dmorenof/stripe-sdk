@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
 /**
  * fleet_reported_breakdown_tax_specs
  */
-final class BreakdownTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class BreakdownTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: decimal

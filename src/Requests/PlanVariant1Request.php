@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * installment_plan
  */
-final class PlanVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PlanVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

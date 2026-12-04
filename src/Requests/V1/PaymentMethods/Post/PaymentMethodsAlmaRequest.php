@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an Alma PaymentMethod, this hash contains details about the Alma payment method.
  */
-final class PaymentMethodsAlmaRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsAlmaRequest extends \SDKGenerator\Runtime\DTO
 {
 }

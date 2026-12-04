@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionItemBillingThresholds
  */
-final class ItemBillingThresholds extends \Dmorenof\SdkRuntime\DTO
+final class ItemBillingThresholds extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Usage threshold that triggers the subscription to create an invoice

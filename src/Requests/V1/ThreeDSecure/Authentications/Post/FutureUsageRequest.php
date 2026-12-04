@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * Contains information about future usage of this 3DS Authentication
  */
-final class FutureUsageRequest extends \Dmorenof\SdkRuntime\DTO
+final class FutureUsageRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post\PhasesItem
 /**
  * schedule_phase_invoice_settings
  */
-final class InvoiceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post\PhasesItem\InvoiceSettings\TaxIdsRequest $account_tax_ids;
     public \StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post\PhasesItem\InvoiceSettings\CustomFieldsRequest $custom_fields;

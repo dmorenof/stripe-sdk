@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountRequirementsError
  */
-final class RequirementsError extends \Dmorenof\SdkRuntime\DTO
+final class RequirementsError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'code',

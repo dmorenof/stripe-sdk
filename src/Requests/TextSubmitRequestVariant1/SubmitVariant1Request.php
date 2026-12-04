@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\TextSubmitRequestVariant1;
 /**
  * custom_text_position_param
  */
-final class SubmitVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SubmitVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

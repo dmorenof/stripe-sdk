@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Controller;
 /**
  * controller_dashboard_specs
  */
-final class StripeDashboardRequest extends \Dmorenof\SdkRuntime\DTO
+final class StripeDashboardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Accounts\Post\Controller\StripeDashboard\DashboardTypeEnum $type;
 

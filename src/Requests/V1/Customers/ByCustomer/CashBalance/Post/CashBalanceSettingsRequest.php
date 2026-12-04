@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\CashBalance\Post;
  *
  * A hash of settings for this cash balance.
  */
-final class CashBalanceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CashBalanceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Customers\ByCustomer\CashBalance\Post\Settings\ReconciliationModeEnum $reconciliation_mode;
 

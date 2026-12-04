@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\OnboardingLinks\Post\LinkOptions;
 /**
  * apple_terms_and_conditions_params
  */
-final class AndConditionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AndConditionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'merchant_display_name',

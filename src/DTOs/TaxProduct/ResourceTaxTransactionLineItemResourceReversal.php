@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxTransactionLineItemResourceReversal
  */
-final class ResourceTaxTransactionLineItemResourceReversal extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxTransactionLineItemResourceReversal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'original_line_item',

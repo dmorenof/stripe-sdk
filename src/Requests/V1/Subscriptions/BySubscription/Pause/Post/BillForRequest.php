@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscription\Pause\Post;
  *
  * Controls what to bill for when pausing the subscription.
  */
-final class BillForRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillForRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Subscriptions\BySubscription\Pause\Post\BillFor\UsageThroughRequest $outstanding_usage_through;
     public \StripeSDK\Requests\V1\Subscriptions\BySubscription\Pause\Post\BillFor\TimeFromRequest $unused_time_from;

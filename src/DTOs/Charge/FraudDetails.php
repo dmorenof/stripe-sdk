@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Charge;
 /**
  * ChargeFraudDetails
  */
-final class FraudDetails extends \Dmorenof\SdkRuntime\DTO
+final class FraudDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'stripe_report' => [

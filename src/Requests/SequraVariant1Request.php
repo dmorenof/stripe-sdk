@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class SequraVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SequraVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsSequraRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\OptionsSequraRequestVariant1\FutureUsageEnum $setup_future_usage;

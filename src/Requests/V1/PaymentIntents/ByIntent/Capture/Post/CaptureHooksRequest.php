@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post;
  *
  * Automations to be run during the PaymentIntent lifecycle
  */
-final class CaptureHooksRequest extends \Dmorenof\SdkRuntime\DTO
+final class CaptureHooksRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\Capture\Post\Hooks\HooksInputsRequest $inputs;
 }

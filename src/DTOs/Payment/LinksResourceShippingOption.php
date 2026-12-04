@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceShippingOption
  */
-final class LinksResourceShippingOption extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceShippingOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'shipping_amount',

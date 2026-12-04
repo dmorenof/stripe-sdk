@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * CouponCurrencyOption
  */
-final class CouponCurrencyOption extends \Dmorenof\SdkRuntime\DTO
+final class CouponCurrencyOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_off',

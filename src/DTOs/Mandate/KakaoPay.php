@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_kakao_pay
  */
-final class KakaoPay extends \Dmorenof\SdkRuntime\DTO
+final class KakaoPay extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ByConfigurationTippingRequestVariant1;
 /**
  * tipping
  */
-final class TippingVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class TippingVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\ByConfigurationTippingRequestVariant1\ByConfigurationTippingRequestVariant1AedRequest $aed;
     public \StripeSDK\Requests\ByConfigurationTippingRequestVariant1\ByConfigurationTippingRequestVariant1AudRequest $aud;

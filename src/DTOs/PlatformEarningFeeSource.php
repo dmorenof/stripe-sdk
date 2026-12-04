@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * PlatformEarningFeeSource
  */
-final class PlatformEarningFeeSource extends \Dmorenof\SdkRuntime\DTO
+final class PlatformEarningFeeSource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

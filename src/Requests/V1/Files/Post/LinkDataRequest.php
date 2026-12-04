@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Files\Post;
  *
  * Optional parameters that automatically create a [file link](https://docs.stripe.com/api#file_links) for the newly created file.
  */
-final class LinkDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinkDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'create',

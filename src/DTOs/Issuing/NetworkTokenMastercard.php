@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingNetworkTokenMastercard
  */
-final class NetworkTokenMastercard extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenMastercard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'token_reference_id',

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the pricing table is enabled.
  */
-final class SessionResourceComponentsResourcePricingTable extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourcePricingTable extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

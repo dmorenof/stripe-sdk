@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutKonbiniPaymentMethodOptions
  */
-final class KonbiniPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class KonbiniPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of calendar days (between 1 and 60) after which Konbini payment instructions will expire. For example, if a PaymentIntent is confirmed with Konbini and `expires_after_days` set to 2 on Monday JST, the instructions will expire on Wednesday 23:59:59 JST.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutUsBankAccountPaymentMethodOptions
  */
-final class UsBankAccountPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class UsBankAccountPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

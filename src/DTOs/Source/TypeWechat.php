@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeWechat extends \Dmorenof\SdkRuntime\DTO
+final class TypeWechat extends \SDKGenerator\Runtime\DTO
 {
     public string $prepay_id;
     public ?string $qr_code_url;

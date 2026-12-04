@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Radar;
 
-final class ValueListItems extends \Dmorenof\SdkRuntime\DTO
+final class ValueListItems extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'value_list',

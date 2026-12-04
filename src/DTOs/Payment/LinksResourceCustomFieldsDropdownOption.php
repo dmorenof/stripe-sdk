@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCustomFieldsDropdownOption
  */
-final class LinksResourceCustomFieldsDropdownOption extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCustomFieldsDropdownOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

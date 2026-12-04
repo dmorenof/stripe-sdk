@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceNameCollection
  */
-final class LinksResourceNameCollection extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceNameCollection extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\LinksResourceBusinessName $business;
     public \StripeSDK\DTOs\Payment\LinksResourceIndividualName $individual;

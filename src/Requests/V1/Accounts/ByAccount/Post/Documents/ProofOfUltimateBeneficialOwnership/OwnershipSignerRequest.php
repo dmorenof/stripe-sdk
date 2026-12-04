@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Documents\ProofOfUltimat
 /**
  * signer_name_param
  */
-final class OwnershipSignerRequest extends \Dmorenof\SdkRuntime\DTO
+final class OwnershipSignerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'person' => [

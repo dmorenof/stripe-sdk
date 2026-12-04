@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post
 /**
  * display_preference_param
  */
-final class DisplayPreferenceRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisplayPreferenceRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\PaymentMethodConfigurations\ByConfiguration\Post\Klarna\DisplayPreference\PreferencePreferenceEnum $preference;
 

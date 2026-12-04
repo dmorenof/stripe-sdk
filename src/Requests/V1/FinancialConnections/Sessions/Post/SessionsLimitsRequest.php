@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\FinancialConnections\Sessions\Post;
  *
  * Settings for configuring Session-specific limits.
  */
-final class SessionsLimitsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SessionsLimitsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accounts',

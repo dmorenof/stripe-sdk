@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsPixRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsPixRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Pix\IncludesIofEnum $amount_includes_iof;
     public int $expires_after_seconds;

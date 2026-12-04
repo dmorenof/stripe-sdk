@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSessionDocumentOptions
  */
-final class SessionDocumentOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionDocumentOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Array of strings of allowed identity document types. If the provided identity document isn’t one of the allowed types, the verification check will fail with a document_type_not_allowed error code.

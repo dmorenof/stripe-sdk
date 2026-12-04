@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ProductCatalog\TrialOffers\Post;
  *
  * Define behavior that occurs at the end of the trial.
  */
-final class EndBehaviorRequest extends \Dmorenof\SdkRuntime\DTO
+final class EndBehaviorRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'transition',

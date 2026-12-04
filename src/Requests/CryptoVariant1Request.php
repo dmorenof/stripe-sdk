@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class CryptoVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CryptoVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsCryptoRequestVariant1\FutureUsageEnum $setup_future_usage;
 

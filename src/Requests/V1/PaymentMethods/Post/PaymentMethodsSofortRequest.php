@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `sofort` PaymentMethod, this hash contains details about the SOFORT payment method.
  */
-final class PaymentMethodsSofortRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsSofortRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

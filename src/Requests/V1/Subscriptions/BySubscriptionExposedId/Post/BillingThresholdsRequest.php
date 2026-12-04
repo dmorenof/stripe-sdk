@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
 
-final class BillingThresholdsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class BillingThresholdsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\BillingThresholdsRequest18Variant1\Request18Variant1Request::class, \StripeSDK\Enums\BillingThresholdsRequest18Variant2\Request18Variant2Enum::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardWallets
  */
-final class CardWallets extends \Dmorenof\SdkRuntime\DTO
+final class CardWallets extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apple_pay',

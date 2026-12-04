@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_twint
  */
-final class MethodDetailsPaymentRecordTwint extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordTwint extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'mandate' => [

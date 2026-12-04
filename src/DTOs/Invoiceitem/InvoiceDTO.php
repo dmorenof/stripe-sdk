@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Invoiceitem;
 
-final class InvoiceDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class InvoiceDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Invoice::class, 'null'];
     protected const array SELECTOR = [

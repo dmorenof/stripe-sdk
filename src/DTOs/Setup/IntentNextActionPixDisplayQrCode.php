@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * SetupIntentNextActionPixDisplayQrCode
  */
-final class IntentNextActionPixDisplayQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionPixDisplayQrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

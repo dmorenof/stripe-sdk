@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Calculations\Post;
  *
  * Details about the address from which the goods are being shipped.
  */
-final class FromDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class FromDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

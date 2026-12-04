@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_mandate_options_sepa_debit
  */
-final class IntentPaymentMethodOptionsMandateOptionsSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMandateOptionsSepaDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference_prefix' => [

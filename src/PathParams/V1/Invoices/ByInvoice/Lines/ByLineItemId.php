@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Invoices\ByInvoice\Lines;
 
-final class ByLineItemId extends \Dmorenof\SdkRuntime\DTO
+final class ByLineItemId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'invoice',

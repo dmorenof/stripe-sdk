@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ShippingRate;
 /**
  * ShippingRateCurrencyOption
  */
-final class CurrencyOption extends \Dmorenof\SdkRuntime\DTO
+final class CurrencyOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardShippingCustoms
  */
-final class CardShippingCustoms extends \Dmorenof\SdkRuntime\DTO
+final class CardShippingCustoms extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'eori_number' => [

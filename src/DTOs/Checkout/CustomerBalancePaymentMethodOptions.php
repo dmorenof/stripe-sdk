@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutCustomerBalancePaymentMethodOptions
  */
-final class CustomerBalancePaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class CustomerBalancePaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Checkout\CustomerBalanceBankTransferPaymentMethodOptions $bank_transfer;
     /**

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalInvoiceList
  */
-final class InvoiceList extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceList extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

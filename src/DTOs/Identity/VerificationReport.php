@@ -19,7 +19,7 @@ namespace StripeSDK\DTOs\Identity;
  *
  * Related guide: [Accessing verification results](https://docs.stripe.com/identity/verification-sessions#results).
  */
-final class VerificationReport extends \Dmorenof\SdkRuntime\DTO
+final class VerificationReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

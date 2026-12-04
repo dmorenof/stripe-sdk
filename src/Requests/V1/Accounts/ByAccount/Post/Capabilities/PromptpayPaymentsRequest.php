@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities;
 /**
  * capability_param
  */
-final class PromptpayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PromptpayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a reader action to set the reader display
  */
-final class SetReaderDisplayAction extends \Dmorenof\SdkRuntime\DTO
+final class SetReaderDisplayAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

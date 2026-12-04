@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\DetailsAddressRequest4Variant1;
 /**
  * billing_details_address
  */
-final class Request4Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

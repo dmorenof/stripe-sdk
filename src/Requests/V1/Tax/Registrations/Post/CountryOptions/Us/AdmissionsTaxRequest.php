@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * admissions_tax
  */
-final class AdmissionsTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdmissionsTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

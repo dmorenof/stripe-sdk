@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeIdeal extends \Dmorenof\SdkRuntime\DTO
+final class TypeIdeal extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bank;
     public ?string $bic;

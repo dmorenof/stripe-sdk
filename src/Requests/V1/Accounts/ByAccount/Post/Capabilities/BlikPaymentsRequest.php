@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities;
 /**
  * capability_param
  */
-final class BlikPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BlikPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

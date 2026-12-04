@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 /**
  * param
  */
-final class AmazonPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

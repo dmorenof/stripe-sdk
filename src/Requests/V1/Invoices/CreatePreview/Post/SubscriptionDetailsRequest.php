@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post;
  *
  * The subscription creation or modification params to apply as a preview. Cannot be used with `schedule` or `schedule_details` fields.
  */
-final class SubscriptionDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'resume_at' => [

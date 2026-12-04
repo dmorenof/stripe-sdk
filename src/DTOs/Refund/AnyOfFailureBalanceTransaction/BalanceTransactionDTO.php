@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Refund\AnyOfFailureBalanceTransaction;
 
-final class BalanceTransactionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class BalanceTransactionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Balance\Transaction::class];
     protected const array SELECTOR = [

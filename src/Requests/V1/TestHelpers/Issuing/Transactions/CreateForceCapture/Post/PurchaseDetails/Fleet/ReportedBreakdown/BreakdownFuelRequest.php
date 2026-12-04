@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapt
 /**
  * fleet_reported_breakdown_fuel_specs
  */
-final class BreakdownFuelRequest extends \Dmorenof\SdkRuntime\DTO
+final class BreakdownFuelRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: decimal

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\TerminalConfigurationConfigurationResourceDeviceTypeSpecificConfig;
 
-final class SplashscreenDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SplashscreenDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class];
     protected const array SELECTOR = [

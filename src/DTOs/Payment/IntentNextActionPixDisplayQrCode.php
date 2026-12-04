@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionPixDisplayQrCode
  */
-final class IntentNextActionPixDisplayQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionPixDisplayQrCode extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'data' => [

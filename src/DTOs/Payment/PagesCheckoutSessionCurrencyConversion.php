@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCurrencyConversion
  */
-final class PagesCheckoutSessionCurrencyConversion extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCurrencyConversion extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_subtotal',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_paypal
  */
-final class Paypal extends \Dmorenof\SdkRuntime\DTO
+final class Paypal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'billing_agreement_id' => [

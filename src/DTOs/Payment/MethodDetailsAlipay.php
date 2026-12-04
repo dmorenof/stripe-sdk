@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_alipay
  */
-final class MethodDetailsAlipay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAlipay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

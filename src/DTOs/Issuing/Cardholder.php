@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * Related guide: [How to create a cardholder](https://docs.stripe.com/issuing/cards/virtual/issue-cards#create-cardholder)
  */
-final class Cardholder extends \Dmorenof\SdkRuntime\DTO
+final class Cardholder extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing',

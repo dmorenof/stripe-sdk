@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class DataKlarnaRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataKlarnaRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodData\Klarna\KlarnaDobRequest $dob;
 }

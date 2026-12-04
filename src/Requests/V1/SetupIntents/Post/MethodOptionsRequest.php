@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post;
  *
  * Payment method-specific configuration for this SetupIntent.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\AcssDebitRequest $acss_debit;
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\AmazonPayRequest $amazon_pay;

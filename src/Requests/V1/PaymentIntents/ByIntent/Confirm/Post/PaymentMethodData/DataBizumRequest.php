@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 /**
  * param
  */
-final class DataBizumRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataBizumRequest extends \SDKGenerator\Runtime\DTO
 {
 }

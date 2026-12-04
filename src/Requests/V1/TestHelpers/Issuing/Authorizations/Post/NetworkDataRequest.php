@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post;
  *
  * Details about the authorization, such as identifiers, set by the card network.
  */
-final class NetworkDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class NetworkDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'acquiring_institution_id' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\CreditGrants\Post;
  *
  * Configuration specifying what this credit grant applies to. We currently only support `metered` prices that have a [Billing Meter](https://docs.stripe.com/api/billing/meter) attached to them.
  */
-final class ApplicabilityConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class ApplicabilityConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'scope',

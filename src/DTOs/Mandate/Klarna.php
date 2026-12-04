@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_klarna
  */
-final class Klarna extends \Dmorenof\SdkRuntime\DTO
+final class Klarna extends \SDKGenerator\Runtime\DTO
 {
 }

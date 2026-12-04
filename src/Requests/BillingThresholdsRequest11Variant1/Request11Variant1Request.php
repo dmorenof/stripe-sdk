@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BillingThresholdsRequest11Variant1;
 /**
  * billing_thresholds_param
  */
-final class Request11Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request11Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public int $amount_gte;
     public bool $reset_billing_cycle_anchor;

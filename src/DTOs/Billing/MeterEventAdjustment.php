@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * A billing meter event adjustment is a resource that allows you to cancel a meter event. For example, you might create a billing meter event adjustment to cancel a meter event that was created in error or attached to the wrong customer.
  */
-final class MeterEventAdjustment extends \Dmorenof\SdkRuntime\DTO
+final class MeterEventAdjustment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event_name',

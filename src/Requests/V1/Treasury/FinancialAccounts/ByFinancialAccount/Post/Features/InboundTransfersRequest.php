@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
 /**
  * inbound_transfers
  */
-final class InboundTransfersRequest extends \Dmorenof\SdkRuntime\DTO
+final class InboundTransfersRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\Features\InboundTransfers\TransfersAchRequest $ach;
 }

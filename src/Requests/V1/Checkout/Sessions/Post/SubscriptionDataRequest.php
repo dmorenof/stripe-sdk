@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * A subset of parameters to be passed to subscription creation for Checkout Sessions in `subscription` mode.
  */
-final class SubscriptionDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

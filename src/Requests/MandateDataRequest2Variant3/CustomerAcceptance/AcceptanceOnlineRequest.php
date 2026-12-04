@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\MandateDataRequest2Variant3\CustomerAcceptance;
 /**
  * online_param
  */
-final class AcceptanceOnlineRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptanceOnlineRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'user_agent' => [

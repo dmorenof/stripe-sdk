@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_konbini
  */
-final class MethodDetailsPaymentRecordKonbini extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordKonbini extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If the payment succeeded, this contains the details of the convenience store where the payment was completed.

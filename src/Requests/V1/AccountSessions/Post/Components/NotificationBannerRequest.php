@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * account_config_param
  */
-final class NotificationBannerRequest extends \Dmorenof\SdkRuntime\DTO
+final class NotificationBannerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

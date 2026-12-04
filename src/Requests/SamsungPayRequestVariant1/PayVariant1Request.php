@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\SamsungPayRequestVariant1;
 /**
  * payment_method_options_param
  */
-final class PayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\SamsungPayRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\SamsungPayRequestVariant1\FutureUsageEnum $setup_future_usage;

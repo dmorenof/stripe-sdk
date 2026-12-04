@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFleetData
  */
-final class TransactionFleetData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFleetData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'purchase_type' => [

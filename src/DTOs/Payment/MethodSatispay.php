@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_satispay
  */
-final class MethodSatispay extends \Dmorenof\SdkRuntime\DTO
+final class MethodSatispay extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountDashboardSettings
  */
-final class DashboardSettings extends \Dmorenof\SdkRuntime\DTO
+final class DashboardSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'display_name' => [

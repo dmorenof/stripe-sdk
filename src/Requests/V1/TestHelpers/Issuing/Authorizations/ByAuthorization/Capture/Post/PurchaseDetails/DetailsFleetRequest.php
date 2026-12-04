@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
 /**
  * fleet_specs
  */
-final class DetailsFleetRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsFleetRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'purchase_type' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * NotificationEventData
  */
-final class NotificationEventData extends \Dmorenof\SdkRuntime\DTO
+final class NotificationEventData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'object_',

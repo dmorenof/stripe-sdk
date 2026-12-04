@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Treasury\OutboundPaymentsResourceReturnedStatus;
 
-final class TransactionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class TransactionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Treasury\Transaction::class];
     protected const array SELECTOR = [

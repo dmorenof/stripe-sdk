@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InvoicesPaymentsInvoicePaymentStatusTransitions
  */
-final class InvoicesPaymentsInvoicePaymentStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class InvoicesPaymentsInvoicePaymentStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time that the payment was canceled.

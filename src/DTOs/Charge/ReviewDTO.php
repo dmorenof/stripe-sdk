@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Charge;
 
-final class ReviewDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ReviewDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Review::class, 'null'];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsKonbiniRequest6Variant1;
 /**
  * payment_method_options_param
  */
-final class Request6Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request6Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\OptionsKonbiniRequest6Variant1\ConfirmationNumberRequest $confirmation_number;
     public \StripeSDK\Requests\OptionsKonbiniRequest6Variant1\AfterDaysRequest $expires_after_days;

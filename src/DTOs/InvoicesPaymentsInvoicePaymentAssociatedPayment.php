@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InvoicesPaymentsInvoicePaymentAssociatedPayment
  */
-final class InvoicesPaymentsInvoicePaymentAssociatedPayment extends \Dmorenof\SdkRuntime\DTO
+final class InvoicesPaymentsInvoicePaymentAssociatedPayment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

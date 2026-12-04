@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post;
  *
  * Information for the account this token represents.
  */
-final class TokensAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class TokensAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tokens\Post\Account\BusinessTypeEnum $business_type;
     public \StripeSDK\Requests\V1\Tokens\Post\Account\AccountCompanyRequest $company;

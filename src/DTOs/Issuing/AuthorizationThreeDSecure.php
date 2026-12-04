@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationThreeDSecure
  */
-final class AuthorizationThreeDSecure extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationThreeDSecure extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'result',

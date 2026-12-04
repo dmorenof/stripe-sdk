@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsFlowSubscriptionUpdate
  */
-final class FlowsFlowSubscriptionUpdate extends \Dmorenof\SdkRuntime\DTO
+final class FlowsFlowSubscriptionUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'subscription',

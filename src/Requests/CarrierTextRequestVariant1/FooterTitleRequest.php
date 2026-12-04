@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\CarrierTextRequestVariant1;
 
-final class FooterTitleRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class FooterTitleRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\FooterTitleRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

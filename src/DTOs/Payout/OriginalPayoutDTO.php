@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payout;
 
-final class OriginalPayoutDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class OriginalPayoutDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Payout::class, 'null'];
     protected const array SELECTOR = [

@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Refunding application fees](https://docs.stripe.com/connect/destination-charges#refunding-app-fee)
  */
-final class FeeRefund extends \Dmorenof\SdkRuntime\DTO
+final class FeeRefund extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

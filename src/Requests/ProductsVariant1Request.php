@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * subscription_update_product_param
  */
-final class ProductsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ProductsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'prices',

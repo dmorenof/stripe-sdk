@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Sources\BySource\Post;
  *
  * Information about the owner of the payment instrument that may be used or required by particular source types.
  */
-final class BySourceOwnerRequest extends \Dmorenof\SdkRuntime\DTO
+final class BySourceOwnerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs;
  * A Quote is a way to model prices that you'd like to provide to a customer.
  * Once accepted, it will automatically create an invoice, subscription or subscription schedule.
  */
-final class Quote extends \Dmorenof\SdkRuntime\DTO
+final class Quote extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_subtotal',

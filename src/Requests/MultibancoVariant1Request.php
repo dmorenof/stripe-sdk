@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class MultibancoVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class MultibancoVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsMultibancoRequestVariant1\FutureUsageEnum $setup_future_usage;
 

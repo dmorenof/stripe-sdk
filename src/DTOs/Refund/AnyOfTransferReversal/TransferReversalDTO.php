@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Refund\AnyOfTransferReversal;
 
-final class TransferReversalDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class TransferReversalDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Transfer\Reversal::class, 'null'];
     protected const array SELECTOR = [

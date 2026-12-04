@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Customers\ByCustomer\Subscriptions\BySubscriptionExposedId;
 
-final class Discount extends \Dmorenof\SdkRuntime\DTO
+final class Discount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

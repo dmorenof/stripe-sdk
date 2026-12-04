@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * hospitality_tax
  */
-final class HospitalityTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class HospitalityTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceTransactionResourceStatusTransitions
  */
-final class TransactionResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class TransactionResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Time at which this transaction posted. Measured in seconds since the Unix epoch.

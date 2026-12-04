@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsCardRequest4Variant1;
 /**
  * installments_param
  */
-final class OptionsCardRequest4Variant1InstallmentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsCardRequest4Variant1InstallmentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
     public \StripeSDK\Requests\OptionsCardRequest4Variant1\Installments\InstallmentsPlanRequest $plan;

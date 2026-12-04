@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_custom
  */
-final class MethodCustom extends \Dmorenof\SdkRuntime\DTO
+final class MethodCustom extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

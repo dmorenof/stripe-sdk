@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\Issuing\Cardholders\Post\SpendingControls;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Requests\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsRequest> */
-final class SpendingLimitsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Requests\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsRequest> */
+final class SpendingLimitsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Requests\V1\Issuing\Cardholders\Post\SpendingControls\SpendingLimitsRequest::class;
 }

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
  *
  * Fleet-specific information for authorizations using Fleet cards.
  */
-final class FinalizeAmountFleetRequest extends \Dmorenof\SdkRuntime\DTO
+final class FinalizeAmountFleetRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'purchase_type' => [

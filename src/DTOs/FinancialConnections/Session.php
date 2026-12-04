@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections;
  *
  * A Financial Connections Session is the secure way to programmatically launch the client-side Stripe.js modal that lets your users link their accounts.
  */
-final class Session extends \Dmorenof\SdkRuntime\DTO
+final class Session extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accounts',

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_nz_bank_account
  */
-final class NzBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class NzBankAccount extends \SDKGenerator\Runtime\DTO
 {
 }

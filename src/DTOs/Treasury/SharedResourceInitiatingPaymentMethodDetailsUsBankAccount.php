@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasurySharedResourceInitiatingPaymentMethodDetailsUSBankAccount
  */
-final class SharedResourceInitiatingPaymentMethodDetailsUsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class SharedResourceInitiatingPaymentMethodDetailsUsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_name' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_customer_balance_eu_bank_account
  */
-final class MethodOptionsCustomerBalanceEuBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsCustomerBalanceEuBankAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

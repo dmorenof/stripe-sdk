@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionBlikAuthorize
  */
-final class IntentNextActionBlikAuthorize extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionBlikAuthorize extends \SDKGenerator\Runtime\DTO
 {
 }

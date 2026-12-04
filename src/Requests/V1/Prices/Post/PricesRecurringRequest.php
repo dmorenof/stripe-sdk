@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Prices\Post;
  *
  * The recurring components of a price such as `interval` and `usage_type`.
  */
-final class PricesRecurringRequest extends \Dmorenof\SdkRuntime\DTO
+final class PricesRecurringRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

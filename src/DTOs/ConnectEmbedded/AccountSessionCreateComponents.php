@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedAccountSessionCreateComponents
  */
-final class AccountSessionCreateComponents extends \Dmorenof\SdkRuntime\DTO
+final class AccountSessionCreateComponents extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_management',

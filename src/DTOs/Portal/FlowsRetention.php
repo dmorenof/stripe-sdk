@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsRetention
  */
-final class FlowsRetention extends \Dmorenof\SdkRuntime\DTO
+final class FlowsRetention extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

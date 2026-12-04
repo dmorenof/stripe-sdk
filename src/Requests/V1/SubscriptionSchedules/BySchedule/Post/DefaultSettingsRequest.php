@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\BySchedule\Post;
  *
  * Object representing the subscription schedule's default settings.
  */
-final class DefaultSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DefaultSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_payment_method' => [

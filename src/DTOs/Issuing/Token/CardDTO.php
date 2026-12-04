@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Issuing\Token;
 
-final class CardDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CardDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Issuing\Card::class];
     protected const array SELECTOR = [

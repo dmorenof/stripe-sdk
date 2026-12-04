@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Terminal;
  *
  * Related guide: [Connecting to a reader](https://docs.stripe.com/terminal/payments/connect-reader)
  */
-final class Reader extends \Dmorenof\SdkRuntime\DTO
+final class Reader extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'device_type',

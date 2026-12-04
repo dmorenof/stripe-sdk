@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_customer_balance
  */
-final class PaymentMethodOptionsCustomerBalance extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsCustomerBalance extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Invoice\PaymentMethodOptionsCustomerBalanceBankTransfer $bank_transfer;
     /**

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_acss_debit
  */
-final class IntentPaymentMethodOptionsAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsAcssDebit extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Currency supported by the bank account

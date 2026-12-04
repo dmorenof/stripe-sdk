@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_affirm
  */
-final class MethodOptionsAffirm extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsAffirm extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred_locale' => [

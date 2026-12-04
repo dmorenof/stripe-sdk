@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details on the channel used (browser, 3RI) for a standalone 3DS Authentication.
  */
-final class Channel extends \Dmorenof\SdkRuntime\DTO
+final class Channel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

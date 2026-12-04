@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a reader action to collect customer inputs
  */
-final class CollectInputsAction extends \Dmorenof\SdkRuntime\DTO
+final class CollectInputsAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'inputs',
@@ -27,7 +27,7 @@ final class CollectInputsAction extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'inputs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inputs = new \StripeSDK\Collections\TerminalReaderReaderResource\CollectInputsAction\InputsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\Input::class)) : parent::assignMember($name, $value),
+            'inputs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->inputs = new \StripeSDK\Collections\TerminalReaderReaderResource\CollectInputsAction\InputsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\Input::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

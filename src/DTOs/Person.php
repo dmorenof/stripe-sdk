@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * See the [Standard onboarding](/connect/standard-accounts) or [Express onboarding](/connect/express-accounts) documentation for information about prefilling information and account onboarding steps. Learn more about [handling identity verification with the API](/connect/handling-api-verification#person-information).
  */
-final class Person extends \Dmorenof\SdkRuntime\DTO
+final class Person extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

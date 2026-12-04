@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Sources\Post;
  *
  * Optional parameters for the receiver flow. Can be set only if the source is a receiver (`flow` is `receiver`).
  */
-final class SourcesReceiverRequest extends \Dmorenof\SdkRuntime\DTO
+final class SourcesReceiverRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'refund_attributes_method' => [

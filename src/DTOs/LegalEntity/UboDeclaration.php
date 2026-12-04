@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityUBODeclaration
  */
-final class UboDeclaration extends \Dmorenof\SdkRuntime\DTO
+final class UboDeclaration extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip' => [

@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Integrate with the Invoicing API](https://docs.stripe.com/invoicing/integration), [Subscription Invoices](https://docs.stripe.com/billing/invoices/subscription#adding-upcoming-invoice-items).
  */
-final class Invoiceitem extends \Dmorenof\SdkRuntime\DTO
+final class Invoiceitem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -177,7 +177,7 @@ final class Invoiceitem extends \Dmorenof\SdkRuntime\DTO
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'discountable' => is_bool($value) ? $this->discountable = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'invoicing_rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->invoicing_rules = new \StripeSDK\Collections\Invoiceitem\InvoicingRulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\InvoicingRule::class)) : parent::assignMember($name, $value),
+            'invoicing_rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->invoicing_rules = new \StripeSDK\Collections\Invoiceitem\InvoicingRulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\InvoicingRule::class)) : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
             'net_amount' => is_int($value) ? $this->net_amount = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Invoiceitem\ObjectEnum::from($value) : parent::assignMember($name, $value),
@@ -188,7 +188,7 @@ final class Invoiceitem extends \Dmorenof\SdkRuntime\DTO
             'proration_details' => $value instanceof \stdClass ? $this->proration_details = new \StripeSDK\DTOs\ProrationDetails($value) : parent::assignMember($name, $value),
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
             'quantity_decimal' => is_string($value) ? $this->quantity_decimal = $value : parent::assignMember($name, $value),
-            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

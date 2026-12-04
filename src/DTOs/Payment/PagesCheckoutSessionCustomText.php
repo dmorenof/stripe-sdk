@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCustomText
  */
-final class PagesCheckoutSessionCustomText extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCustomText extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Custom text that should be displayed after the payment confirmation button.

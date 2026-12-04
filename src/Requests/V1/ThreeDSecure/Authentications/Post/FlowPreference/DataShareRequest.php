@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\FlowPreference
 /**
  * data_share
  */
-final class DataShareRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataShareRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

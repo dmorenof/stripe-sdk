@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * tax_id_verification
  */
-final class TaxIdVerification extends \Dmorenof\SdkRuntime\DTO
+final class TaxIdVerification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

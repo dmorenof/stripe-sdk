@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingPhysicalBundleFeatures
  */
-final class PhysicalBundleFeatures extends \Dmorenof\SdkRuntime\DTO
+final class PhysicalBundleFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'card_logo',

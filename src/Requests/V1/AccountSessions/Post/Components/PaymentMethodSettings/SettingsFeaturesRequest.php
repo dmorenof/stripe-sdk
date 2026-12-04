@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\PaymentMethodSet
 /**
  * payment_method_settings_features_param
  */
-final class SettingsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $disable_stripe_user_authentication;
 

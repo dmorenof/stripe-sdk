@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TaxIds\Post;
  *
  * The account or customer the tax ID belongs to. Defaults to `owner[type]=self`.
  */
-final class TaxIdsOwnerRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxIdsOwnerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

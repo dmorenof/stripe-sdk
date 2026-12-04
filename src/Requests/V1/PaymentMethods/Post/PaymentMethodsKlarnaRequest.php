@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `klarna` PaymentMethod, this hash contains details about the Klarna payment method.
  */
-final class PaymentMethodsKlarnaRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsKlarnaRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethods\Post\Klarna\KlarnaDobRequest $dob;
 }

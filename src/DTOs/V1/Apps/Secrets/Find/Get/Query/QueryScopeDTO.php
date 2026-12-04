@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Apps\Secrets\Find\Get\Query;
 /**
  * scope_param
  */
-final class QueryScopeDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryScopeDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

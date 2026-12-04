@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Controller;
 /**
  * controller_losses_specs
  */
-final class ControllerLossesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ControllerLossesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Accounts\Post\Controller\Losses\LossesPaymentsEnum $payments;
 

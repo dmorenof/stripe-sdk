@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodRevolutPayDetailsResourceFundingResourceFundingCard
  */
-final class RevolutPayDetailsResourceFundingResourceFundingCard extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayDetailsResourceFundingResourceFundingCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Plans\Post;
 /**
  * tier
  */
-final class PlansTiersRequest extends \Dmorenof\SdkRuntime\DTO
+final class PlansTiersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'up_to',

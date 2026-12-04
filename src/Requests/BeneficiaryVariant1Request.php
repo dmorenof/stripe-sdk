@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * beneficiary_params
  */
-final class BeneficiaryVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class BeneficiaryVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'public_name',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\OutboundPayments\ById\Post\
 /**
  * us_domestic_wire_tracking_details_params
  */
-final class DomesticWireRequest extends \Dmorenof\SdkRuntime\DTO
+final class DomesticWireRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'chips' => [

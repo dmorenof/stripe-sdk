@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSessionPaymentMethodOptions
  */
-final class SessionPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Checkout\AcssDebitPaymentMethodOptions $acss_debit;
     public \StripeSDK\DTOs\Checkout\AffirmPaymentMethodOptions $affirm;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountBacsDebitPaymentsSettings
  */
-final class BacsDebitPaymentsSettings extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebitPaymentsSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'display_name' => [

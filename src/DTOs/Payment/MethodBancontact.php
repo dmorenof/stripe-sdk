@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_bancontact
  */
-final class MethodBancontact extends \Dmorenof\SdkRuntime\DTO
+final class MethodBancontact extends \SDKGenerator\Runtime\DTO
 {
 }

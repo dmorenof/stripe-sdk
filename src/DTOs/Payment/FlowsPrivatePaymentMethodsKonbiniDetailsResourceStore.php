@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsKonbiniDetailsResourceStore
  */
-final class FlowsPrivatePaymentMethodsKonbiniDetailsResourceStore extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsKonbiniDetailsResourceStore extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the convenience store chain where the payment was completed.

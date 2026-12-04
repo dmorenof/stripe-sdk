@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_card
  */
-final class IntentPaymentMethodOptionsCard extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor_suffix_kana' => [

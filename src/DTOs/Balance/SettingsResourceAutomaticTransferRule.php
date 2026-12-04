@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourceAutomaticTransferRule
  */
-final class SettingsResourceAutomaticTransferRule extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourceAutomaticTransferRule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payout_method',

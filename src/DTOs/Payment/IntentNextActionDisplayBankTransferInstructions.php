@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionDisplayBankTransferInstructions
  */
-final class IntentNextActionDisplayBankTransferInstructions extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionDisplayBankTransferInstructions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',
@@ -63,7 +63,7 @@ final class IntentNextActionDisplayBankTransferInstructions extends \Dmorenof\Sd
         match ($name) {
             'amount_remaining' => $value === null || is_int($value) ? $this->amount_remaining = $value : parent::assignMember($name, $value),
             'currency' => $value === null || is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\FundingInstructionsBankTransfer\FinancialAddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\FundingInstructionsBankTransfer\FinancialAddress::class)) : parent::assignMember($name, $value),
+            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\FundingInstructionsBankTransfer\FinancialAddressesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\FundingInstructionsBankTransfer\FinancialAddress::class)) : parent::assignMember($name, $value),
             'hosted_instructions_url' => $value === null || is_string($value) ? $this->hosted_instructions_url = $value : parent::assignMember($name, $value),
             'reference' => $value === null || is_string($value) ? $this->reference = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \StripeSDK\Enums\Payment\IntentNextActionDisplayBankTransferInstructions\TypeEnum::from($value) : parent::assignMember($name, $value),

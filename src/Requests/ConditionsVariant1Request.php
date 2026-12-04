@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * schedule_update_at_period_end_condition_param
  */
-final class ConditionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ConditionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

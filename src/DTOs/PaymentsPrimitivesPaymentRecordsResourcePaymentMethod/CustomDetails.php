@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
  * the Stripe API. This resource consists of details about the custom payment method
  * used for this payment attempt.
  */
-final class CustomDetails extends \Dmorenof\SdkRuntime\DTO
+final class CustomDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'display_name',

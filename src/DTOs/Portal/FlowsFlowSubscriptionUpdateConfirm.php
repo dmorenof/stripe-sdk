@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsFlowSubscriptionUpdateConfirm
  */
-final class FlowsFlowSubscriptionUpdateConfirm extends \Dmorenof\SdkRuntime\DTO
+final class FlowsFlowSubscriptionUpdateConfirm extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'items',
@@ -41,8 +41,8 @@ final class FlowsFlowSubscriptionUpdateConfirm extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'discounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->discounts = $value === null ? null : new \StripeSDK\Collections\Portal\FlowsFlowSubscriptionUpdateConfirm\DiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Portal\FlowsSubscriptionUpdateConfirmDiscount::class)) : parent::assignMember($name, $value),
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \StripeSDK\Collections\Portal\FlowsFlowSubscriptionUpdateConfirm\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Portal\FlowsSubscriptionUpdateConfirmItem::class)) : parent::assignMember($name, $value),
+            'discounts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->discounts = $value === null ? null : new \StripeSDK\Collections\Portal\FlowsFlowSubscriptionUpdateConfirm\DiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Portal\FlowsSubscriptionUpdateConfirmDiscount::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \StripeSDK\Collections\Portal\FlowsFlowSubscriptionUpdateConfirm\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Portal\FlowsSubscriptionUpdateConfirmItem::class)) : parent::assignMember($name, $value),
             'subscription' => is_string($value) ? $this->subscription = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

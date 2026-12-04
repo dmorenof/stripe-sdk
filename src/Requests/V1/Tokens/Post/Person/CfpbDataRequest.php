@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Person;
 /**
  * us_cfpb_data_specs
  */
-final class CfpbDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class CfpbDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'self_identified_gender' => [

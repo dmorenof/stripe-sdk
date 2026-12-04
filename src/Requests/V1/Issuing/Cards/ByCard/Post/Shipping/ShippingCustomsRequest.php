@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\ByCard\Post\Shipping;
 /**
  * customs_param
  */
-final class ShippingCustomsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingCustomsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'eori_number' => [

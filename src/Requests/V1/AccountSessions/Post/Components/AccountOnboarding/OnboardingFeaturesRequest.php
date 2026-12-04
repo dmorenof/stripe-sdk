@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\AccountOnboardin
 /**
  * account_features_param
  */
-final class OnboardingFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class OnboardingFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $disable_stripe_user_authentication;
     public bool $external_account_collection;

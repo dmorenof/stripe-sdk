@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\OutboundPayments\Post;
  *
  * Payment method-specific configuration for this OutboundPayment.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\OutboundPayments\Post\DestinationPaymentMethodOptions\BankAccountRequest $us_bank_account;
 }

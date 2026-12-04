@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post;
  *
  * Shipping information for this PaymentIntent.
  */
-final class PaymentIntentsShippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentIntentsShippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

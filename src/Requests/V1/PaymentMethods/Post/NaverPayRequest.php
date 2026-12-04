@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `naver_pay` PaymentMethod, this hash contains details about the Naver Pay payment method.
  */
-final class NaverPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class NaverPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\PaymentMethods\Post\NaverPay\PayFundingEnum $funding;
 

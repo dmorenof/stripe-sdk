@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryOutboundPaymentsResourceUSDomesticWireTrackingDetails
  */
-final class OutboundPaymentsResourceUsDomesticWireTrackingDetails extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPaymentsResourceUsDomesticWireTrackingDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'chips' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_p24
  */
-final class MethodDetailsP24 extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsP24 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

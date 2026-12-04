@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\AfterCompletion;
 /**
  * after_completion_confirmation_page_params
  */
-final class HostedConfirmationRequest extends \Dmorenof\SdkRuntime\DTO
+final class HostedConfirmationRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_message' => [

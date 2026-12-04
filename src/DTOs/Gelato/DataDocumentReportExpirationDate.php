@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Point in Time
  */
-final class DataDocumentReportExpirationDate extends \Dmorenof\SdkRuntime\DTO
+final class DataDocumentReportExpirationDate extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Numerical day between 1 and 31.

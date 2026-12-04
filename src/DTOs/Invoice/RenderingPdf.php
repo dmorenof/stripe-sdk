@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * Invoice Rendering Pdf Resource
  */
-final class RenderingPdf extends \Dmorenof\SdkRuntime\DTO
+final class RenderingPdf extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Page size of invoice pdf. Options include a4, letter, and auto. If set to auto, page size will be switched to a4 or letter based on customer locale.

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\BusinessProfile;
 /**
  * address_specs
  */
-final class SupportAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class SupportAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

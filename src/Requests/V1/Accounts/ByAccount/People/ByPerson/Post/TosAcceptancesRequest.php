@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\ByPerson\Post;
  *
  * Details on the legal guardian's or authorizer's acceptance of the required Stripe agreements.
  */
-final class TosAcceptancesRequest extends \Dmorenof\SdkRuntime\DTO
+final class TosAcceptancesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\ByAccount\People\ByPerson\Post\AdditionalTosAcceptances\AcceptancesAccountRequest $account;
 }

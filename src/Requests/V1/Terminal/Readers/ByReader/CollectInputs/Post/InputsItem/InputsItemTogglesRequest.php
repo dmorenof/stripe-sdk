@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\CollectInputs\Post\Inp
 /**
  * toggle_params
  */
-final class InputsItemTogglesRequest extends \Dmorenof\SdkRuntime\DTO
+final class InputsItemTogglesRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

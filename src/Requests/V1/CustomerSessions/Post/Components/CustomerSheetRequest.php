@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components;
 /**
  * customer_sheet_param
  */
-final class CustomerSheetRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerSheetRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

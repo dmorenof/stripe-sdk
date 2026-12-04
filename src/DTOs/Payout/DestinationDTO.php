@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payout;
 
-final class DestinationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DestinationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\BankAccount::class, \StripeSDK\DTOs\Card::class, \StripeSDK\DTOs\Deleted\BankAccount::class, \StripeSDK\DTOs\Deleted\Card::class, 'null'];
     protected const array SELECTOR = [

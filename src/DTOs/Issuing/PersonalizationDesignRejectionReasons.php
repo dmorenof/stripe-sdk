@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingPersonalizationDesignRejectionReasons
  */
-final class PersonalizationDesignRejectionReasons extends \Dmorenof\SdkRuntime\DTO
+final class PersonalizationDesignRejectionReasons extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The reason(s) the card logo was rejected.

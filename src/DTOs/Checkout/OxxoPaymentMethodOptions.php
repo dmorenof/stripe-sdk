@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutOxxoPaymentMethodOptions
  */
-final class OxxoPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class OxxoPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expires_after_days',

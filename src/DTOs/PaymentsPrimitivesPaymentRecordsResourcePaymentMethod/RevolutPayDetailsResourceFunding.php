@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodRevolutPayDetailsResourceFunding
  */
-final class RevolutPayDetailsResourceFunding extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayDetailsResourceFunding extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod\RevolutPayDetailsResourceFundingResourceFundingCard $card;
     /**

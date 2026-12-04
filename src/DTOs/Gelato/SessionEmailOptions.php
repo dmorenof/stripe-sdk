@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSessionEmailOptions
  */
-final class SessionEmailOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionEmailOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Request one time password verification of `provided_details.email`.

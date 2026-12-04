@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\PaypayPayments\
 /**
  * paypay_site_accessible_specs
  */
-final class SiteAccessibleRequest extends \Dmorenof\SdkRuntime\DTO
+final class SiteAccessibleRequest extends \SDKGenerator\Runtime\DTO
 {
 }

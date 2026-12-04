@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_bancontact
  */
-final class PaymentMethodOptionsBancontact extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBancontact extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'preferred_language',

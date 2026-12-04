@@ -15,7 +15,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Setting up webhooks](https://docs.stripe.com/webhooks/configure)
  */
-final class WebhookEndpoint extends \Dmorenof\SdkRuntime\DTO
+final class WebhookEndpoint extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

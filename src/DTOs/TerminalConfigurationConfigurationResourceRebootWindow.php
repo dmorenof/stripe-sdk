@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceRebootWindow
  */
-final class TerminalConfigurationConfigurationResourceRebootWindow extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceRebootWindow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_hour',

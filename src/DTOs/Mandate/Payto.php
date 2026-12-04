@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_payto
  */
-final class Payto extends \Dmorenof\SdkRuntime\DTO
+final class Payto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_type',

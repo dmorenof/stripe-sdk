@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_twint
  */
-final class AttemptPaymentMethodDetailsTwint extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsTwint extends \SDKGenerator\Runtime\DTO
 {
 }

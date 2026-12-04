@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * canceled
  */
-final class CanceledVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CanceledVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\EvidenceCanceledRequestVariant1\AdditionalDocumentationRequest $additional_documentation;
     public \StripeSDK\Requests\EvidenceCanceledRequestVariant1\CanceledAtRequest $canceled_at;

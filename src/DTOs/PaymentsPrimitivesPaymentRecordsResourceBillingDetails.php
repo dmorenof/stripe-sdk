@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Billing details used by the customer for this payment.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceBillingDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceBillingDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

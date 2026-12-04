@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\LineItemsRequestVariant1Item\PaymentMethodOptions;
 /**
  * amount_details_line_item_payment_method_options_param
  */
-final class OptionsPaypalRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsPaypalRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

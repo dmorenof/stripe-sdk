@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  * Pending Updates store the changes pending from a previous update that will be applied
  * to the Subscription upon successful payment.
  */
-final class PendingUpdate extends \Dmorenof\SdkRuntime\DTO
+final class PendingUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expires_at',
@@ -63,7 +63,7 @@ final class PendingUpdate extends \Dmorenof\SdkRuntime\DTO
             'cancel_at_period_end' => $value === null || is_bool($value) ? $this->cancel_at_period_end = $value : parent::assignMember($name, $value),
             'discount' => $value === null || $value instanceof \stdClass ? $this->discount = $value === null ? null : new \StripeSDK\DTOs\Discount($value) : parent::assignMember($name, $value),
             'expires_at' => is_int($value) ? $this->expires_at = $value : parent::assignMember($name, $value),
-            'subscription_items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->subscription_items = $value === null ? null : new \StripeSDK\Collections\Subscription\Items\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\Item::class)) : parent::assignMember($name, $value),
+            'subscription_items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->subscription_items = $value === null ? null : new \StripeSDK\Collections\Subscription\Items\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\Item::class)) : parent::assignMember($name, $value),
             'trial_end' => $value === null || is_int($value) ? $this->trial_end = $value : parent::assignMember($name, $value),
             'trial_from_plan' => $value === null || is_bool($value) ? $this->trial_from_plan = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

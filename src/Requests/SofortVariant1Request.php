@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class SofortVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SofortVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsSofortRequestVariant1\PreferredLanguageEnum $preferred_language;
     public \StripeSDK\Enums\OptionsSofortRequestVariant1\FutureUsageEnum $setup_future_usage;

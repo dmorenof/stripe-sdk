@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Responses\V1\Terminal\Configurations\ByConfiguration\GetStatus200;
 
-final class ByConfigurationGetStatus200Response extends \Dmorenof\SdkRuntime\AnyOf
+final class ByConfigurationGetStatus200Response extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Terminal\Configuration::class, \StripeSDK\DTOs\DeletedTerminal\Configuration::class];
     protected const array SELECTOR = [

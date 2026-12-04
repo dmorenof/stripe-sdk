@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Accounts\Post\Individual;
 
-final class IndividualDobRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class IndividualDobRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\DobVariant1Request::class, \StripeSDK\Enums\DobVariant2Enum::class];
     protected const array SELECTOR = [

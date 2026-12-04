@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `oxxo` PaymentMethod, this hash contains details about the OXXO payment method.
  */
-final class PaymentMethodsOxxoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsOxxoRequest extends \SDKGenerator\Runtime\DTO
 {
 }

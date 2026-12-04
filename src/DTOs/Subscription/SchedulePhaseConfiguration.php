@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Subscription;
  *
  * A phase describes the plans, coupon, and trialing status of a subscription for a predefined time period.
  */
-final class SchedulePhaseConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class SchedulePhaseConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'add_invoice_items',
@@ -121,19 +121,19 @@ final class SchedulePhaseConfiguration extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'add_invoice_items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->add_invoice_items = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\InvoiceItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\ScheduleAddInvoiceItem::class)) : parent::assignMember($name, $value),
+            'add_invoice_items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->add_invoice_items = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\InvoiceItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\ScheduleAddInvoiceItem::class)) : parent::assignMember($name, $value),
             'application_fee_percent' => $value === null || is_float($value) ? $this->application_fee_percent = $value : parent::assignMember($name, $value),
             'automatic_tax' => $value instanceof \stdClass ? $this->automatic_tax = new \StripeSDK\DTOs\SchedulesPhaseAutomaticTax($value) : parent::assignMember($name, $value),
             'billing_cycle_anchor' => $value === null || is_string($value) ? $this->billing_cycle_anchor = $value === null ? null : \StripeSDK\Enums\Subscription\SchedulePhaseConfiguration\CycleAnchorEnum::from($value) : parent::assignMember($name, $value),
             'billing_thresholds' => $value === null || $value instanceof \stdClass ? $this->billing_thresholds = $value === null ? null : new \StripeSDK\DTOs\Subscription\BillingThresholds($value) : parent::assignMember($name, $value),
             'collection_method' => $value === null || is_string($value) ? $this->collection_method = $value === null ? null : \StripeSDK\Enums\Subscription\SchedulePhaseConfiguration\CollectionMethodEnum::from($value) : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'default_tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->default_tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'default_tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->default_tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\DiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\StackableDiscountWithDiscountSettingsAndDiscountEnd::class)) : parent::assignMember($name, $value),
+            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\DiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\StackableDiscountWithDiscountSettingsAndDiscountEnd::class)) : parent::assignMember($name, $value),
             'end_date' => is_int($value) ? $this->end_date = $value : parent::assignMember($name, $value),
             'invoice_settings' => $value === null || $value instanceof \stdClass ? $this->invoice_settings = $value === null ? null : new \StripeSDK\DTOs\Invoice\SettingSubscriptionSchedulePhaseSetting($value) : parent::assignMember($name, $value),
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\ScheduleConfigurationItem::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \StripeSDK\Collections\Subscription\SchedulePhaseConfiguration\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Subscription\ScheduleConfigurationItem::class)) : parent::assignMember($name, $value),
             'proration_behavior' => is_string($value) ? $this->proration_behavior = \StripeSDK\Enums\Subscription\SchedulePhaseConfiguration\ProrationBehaviorEnum::from($value) : parent::assignMember($name, $value),
             'start_date' => is_int($value) ? $this->start_date = $value : parent::assignMember($name, $value),
             'transfer_data' => $value === null || $value instanceof \stdClass ? $this->transfer_data = $value === null ? null : new \StripeSDK\DTOs\Subscription\TransferData($value) : parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Card;
 /**
  * card_generated_from_payment_method_details
  */
-final class GeneratedFromPaymentMethodDetails extends \Dmorenof\SdkRuntime\DTO
+final class GeneratedFromPaymentMethodDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

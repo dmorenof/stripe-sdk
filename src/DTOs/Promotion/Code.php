@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Promotion;
  * If you enable promotion codes in your [customer portal configuration](https://docs.stripe.com/customer-management/configure-portal), then customers can redeem a code themselves when updating a subscription in the portal.
  * Customers can also view the currently active promotion codes and coupons on each of their subscriptions in the portal.
  */
-final class Code extends \Dmorenof\SdkRuntime\DTO
+final class Code extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

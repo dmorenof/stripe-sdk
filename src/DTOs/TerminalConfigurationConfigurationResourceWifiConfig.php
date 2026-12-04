@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceWifiConfig
  */
-final class TerminalConfigurationConfigurationResourceWifiConfig extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceWifiConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

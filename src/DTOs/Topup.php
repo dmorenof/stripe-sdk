@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Topping up your platform account](https://docs.stripe.com/connect/top-ups)
  */
-final class Topup extends \Dmorenof\SdkRuntime\DTO
+final class Topup extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

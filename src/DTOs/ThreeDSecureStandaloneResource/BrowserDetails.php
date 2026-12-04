@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details on the browser for a standalone 3DS Authentication.
  */
-final class BrowserDetails extends \Dmorenof\SdkRuntime\DTO
+final class BrowserDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accept_header',

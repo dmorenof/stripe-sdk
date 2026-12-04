@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutScalapayPaymentMethodOptions
  */
-final class ScalapayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class ScalapayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

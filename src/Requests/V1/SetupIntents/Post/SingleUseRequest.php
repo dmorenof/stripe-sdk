@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post;
  *
  * Single-use mandates are only valid for the following payment methods: `acss_debit`, `alipay`, `au_becs_debit`, `bacs_debit`, `bancontact`, `boleto`, `ideal`, `link`, `sepa_debit`, and `us_bank_account`.
  */
-final class SingleUseRequest extends \Dmorenof\SdkRuntime\DTO
+final class SingleUseRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

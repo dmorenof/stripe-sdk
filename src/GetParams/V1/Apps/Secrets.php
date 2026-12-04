@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Apps;
 
-final class Secrets extends \Dmorenof\SdkRuntime\DTO
+final class Secrets extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'scope',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutMultibancoPaymentMethodOptions
  */
-final class MultibancoPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class MultibancoPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

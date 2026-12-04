@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCustomTextPosition
  */
-final class LinksResourceCustomTextPosition extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCustomTextPosition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

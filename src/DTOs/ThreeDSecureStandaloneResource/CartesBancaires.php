@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details for Cartes Bancaires specific fields in the authentication outcomes.
  */
-final class CartesBancaires extends \Dmorenof\SdkRuntime\DTO
+final class CartesBancaires extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'avalgo',

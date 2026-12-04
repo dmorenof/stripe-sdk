@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post;
 /**
  * pause_schedules_create_params
  */
-final class PauseSchedulesRequest extends \Dmorenof\SdkRuntime\DTO
+final class PauseSchedulesRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'key' => [

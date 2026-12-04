@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Customer\BalanceTransaction;
 
-final class CheckoutSessionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CheckoutSessionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Checkout\Session::class, 'null'];
     protected const array SELECTOR = [

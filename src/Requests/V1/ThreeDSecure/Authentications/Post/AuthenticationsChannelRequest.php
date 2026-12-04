@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * Contains additional details on the channel used for this 3DS Authentication.
  */
-final class AuthenticationsChannelRequest extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticationsChannelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_blik
  */
-final class MethodBlik extends \Dmorenof\SdkRuntime\DTO
+final class MethodBlik extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ThresholdsResourceUsageAlertFilter
  */
-final class ThresholdsResourceUsageAlertFilter extends \Dmorenof\SdkRuntime\DTO
+final class ThresholdsResourceUsageAlertFilter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

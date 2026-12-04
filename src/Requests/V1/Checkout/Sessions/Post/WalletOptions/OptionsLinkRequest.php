@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\WalletOptions;
 /**
  * wallet_options_param
  */
-final class OptionsLinkRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsLinkRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\WalletOptions\Link\LinkDisplayEnum $display;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\BalanceSettings\Post;
  *
  * Settings that apply to the [Payments Balance](https://docs.stripe.com/api/balance).
  */
-final class BalanceSettingsPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BalanceSettingsPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $debit_negative_balances;
     public \StripeSDK\Requests\V1\BalanceSettings\Post\Payments\PaymentsPayoutsRequest $payouts;

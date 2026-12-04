@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_next_action_konbini_ministop
  */
-final class IntentNextActionKonbiniMinistop extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionKonbiniMinistop extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_code',

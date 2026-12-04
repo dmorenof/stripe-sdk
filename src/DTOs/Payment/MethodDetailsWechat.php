@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_wechat
  */
-final class MethodDetailsWechat extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsWechat extends \SDKGenerator\Runtime\DTO
 {
 }

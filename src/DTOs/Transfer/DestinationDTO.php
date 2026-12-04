@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Transfer;
 
-final class DestinationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DestinationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Account::class, 'null'];
     protected const array SELECTOR = [

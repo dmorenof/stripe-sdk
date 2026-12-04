@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a per-transaction override of a reader configuration
  */
-final class ConfirmConfig extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmConfig extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'return_url' => [

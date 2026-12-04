@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\ApplicationFee;
 
-final class OriginatingTransactionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class OriginatingTransactionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Charge::class, 'null'];
     protected const array SELECTOR = [

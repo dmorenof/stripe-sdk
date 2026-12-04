@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Terminal;
  *
  * Related guide: [Fleet management](https://docs.stripe.com/terminal/fleet/locations)
  */
-final class ConnectionToken extends \Dmorenof\SdkRuntime\DTO
+final class ConnectionToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'object_',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCompletedSessions
  */
-final class LinksResourceCompletedSessions extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCompletedSessions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

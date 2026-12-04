@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\AfterCompletion;
 /**
  * after_completion_redirect_params
  */
-final class CompletionRedirectRequest extends \Dmorenof\SdkRuntime\DTO
+final class CompletionRedirectRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url',

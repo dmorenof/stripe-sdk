@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * Information about the company or business. This field is available for any `business_type`. Once you create an [Account Link](/api/account_links) or [Account Session](/api/account_sessions), this property can only be updated for accounts where [controller.requirement_collection](/api/accounts/object#account_object-controller-requirement_collection) is `application`, which includes Custom accounts.
  */
-final class AccountsCompanyRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsCompanyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'export_license_id' => [

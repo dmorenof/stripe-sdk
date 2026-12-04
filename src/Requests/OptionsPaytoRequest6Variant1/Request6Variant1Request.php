@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsPaytoRequest6Variant1;
 /**
  * payment_intent_payment_method_options_param
  */
-final class Request6Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request6Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\OptionsPaytoRequest6Variant1\MandateOptionsRequest $mandate_options;
     public \StripeSDK\Enums\OptionsPaytoRequest6Variant1\FutureUsageEnum $setup_future_usage;

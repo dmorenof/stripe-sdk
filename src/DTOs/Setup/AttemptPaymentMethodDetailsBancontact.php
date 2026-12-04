@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_bancontact
  */
-final class AttemptPaymentMethodDetailsBancontact extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsBancontact extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_code' => [
