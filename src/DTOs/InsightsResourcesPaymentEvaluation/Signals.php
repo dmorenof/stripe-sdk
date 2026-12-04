@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Collection of signals for this payment evaluation.
  */
-final class Signals extends \Dmorenof\SdkRuntime\DTO
+final class Signals extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fraudulent_payment',

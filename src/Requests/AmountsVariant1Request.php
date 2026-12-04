@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * tax_amount_with_tax_rate_param
  */
-final class AmountsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class AmountsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasurySharedResourceInitiatingPaymentMethodDetailsInitiatingPaymentMethodDetails
  */
-final class SharedResourceInitiatingPaymentMethodDetailsInitiatingPaymentMethodDetails extends \Dmorenof\SdkRuntime\DTO
+final class SharedResourceInitiatingPaymentMethodDetailsInitiatingPaymentMethodDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_details',

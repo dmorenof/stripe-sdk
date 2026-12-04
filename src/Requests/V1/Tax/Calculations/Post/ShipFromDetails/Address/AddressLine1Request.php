@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Tax\Calculations\Post\ShipFromDetails\Address;
 
-final class AddressLine1Request extends \Dmorenof\SdkRuntime\AnyOf
+final class AddressLine1Request extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\AddressLine1Request6Variant2\Request6Variant2Enum::class];
     protected const array SELECTOR = [

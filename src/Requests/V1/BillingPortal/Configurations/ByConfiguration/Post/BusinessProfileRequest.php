@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
  *
  * The business information shown to customers in the portal.
  */
-final class BusinessProfileRequest extends \Dmorenof\SdkRuntime\DTO
+final class BusinessProfileRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\BusinessProfile\ProfileHeadlineRequest $headline;
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\BusinessProfile\PolicyUrlRequest $privacy_policy_url;

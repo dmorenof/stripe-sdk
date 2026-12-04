@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardLifecycleConditions
  */
-final class CardLifecycleConditions extends \Dmorenof\SdkRuntime\DTO
+final class CardLifecycleConditions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_count',

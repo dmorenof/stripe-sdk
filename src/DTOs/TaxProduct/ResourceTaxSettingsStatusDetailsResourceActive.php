@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxSettingsStatusDetailsResourceActive
  */
-final class ResourceTaxSettingsStatusDetailsResourceActive extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxSettingsStatusDetailsResourceActive extends \SDKGenerator\Runtime\DTO
 {
 }

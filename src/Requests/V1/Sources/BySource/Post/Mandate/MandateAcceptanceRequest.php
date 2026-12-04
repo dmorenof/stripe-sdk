@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Sources\BySource\Post\Mandate;
 /**
  * mandate_acceptance_params
  */
-final class MandateAcceptanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateAcceptanceRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

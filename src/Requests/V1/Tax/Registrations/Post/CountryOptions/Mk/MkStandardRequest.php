@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Mk;
 /**
  * standard
  */
-final class MkStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class MkStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tax\Registrations\Post\CountryOptions\Mk\Standard\SupplySchemeEnum $place_of_supply_scheme;
 

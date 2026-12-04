@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Settings related to Outbound Payments features on a Financial Account
  */
-final class FinancialAccountsResourceOutboundPayments extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceOutboundPayments extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceOutboundAchToggleSettings $ach;
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceToggleSettings $us_domestic_wire;

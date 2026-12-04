@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_sunbit
  */
-final class MethodDetailsSunbit extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsSunbit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

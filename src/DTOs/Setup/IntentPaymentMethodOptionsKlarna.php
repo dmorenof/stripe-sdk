@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_klarna
  */
-final class IntentPaymentMethodOptionsKlarna extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsKlarna extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred_locale' => [

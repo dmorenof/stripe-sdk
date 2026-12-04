@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEvidenceDetails
  */
-final class EvidenceDetails extends \Dmorenof\SdkRuntime\DTO
+final class EvidenceDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enhanced_eligibility',

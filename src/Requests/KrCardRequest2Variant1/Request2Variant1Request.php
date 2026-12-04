@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\KrCardRequest2Variant1;
 /**
  * payment_method_options_param
  */
-final class Request2Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request2Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\KrCardRequest2Variant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\KrCardRequest2Variant1\FutureUsageEnum $setup_future_usage;

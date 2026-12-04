@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Forwarding\Requests\Post;
  *
  * The request body and headers to be sent to the destination endpoint.
  */
-final class ForwardingRequestsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ForwardingRequestsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'body' => [

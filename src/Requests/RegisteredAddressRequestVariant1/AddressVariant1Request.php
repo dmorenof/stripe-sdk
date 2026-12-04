@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\RegisteredAddressRequestVariant1;
 /**
  * registered_address_param
  */
-final class AddressVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class AddressVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

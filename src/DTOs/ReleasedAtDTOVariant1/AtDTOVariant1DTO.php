@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ReleasedAtDTOVariant1;
 /**
  * range_query_specs
  */
-final class AtDTOVariant1DTO extends \Dmorenof\SdkRuntime\DTO
+final class AtDTOVariant1DTO extends \SDKGenerator\Runtime\DTO
 {
     public int $gt;
     public int $gte;

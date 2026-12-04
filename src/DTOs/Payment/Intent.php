@@ -19,7 +19,7 @@ namespace StripeSDK\DTOs\Payment;
  *
  * Related guide: [Payment Intents API](https://docs.stripe.com/payments/payment-intents)
  */
-final class Intent extends \Dmorenof\SdkRuntime\DTO
+final class Intent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

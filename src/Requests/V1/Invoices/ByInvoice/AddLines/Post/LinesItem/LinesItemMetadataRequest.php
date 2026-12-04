@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Invoices\ByInvoice\AddLines\Post\LinesItem;
 
-final class LinesItemMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class LinesItemMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\LinesItemMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\LinesItemMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

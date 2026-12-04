@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_bacs_debit
  */
-final class IntentPaymentMethodOptionsBacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsBacsDebit extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsMandateOptionsBacsDebit $mandate_options;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsCardDetailsAPIResourceMulticapture
  */
-final class FlowsPrivatePaymentMethodsCardDetailsApiResourceMulticapture extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsCardDetailsApiResourceMulticapture extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

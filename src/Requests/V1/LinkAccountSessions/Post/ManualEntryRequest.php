@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\LinkAccountSessions\Post;
  *
  * Customize manual entry behavior
  */
-final class ManualEntryRequest extends \Dmorenof\SdkRuntime\DTO
+final class ManualEntryRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\LinkAccountSessions\Post\ManualEntry\EntryModeEnum $mode;
 

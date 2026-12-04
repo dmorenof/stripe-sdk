@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post;
  *
  * If provided, this hash will be used to create a PaymentMethod.
  */
-final class MethodDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

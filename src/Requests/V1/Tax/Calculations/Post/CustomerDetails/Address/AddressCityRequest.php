@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Tax\Calculations\Post\CustomerDetails\Address;
 
-final class AddressCityRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class AddressCityRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\AddressCityRequest5Variant2\Request5Variant2Enum::class];
     protected const array SELECTOR = [

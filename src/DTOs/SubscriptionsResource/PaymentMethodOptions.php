@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
 /**
  * SubscriptionsResourcePaymentMethodOptions
  */
-final class PaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * This sub-hash contains details about the Canadian pre-authorized debit payment method options to pass to invoices created by the subscription.

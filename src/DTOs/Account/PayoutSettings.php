@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountPayoutSettings
  */
-final class PayoutSettings extends \Dmorenof\SdkRuntime\DTO
+final class PayoutSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'debit_negative_balances',

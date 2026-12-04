@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_konbini
  */
-final class MethodOptionsKonbini extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsKonbini extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'confirmation_number' => [

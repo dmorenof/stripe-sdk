@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `zip` PaymentMethod, this hash contains details about the Zip payment method.
  */
-final class PaymentMethodsZipRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsZipRequest extends \SDKGenerator\Runtime\DTO
 {
 }

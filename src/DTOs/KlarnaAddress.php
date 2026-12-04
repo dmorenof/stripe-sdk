@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * klarna_address
  */
-final class KlarnaAddress extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

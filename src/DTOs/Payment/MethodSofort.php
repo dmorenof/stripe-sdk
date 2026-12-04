@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_sofort
  */
-final class MethodSofort extends \Dmorenof\SdkRuntime\DTO
+final class MethodSofort extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

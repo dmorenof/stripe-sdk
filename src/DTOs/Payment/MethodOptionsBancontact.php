@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_bancontact
  */
-final class MethodOptionsBancontact extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsBancontact extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'preferred_language',

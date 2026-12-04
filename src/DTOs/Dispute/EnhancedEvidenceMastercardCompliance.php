@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEnhancedEvidenceMastercardCompliance
  */
-final class EnhancedEvidenceMastercardCompliance extends \Dmorenof\SdkRuntime\DTO
+final class EnhancedEvidenceMastercardCompliance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fee_acknowledged',

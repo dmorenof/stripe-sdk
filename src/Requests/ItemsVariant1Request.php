@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * amount_details_line_item_param
  */
-final class ItemsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ItemsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'product_name',

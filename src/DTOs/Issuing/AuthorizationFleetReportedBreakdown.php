@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationFleetReportedBreakdown
  */
-final class AuthorizationFleetReportedBreakdown extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationFleetReportedBreakdown extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Breakdown of fuel portion of the purchase.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderRequirements
  */
-final class CardholderRequirements extends \Dmorenof\SdkRuntime\DTO
+final class CardholderRequirements extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If `disabled_reason` is present, all cards will decline authorizations with `cardholder_verification_required` reason.

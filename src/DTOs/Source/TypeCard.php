@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeCard extends \Dmorenof\SdkRuntime\DTO
+final class TypeCard extends \SDKGenerator\Runtime\DTO
 {
     public ?string $address_line1_check;
     public ?string $address_zip_check;

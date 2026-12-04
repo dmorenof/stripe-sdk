@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Issuing\Authorizations\ByAuthorization\Approve;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If the authorization's `pending_request.is_amount_controllable` property is `true`, you may provide this value to control how much to hold for the authorization. Must be positive (use [`decline`](https://docs.stripe.com/api/issuing/authorizations/decline) to decline an authorization request).

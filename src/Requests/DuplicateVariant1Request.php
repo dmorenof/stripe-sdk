@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * duplicate
  */
-final class DuplicateVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DuplicateVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'original_transaction' => [

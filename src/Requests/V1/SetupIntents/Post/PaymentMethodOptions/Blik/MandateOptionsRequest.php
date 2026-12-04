@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Blik;
 /**
  * setup_intent_payment_method_options_mandate_options_param
  */
-final class MandateOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: unix-time

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\FinancialConnections\Accounts\ByAccount;
 
-final class Owners extends \Dmorenof\SdkRuntime\DTO
+final class Owners extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ownership',

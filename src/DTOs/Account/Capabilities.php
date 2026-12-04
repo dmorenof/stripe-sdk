@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountCapabilities
  */
-final class Capabilities extends \Dmorenof\SdkRuntime\DTO
+final class Capabilities extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The status of the Canadian pre-authorized debits payments capability of the account, or whether the account can directly process Canadian pre-authorized debits charges.

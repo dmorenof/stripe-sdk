@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs;
  * [accept payments with Checkout](https://docs.stripe.com/payments/accept-a-payment#create-product-prices-upfront),
  * and more about [Products and Prices](https://docs.stripe.com/products-prices/overview)
  */
-final class Product extends \Dmorenof\SdkRuntime\DTO
+final class Product extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',
@@ -177,7 +177,7 @@ final class Product extends \Dmorenof\SdkRuntime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'images' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->images = new \StripeSDK\Collections\Account\CapabilityFutureRequirements\CurrentlyDueCollection($value) : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
-            'marketing_features' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->marketing_features = new \StripeSDK\Collections\Product\MarketingFeaturesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ProductMarketingFeature::class)) : parent::assignMember($name, $value),
+            'marketing_features' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->marketing_features = new \StripeSDK\Collections\Product\MarketingFeaturesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ProductMarketingFeature::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Product\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'package_dimensions' => $value === null || $value instanceof \stdClass ? $this->package_dimensions = $value === null ? null : new \StripeSDK\DTOs\PackageDimensions($value) : parent::assignMember($name, $value),

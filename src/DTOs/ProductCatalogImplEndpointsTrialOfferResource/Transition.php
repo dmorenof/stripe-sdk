@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ProductCatalogImplEndpointsTrialOfferResource;
 /**
  * ProductCatalogImplEndpointsTrialOfferResourceTransition
  */
-final class Transition extends \Dmorenof\SdkRuntime\DTO
+final class Transition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

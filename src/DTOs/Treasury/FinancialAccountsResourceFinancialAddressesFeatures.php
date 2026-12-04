@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Settings related to Financial Addresses features on a Financial Account
  */
-final class FinancialAccountsResourceFinancialAddressesFeatures extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceFinancialAddressesFeatures extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceAbaToggleSettings $aba;
 

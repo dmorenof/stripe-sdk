@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Treasury\CreditReversals;
 
-final class ByCreditReversal extends \Dmorenof\SdkRuntime\DTO
+final class ByCreditReversal extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

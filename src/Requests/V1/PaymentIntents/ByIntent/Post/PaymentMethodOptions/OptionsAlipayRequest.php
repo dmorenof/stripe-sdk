@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOptions;
 
-final class OptionsAlipayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsAlipayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsAlipayRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\OptionsAlipayRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

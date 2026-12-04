@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSunbitPaymentMethodOptions
  */
-final class SunbitPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SunbitPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceAmountNet
  */
-final class AmountNet extends \Dmorenof\SdkRuntime\DTO
+final class AmountNet extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -34,7 +34,7 @@ final class AmountNet extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'amount' => is_int($value) ? $this->amount = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'net_available' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->net_available = new \StripeSDK\Collections\Balance\AmountNet\NetAvailableCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Balance\NetAvailable::class)) : parent::assignMember($name, $value),
+            'net_available' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->net_available = new \StripeSDK\Collections\Balance\AmountNet\NetAvailableCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Balance\NetAvailable::class)) : parent::assignMember($name, $value),
             'source_types' => $value instanceof \stdClass ? $this->source_types = new \StripeSDK\DTOs\Balance\AmountBySourceType($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * token_params
  */
-final class CardVariant2Request extends \Dmorenof\SdkRuntime\DTO
+final class CardVariant2Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'token',

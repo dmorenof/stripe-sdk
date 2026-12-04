@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features;
 /**
  * subscription_cancel_creation_param
  */
-final class SubscriptionCancelRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionCancelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

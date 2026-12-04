@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Settings\Post;
  *
  * The place where your business is located.
  */
-final class HeadOfficeRequest extends \Dmorenof\SdkRuntime\DTO
+final class HeadOfficeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

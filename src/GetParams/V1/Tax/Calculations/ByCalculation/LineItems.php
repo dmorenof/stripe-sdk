@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Tax\Calculations\ByCalculation;
 
-final class LineItems extends \Dmorenof\SdkRuntime\DTO
+final class LineItems extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

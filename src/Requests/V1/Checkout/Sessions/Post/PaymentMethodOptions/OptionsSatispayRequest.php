@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsSatispayRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsSatispayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Satispay\CaptureMethodEnum $capture_method;
 

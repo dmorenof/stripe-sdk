@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Accounts\ByAccount\BankAccounts;
 
-final class ById extends \Dmorenof\SdkRuntime\DTO
+final class ById extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

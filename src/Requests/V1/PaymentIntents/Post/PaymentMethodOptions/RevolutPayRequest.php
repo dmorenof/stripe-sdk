@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class RevolutPayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class RevolutPayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\RevolutPayRequestVariant1\PayVariant1Request::class, \StripeSDK\Enums\RevolutPayRequestVariant2\PayVariant2Enum::class];
     protected const array SELECTOR = [

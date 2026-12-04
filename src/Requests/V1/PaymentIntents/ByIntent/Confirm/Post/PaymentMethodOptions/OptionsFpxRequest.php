@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMethodOptions;
 
-final class OptionsFpxRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsFpxRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsFpxRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\OptionsFpxRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

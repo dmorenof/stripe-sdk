@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_intent_payment_method_options_param
  */
-final class LinkVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class LinkVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsLinkRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\OptionsLinkRequestVariant1\FutureUsageEnum $setup_future_usage;

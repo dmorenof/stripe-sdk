@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceOwner
  */
-final class Owner extends \Dmorenof\SdkRuntime\DTO
+final class Owner extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

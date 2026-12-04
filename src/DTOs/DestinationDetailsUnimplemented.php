@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs;
 /**
  * destination_details_unimplemented
  */
-final class DestinationDetailsUnimplemented extends \Dmorenof\SdkRuntime\DTO
+final class DestinationDetailsUnimplemented extends \SDKGenerator\Runtime\DTO
 {
 }

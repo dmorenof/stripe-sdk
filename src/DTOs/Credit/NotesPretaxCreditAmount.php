@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Credit;
 /**
  * CreditNotesPretaxCreditAmount
  */
-final class NotesPretaxCreditAmount extends \Dmorenof\SdkRuntime\DTO
+final class NotesPretaxCreditAmount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

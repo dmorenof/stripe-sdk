@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\Issuing\Cardholders\Post\SpendingControls;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\BlockedCategoriesEnum> */
-final class BlockedCategoriesCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\BlockedCategoriesEnum> */
+final class BlockedCategoriesCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Enums\V1\Issuing\Cardholders\Post\SpendingControls\BlockedCategoriesEnum::class;
     protected const array ITEM_VALIDATION = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * SetupIntentNextActionVerifyWithMicrodeposits
  */
-final class IntentNextActionVerifyWithMicrodeposits extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionVerifyWithMicrodeposits extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'arrival_date',

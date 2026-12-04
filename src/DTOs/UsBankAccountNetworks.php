@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * us_bank_account_networks
  */
-final class UsBankAccountNetworks extends \Dmorenof\SdkRuntime\DTO
+final class UsBankAccountNetworks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'supported',

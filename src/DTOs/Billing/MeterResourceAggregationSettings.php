@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingMeterResourceAggregationSettings
  */
-final class MeterResourceAggregationSettings extends \Dmorenof\SdkRuntime\DTO
+final class MeterResourceAggregationSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'formula',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * A hash of configuration describing the account controller's attributes.
  */
-final class AccountsControllerRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsControllerRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\Post\Controller\ControllerFeesRequest $fees;
     public \StripeSDK\Requests\V1\Accounts\Post\Controller\ControllerLossesRequest $losses;

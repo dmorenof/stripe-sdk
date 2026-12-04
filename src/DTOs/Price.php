@@ -14,7 +14,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Set up a subscription](https://docs.stripe.com/billing/subscriptions/set-up-subscription), [create an invoice](https://docs.stripe.com/billing/invoices/create), and more about [products and prices](https://docs.stripe.com/products-prices/overview).
  */
-final class Price extends \Dmorenof\SdkRuntime\DTO
+final class Price extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',
@@ -166,7 +166,7 @@ final class Price extends \Dmorenof\SdkRuntime\DTO
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Price\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'recurring' => $value === null || $value instanceof \stdClass ? $this->recurring = $value === null ? null : new \StripeSDK\DTOs\Recurring($value) : parent::assignMember($name, $value),
             'tax_behavior' => $value === null || is_string($value) ? $this->tax_behavior = $value === null ? null : \StripeSDK\Enums\Price\TaxBehaviorEnum::from($value) : parent::assignMember($name, $value),
-            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\CurrencyOption\TiersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\PriceTier::class)) : parent::assignMember($name, $value),
+            'tiers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiers = new \StripeSDK\Collections\CurrencyOption\TiersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\PriceTier::class)) : parent::assignMember($name, $value),
             'tiers_mode' => $value === null || is_string($value) ? $this->tiers_mode = $value === null ? null : \StripeSDK\Enums\Price\TiersModeEnum::from($value) : parent::assignMember($name, $value),
             'transform_quantity' => $value === null || $value instanceof \stdClass ? $this->transform_quantity = $value === null ? null : new \StripeSDK\DTOs\TransformQuantity($value) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \StripeSDK\Enums\Price\TypeEnum::from($value) : parent::assignMember($name, $value),

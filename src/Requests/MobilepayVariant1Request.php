@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class MobilepayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class MobilepayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsMobilepayRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\OptionsMobilepayRequestVariant1\FutureUsageEnum $setup_future_usage;

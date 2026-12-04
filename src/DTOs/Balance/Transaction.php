@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Balance;
  *
  * Related guide: [Balance transaction types](https://docs.stripe.com/reports/balance-transaction-types)
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -151,7 +151,7 @@ final class Transaction extends \Dmorenof\SdkRuntime\DTO
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'exchange_rate' => $value === null || is_float($value) ? $this->exchange_rate = $value : parent::assignMember($name, $value),
             'fee' => is_int($value) ? $this->fee = $value : parent::assignMember($name, $value),
-            'fee_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fee_details = new \StripeSDK\Collections\Balance\Transaction\FeeDetailsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Fee::class)) : parent::assignMember($name, $value),
+            'fee_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fee_details = new \StripeSDK\Collections\Balance\Transaction\FeeDetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Fee::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'net' => is_int($value) ? $this->net = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Balance\Transaction\ObjectEnum::from($value) : parent::assignMember($name, $value),

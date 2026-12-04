@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\BillingPortal\Session;
 
-final class ConfigurationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ConfigurationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\BillingPortal\Configuration::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ConfigurationsWifiRequestVariant1;
 /**
  * personal_psk_config
  */
-final class PersonalPskRequest extends \Dmorenof\SdkRuntime\DTO
+final class PersonalPskRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

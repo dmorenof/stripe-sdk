@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
  *
  * A subset of parameters to be passed to PaymentIntent creation for Checkout Sessions in `payment` mode.
  */
-final class IntentDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class IntentDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\PaymentIntentData\DataDescriptionRequest $description;
     public \StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\PaymentIntentData\DataMetadataRequest $metadata;

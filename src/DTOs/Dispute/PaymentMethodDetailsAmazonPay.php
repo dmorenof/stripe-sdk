@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputePaymentMethodDetailsAmazonPay
  */
-final class PaymentMethodDetailsAmazonPay extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodDetailsAmazonPay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The AmazonPay dispute type, chargeback or claim

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * You can [create physical or virtual cards](https://docs.stripe.com/issuing) that are issued to cardholders.
  */
-final class Card extends \Dmorenof\SdkRuntime\DTO
+final class Card extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brand',

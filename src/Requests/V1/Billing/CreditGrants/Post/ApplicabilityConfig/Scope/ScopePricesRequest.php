@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Billing\CreditGrants\Post\ApplicabilityConfig\Sc
 /**
  * applicable_price_param
  */
-final class ScopePricesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ScopePricesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

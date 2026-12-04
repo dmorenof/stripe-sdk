@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class NaverPayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class NaverPayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\NaverPayRequestVariant1\PayVariant1Request::class, \StripeSDK\Enums\NaverPayRequestVariant2\PayVariant2Enum::class];
     protected const array SELECTOR = [

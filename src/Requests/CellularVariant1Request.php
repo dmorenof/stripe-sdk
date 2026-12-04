@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * cellular
  */
-final class CellularVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CellularVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

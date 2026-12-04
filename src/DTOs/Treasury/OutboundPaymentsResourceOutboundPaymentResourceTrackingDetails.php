@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryOutboundPaymentsResourceOutboundPaymentResourceTrackingDetails
  */
-final class OutboundPaymentsResourceOutboundPaymentResourceTrackingDetails extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPaymentsResourceOutboundPaymentResourceTrackingDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_us_bank_account_blocked
  */
-final class MethodUsBankAccountBlocked extends \Dmorenof\SdkRuntime\DTO
+final class MethodUsBankAccountBlocked extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ACH network code that resulted in this block.

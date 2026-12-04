@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * ReceivedCredits represent funds sent to a [FinancialAccount](https://docs.stripe.com/api#financial_accounts) (for example, via ACH or wire). These money movements are not initiated from the FinancialAccount.
  */
-final class ReceivedCredit extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedCredit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

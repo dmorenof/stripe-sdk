@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData;
 /**
  * flow_data_subscription_cancel_param
  */
-final class SubscriptionCancelRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionCancelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'subscription',

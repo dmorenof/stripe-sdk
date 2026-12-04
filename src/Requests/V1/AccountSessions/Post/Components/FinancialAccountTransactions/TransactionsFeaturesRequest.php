@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\FinancialAccount
 /**
  * financial_account_transactions_features_param
  */
-final class TransactionsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransactionsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $card_spend_dispute_management;
 

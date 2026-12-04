@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourceSettlementTiming
  */
-final class SettingsResourceSettlementTiming extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourceSettlementTiming extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'delay_days',

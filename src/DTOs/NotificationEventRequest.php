@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * NotificationEventRequest
  */
-final class NotificationEventRequest extends \Dmorenof\SdkRuntime\DTO
+final class NotificationEventRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\DiscountsResourceStackableDiscountWithDiscountEnd;
 
-final class DiscountDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DiscountDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Discount::class, 'null'];
     protected const array SELECTOR = [

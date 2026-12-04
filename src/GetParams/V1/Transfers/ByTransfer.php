@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Transfers;
 
-final class ByTransfer extends \Dmorenof\SdkRuntime\DTO
+final class ByTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

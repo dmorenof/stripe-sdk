@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
  *
  * Controls tax ID collection during checkout.
  */
-final class IdCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class IdCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

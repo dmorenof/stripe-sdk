@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Identity\VerificationSession;
 
-final class VerificationReportDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class VerificationReportDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Identity\VerificationReport::class, 'null'];
     protected const array SELECTOR = [

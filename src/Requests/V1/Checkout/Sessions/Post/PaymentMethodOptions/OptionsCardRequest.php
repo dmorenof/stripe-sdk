@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor_suffix_kana' => [

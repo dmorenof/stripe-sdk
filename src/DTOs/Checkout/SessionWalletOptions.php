@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSessionWalletOptions
  */
-final class SessionWalletOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionWalletOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Checkout\LinkWalletOptions $link;
 

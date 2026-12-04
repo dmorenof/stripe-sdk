@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Transactions represent changes to a [FinancialAccount's](https://docs.stripe.com/api#financial_accounts) balance.
  */
-final class Transaction extends \Dmorenof\SdkRuntime\DTO
+final class Transaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

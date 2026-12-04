@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PromotionCodes\Post;
  *
  * The promotion referenced by this promotion code.
  */
-final class PromotionCodesPromotionRequest extends \Dmorenof\SdkRuntime\DTO
+final class PromotionCodesPromotionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

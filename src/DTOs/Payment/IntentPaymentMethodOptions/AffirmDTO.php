@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\IntentPaymentMethodOptions;
 
-final class AffirmDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class AffirmDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Payment\MethodOptionsAffirm::class, \StripeSDK\DTOs\Payment\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

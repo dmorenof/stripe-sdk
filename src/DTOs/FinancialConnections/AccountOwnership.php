@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections;
  *
  * Describes a snapshot of the owners of an account at a particular point in time.
  */
-final class AccountOwnership extends \Dmorenof\SdkRuntime\DTO
+final class AccountOwnership extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

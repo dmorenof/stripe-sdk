@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ConnectAccountReference
  */
-final class ConnectAccountReference extends \Dmorenof\SdkRuntime\DTO
+final class ConnectAccountReference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

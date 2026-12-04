@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Specifies the end of billing period.
  */
-final class BillingSchedulesBillUntil extends \Dmorenof\SdkRuntime\DTO
+final class BillingSchedulesBillUntil extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'computed_timestamp',

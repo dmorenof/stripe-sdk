@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscription\Migrate\Post;
  *
  * Controls how prorations and invoices for subscriptions are calculated and orchestrated.
  */
-final class BillingModeRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingModeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

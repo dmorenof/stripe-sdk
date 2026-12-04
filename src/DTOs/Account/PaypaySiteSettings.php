@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountPaypaySiteSettings
  */
-final class PaypaySiteSettings extends \Dmorenof\SdkRuntime\DTO
+final class PaypaySiteSettings extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Account\PaypaySiteAccessibleSettings $accessible;
     public \StripeSDK\DTOs\Account\PaypaySiteInDevelopmentSettings $in_development;

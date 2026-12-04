@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Files;
 
-final class ByFile extends \Dmorenof\SdkRuntime\DTO
+final class ByFile extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

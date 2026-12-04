@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post;
  *
  * Information about a specific flow for the customer to go through. See the [docs](https://docs.stripe.com/customer-management/portal-deep-links) to learn more about using customer portal deep links and flows.
  */
-final class FlowDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class FlowDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

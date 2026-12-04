@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceTransactionRefresh
  */
-final class TransactionRefresh extends \Dmorenof\SdkRuntime\DTO
+final class TransactionRefresh extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

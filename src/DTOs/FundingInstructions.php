@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  * `financial_addresses` field.
  * Related guide: [Customer balance funding instructions](https://docs.stripe.com/payments/customer-balance/funding-instructions)
  */
-final class FundingInstructions extends \Dmorenof\SdkRuntime\DTO
+final class FundingInstructions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank_transfer',

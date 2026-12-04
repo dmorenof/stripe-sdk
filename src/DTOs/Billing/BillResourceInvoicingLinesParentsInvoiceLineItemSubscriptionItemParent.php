@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingBillResourceInvoicingLinesParentsInvoiceLineItemSubscriptionItemParent
  */
-final class BillResourceInvoicingLinesParentsInvoiceLineItemSubscriptionItemParent extends \Dmorenof\SdkRuntime\DTO
+final class BillResourceInvoicingLinesParentsInvoiceLineItemSubscriptionItemParent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'proration',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateForceCapt
 /**
  * flight_segment_specs
  */
-final class FlightSegmentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class FlightSegmentsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'arrival_airport_code' => [

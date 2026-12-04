@@ -18,7 +18,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Creating separate charges and transfers](https://docs.stripe.com/connect/separate-charges-and-transfers)
  */
-final class Transfer extends \Dmorenof\SdkRuntime\DTO
+final class Transfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

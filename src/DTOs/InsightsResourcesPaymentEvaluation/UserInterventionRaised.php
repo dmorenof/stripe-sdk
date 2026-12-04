@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * User intervention raised event details attached to this payment evaluation
  */
-final class UserInterventionRaised extends \Dmorenof\SdkRuntime\DTO
+final class UserInterventionRaised extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

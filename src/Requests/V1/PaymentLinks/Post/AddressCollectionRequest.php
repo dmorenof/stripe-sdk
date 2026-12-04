@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
  *
  * Configuration for collecting the customer's shipping address.
  */
-final class AddressCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allowed_countries',

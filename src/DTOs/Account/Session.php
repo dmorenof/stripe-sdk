@@ -15,7 +15,7 @@ namespace StripeSDK\DTOs\Account;
  *
  * Related guide: [Connect embedded components](https://docs.stripe.com/connect/get-started-connect-embedded-components)
  */
-final class Session extends \Dmorenof\SdkRuntime\DTO
+final class Session extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

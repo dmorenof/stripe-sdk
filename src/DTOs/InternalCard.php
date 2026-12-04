@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * internal_card
  */
-final class InternalCard extends \Dmorenof\SdkRuntime\DTO
+final class InternalCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

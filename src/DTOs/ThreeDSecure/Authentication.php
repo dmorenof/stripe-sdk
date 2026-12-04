@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\ThreeDSecure;
  *
  * Related guide: [Standalone 3DS](/payments/3d-secure/standalone-3d-secure)
  */
-final class Authentication extends \Dmorenof\SdkRuntime\DTO
+final class Authentication extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

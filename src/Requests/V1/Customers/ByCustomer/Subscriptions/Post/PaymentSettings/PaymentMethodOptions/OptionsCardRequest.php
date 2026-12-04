@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post\PaymentSettings\PaymentMethodOptions;
 
-final class OptionsCardRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsCardRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsCardRequestVariant1\CardVariant1Request::class, \StripeSDK\Enums\CardVariant2Enum::class];
     protected const array SELECTOR = [

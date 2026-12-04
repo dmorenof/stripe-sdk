@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details for a 3RI standalone 3DS Authentication.
  */
-final class ThreeRiDetails extends \Dmorenof\SdkRuntime\DTO
+final class ThreeRiDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'previous_authentication',

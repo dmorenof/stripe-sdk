@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post;
  *
  * Information about the payment attempt guarantee.
  */
-final class ReportPaymentAttemptGuaranteedRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportPaymentAttemptGuaranteedRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'guaranteed_at',

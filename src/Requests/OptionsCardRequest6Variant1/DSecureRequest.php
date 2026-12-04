@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsCardRequest6Variant1;
 /**
  * payment_method_options_param
  */
-final class DSecureRequest extends \Dmorenof\SdkRuntime\DTO
+final class DSecureRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cryptogram',

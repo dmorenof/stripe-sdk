@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceDetailUngated
  */
-final class DetailUngated extends \Dmorenof\SdkRuntime\DTO
+final class DetailUngated extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available',
@@ -26,8 +26,8 @@ final class DetailUngated extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'available' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->available = new \StripeSDK\Collections\Balance\AvailableCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Amount::class)) : parent::assignMember($name, $value),
-            'pending' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pending = new \StripeSDK\Collections\Balance\AvailableCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Amount::class)) : parent::assignMember($name, $value),
+            'available' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->available = new \StripeSDK\Collections\Balance\AvailableCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Amount::class)) : parent::assignMember($name, $value),
+            'pending' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pending = new \StripeSDK\Collections\Balance\AvailableCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Amount::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

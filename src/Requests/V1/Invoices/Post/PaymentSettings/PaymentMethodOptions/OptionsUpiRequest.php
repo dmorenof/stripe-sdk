@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Invoices\Post\PaymentSettings\PaymentMethodOptions;
 
-final class OptionsUpiRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsUpiRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\OptionsUpiRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\OptionsUpiRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

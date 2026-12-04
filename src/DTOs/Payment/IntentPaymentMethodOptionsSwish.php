@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_swish
  */
-final class IntentPaymentMethodOptionsSwish extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsSwish extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

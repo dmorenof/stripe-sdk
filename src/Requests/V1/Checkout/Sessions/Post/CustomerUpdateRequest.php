@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Controls what fields on Customer can be updated by the Checkout Session. Can only be provided when `customer` is provided.
  */
-final class CustomerUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\CustomerUpdate\UpdateAddressEnum $address;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\CustomerUpdate\UpdateNameEnum $name;

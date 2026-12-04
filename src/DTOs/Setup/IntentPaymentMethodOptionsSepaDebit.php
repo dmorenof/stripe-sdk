@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_sepa_debit
  */
-final class IntentPaymentMethodOptionsSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsSepaDebit extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsMandateOptionsSepaDebit $mandate_options;
 

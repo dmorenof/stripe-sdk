@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post;
  *
  * Information about the person represented by the account. This field is null unless `business_type` is set to `individual`. Once you create an [Account Link](/api/account_links) or [Account Session](/api/account_sessions), this property can only be updated for accounts where [controller.requirement_collection](/api/accounts/object#account_object-controller-requirement_collection) is `application`, which includes Custom accounts.
  */
-final class ByAccountIndividualRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByAccountIndividualRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'first_name' => [

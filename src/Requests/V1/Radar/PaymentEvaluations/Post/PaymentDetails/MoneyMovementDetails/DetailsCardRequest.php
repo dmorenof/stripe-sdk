@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post\PaymentDetails\Mon
 /**
  * money_movement_card_additional_data
  */
-final class DetailsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Radar\PaymentEvaluations\Post\PaymentDetails\MoneyMovementDetails\Card\CustomerPresenceEnum $customer_presence;
     public \StripeSDK\Enums\V1\Radar\PaymentEvaluations\Post\PaymentDetails\MoneyMovementDetails\Card\PaymentTypeEnum $payment_type;

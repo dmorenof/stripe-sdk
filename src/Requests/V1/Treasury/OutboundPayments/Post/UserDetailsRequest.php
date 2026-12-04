@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\OutboundPayments\Post;
  *
  * End user details.
  */
-final class UserDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class UserDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'present',

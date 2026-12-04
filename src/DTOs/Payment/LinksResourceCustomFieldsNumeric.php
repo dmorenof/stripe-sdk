@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCustomFieldsNumeric
  */
-final class LinksResourceCustomFieldsNumeric extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCustomFieldsNumeric extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_value' => [

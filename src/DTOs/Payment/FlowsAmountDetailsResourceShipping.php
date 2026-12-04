@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsResourceShipping
  */
-final class FlowsAmountDetailsResourceShipping extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsResourceShipping extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'from_postal_code' => [

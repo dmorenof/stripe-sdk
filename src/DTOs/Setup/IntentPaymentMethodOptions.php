@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * SetupIntentPaymentMethodOptions
  */
-final class IntentPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Setup\IntentPaymentMethodOptions\AcssDebitDTO $acss_debit;
     public \StripeSDK\DTOs\Setup\IntentPaymentMethodOptions\AmazonPayDTO $amazon_pay;

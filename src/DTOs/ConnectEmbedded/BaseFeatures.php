@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedBaseFeatures
  */
-final class BaseFeatures extends \Dmorenof\SdkRuntime\DTO
+final class BaseFeatures extends \SDKGenerator\Runtime\DTO
 {
 }

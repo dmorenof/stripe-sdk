@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedInstantPayoutsPromotionConfig
  */
-final class InstantPayoutsPromotionConfig extends \Dmorenof\SdkRuntime\DTO
+final class InstantPayoutsPromotionConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

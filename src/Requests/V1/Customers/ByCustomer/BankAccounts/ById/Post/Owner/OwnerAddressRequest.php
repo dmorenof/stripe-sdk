@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\BankAccounts\ById\Post\Owne
 /**
  * source_address
  */
-final class OwnerAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class OwnerAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

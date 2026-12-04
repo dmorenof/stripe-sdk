@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `p24` PaymentMethod, this hash contains details about the P24 payment method.
  */
-final class PaymentMethodsP24Request extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsP24Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\PaymentMethods\Post\P24\P24BankEnum $bank;
 

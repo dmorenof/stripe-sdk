@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptio
 /**
  * subscription_item_update_params
  */
-final class BySubscriptionExposedIdItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BySubscriptionExposedIdItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

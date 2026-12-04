@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_acss_debit
  */
-final class MethodDetailsAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAcssDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_name' => [

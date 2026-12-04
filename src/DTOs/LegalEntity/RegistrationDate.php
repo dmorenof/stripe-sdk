@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityRegistrationDate
  */
-final class RegistrationDate extends \Dmorenof\SdkRuntime\DTO
+final class RegistrationDate extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The day of registration, between 1 and 31.

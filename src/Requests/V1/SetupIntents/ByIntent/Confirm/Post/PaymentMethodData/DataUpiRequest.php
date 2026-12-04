@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class DataUpiRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataUpiRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodData\Upi\MandateOptionsRequest $mandate_options;
 }

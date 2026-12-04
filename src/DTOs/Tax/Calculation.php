@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * Related guide: [Calculate tax in your custom payment flow](https://docs.stripe.com/tax/custom)
  */
-final class Calculation extends \Dmorenof\SdkRuntime\DTO
+final class Calculation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_total',
@@ -134,7 +134,7 @@ final class Calculation extends \Dmorenof\SdkRuntime\DTO
             'shipping_cost' => $value === null || $value instanceof \stdClass ? $this->shipping_cost = $value === null ? null : new \StripeSDK\DTOs\TaxProduct\ResourceTaxCalculationShippingCost($value) : parent::assignMember($name, $value),
             'tax_amount_exclusive' => is_int($value) ? $this->tax_amount_exclusive = $value : parent::assignMember($name, $value),
             'tax_amount_inclusive' => is_int($value) ? $this->tax_amount_inclusive = $value : parent::assignMember($name, $value),
-            'tax_breakdown' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tax_breakdown = new \StripeSDK\Collections\Tax\Calculation\TaxBreakdownCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceTaxBreakdown::class)) : parent::assignMember($name, $value),
+            'tax_breakdown' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tax_breakdown = new \StripeSDK\Collections\Tax\Calculation\TaxBreakdownCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceTaxBreakdown::class)) : parent::assignMember($name, $value),
             'tax_date' => is_int($value) ? $this->tax_date = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

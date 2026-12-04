@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class DataP24Request extends \Dmorenof\SdkRuntime\DTO
+final class DataP24Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodData\P24\P24BankEnum $bank;
 

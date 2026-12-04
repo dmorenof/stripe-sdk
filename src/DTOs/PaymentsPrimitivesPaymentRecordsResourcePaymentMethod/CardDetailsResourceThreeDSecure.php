@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodCardDetailsResourceThreeDSecure
  */
-final class CardDetailsResourceThreeDSecure extends \Dmorenof\SdkRuntime\DTO
+final class CardDetailsResourceThreeDSecure extends \SDKGenerator\Runtime\DTO
 {
     /**
      * For authenticated transactions: Indicates how the issuing bank authenticated the customer.

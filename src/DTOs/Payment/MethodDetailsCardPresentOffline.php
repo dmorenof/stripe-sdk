@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_present_offline
  */
-final class MethodDetailsCardPresentOffline extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardPresentOffline extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Time at which the payment was collected while offline

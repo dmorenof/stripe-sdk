@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Choice to be selected on a Reader
  */
-final class Choice extends \Dmorenof\SdkRuntime\DTO
+final class Choice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'text',

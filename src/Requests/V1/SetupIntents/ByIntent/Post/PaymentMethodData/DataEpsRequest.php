@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataEpsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataEpsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank' => [

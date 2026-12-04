@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails;
 /**
  * subscription_details_pause_params
  */
-final class DetailsPauseRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsPauseRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails\Pause\BillForRequest $bill_for;
     public \StripeSDK\Enums\V1\Invoices\CreatePreview\Post\SubscriptionDetails\Pause\InvoicingBehaviorEnum $invoicing_behavior;

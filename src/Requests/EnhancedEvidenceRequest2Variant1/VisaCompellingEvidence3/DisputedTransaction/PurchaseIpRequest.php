@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EnhancedEvidenceRequest2Variant1\VisaCompellingEvidence3\DisputedTransaction;
 
-final class PurchaseIpRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class PurchaseIpRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\PurchaseIpRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

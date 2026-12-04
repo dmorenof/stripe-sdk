@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\Channel;
 /**
  * three_ri
  */
-final class RIRequest extends \Dmorenof\SdkRuntime\DTO
+final class RIRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'previous_authentication',

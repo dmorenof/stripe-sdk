@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsBancontactRequest6Variant1;
 /**
  * payment_method_options_param
  */
-final class Request6Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request6Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsBancontactRequest6Variant1\PreferredLanguageEnum $preferred_language;
     public \StripeSDK\Enums\OptionsBancontactRequest6Variant1\FutureUsageEnum $setup_future_usage;

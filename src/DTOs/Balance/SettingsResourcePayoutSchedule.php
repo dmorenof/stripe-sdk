@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourcePayoutSchedule
  */
-final class SettingsResourcePayoutSchedule extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourcePayoutSchedule extends \SDKGenerator\Runtime\DTO
 {
     /**
      * How frequently funds will be paid out. One of `manual` (payouts only created via API call), `daily`, `weekly`, or `monthly`.

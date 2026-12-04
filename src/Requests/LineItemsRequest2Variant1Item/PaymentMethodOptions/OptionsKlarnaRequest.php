@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\LineItemsRequest2Variant1Item\PaymentMethodOptions;
 /**
  * payment_intent_amount_details_line_item_payment_method_options_param
  */
-final class OptionsKlarnaRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsKlarnaRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'image_url' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\Subscriptio
 /**
  * retention_param
  */
-final class CancelRetentionRequest extends \Dmorenof\SdkRuntime\DTO
+final class CancelRetentionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'coupon_offer',

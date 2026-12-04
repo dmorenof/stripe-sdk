@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ProrationDetails
  */
-final class ProrationDetails extends \Dmorenof\SdkRuntime\DTO
+final class ProrationDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discount_amounts',
@@ -26,7 +26,7 @@ final class ProrationDetails extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'credited_items' => $value === null || $value instanceof \stdClass ? $this->credited_items = $value === null ? null : new \StripeSDK\DTOs\Invoice\ItemProrationCreditedItems($value) : parent::assignMember($name, $value),
-            'discount_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discount_amounts = new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
+            'discount_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discount_amounts = new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

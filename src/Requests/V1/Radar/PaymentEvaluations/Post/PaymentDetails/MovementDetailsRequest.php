@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post\PaymentDetails;
 /**
  * money_movement_details
  */
-final class MovementDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MovementDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'money_movement_type',

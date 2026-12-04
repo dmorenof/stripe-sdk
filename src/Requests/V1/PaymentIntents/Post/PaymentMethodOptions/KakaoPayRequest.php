@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class KakaoPayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class KakaoPayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\KakaoPayRequestVariant1\PayVariant1Request::class, \StripeSDK\Enums\KakaoPayRequestVariant2\PayVariant2Enum::class];
     protected const array SELECTOR = [

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * setup_intent_payment_method_options_param
  */
-final class AmazonPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

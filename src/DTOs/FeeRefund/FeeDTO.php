@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\FeeRefund;
 
-final class FeeDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class FeeDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\ApplicationFee::class];
     protected const array SELECTOR = [

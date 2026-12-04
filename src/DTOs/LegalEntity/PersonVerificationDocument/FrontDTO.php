@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\LegalEntity\PersonVerificationDocument;
 
-final class FrontDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class FrontDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class, 'null'];
     protected const array SELECTOR = [

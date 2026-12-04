@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCardRestrictions
  */
-final class LinksResourceCardRestrictions extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCardRestrictions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brands_blocked',

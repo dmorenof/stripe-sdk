@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class SepaDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingMeterResourceBillingMeterEventAdjustmentCancel
  */
-final class MeterResourceBillingMeterEventAdjustmentCancel extends \Dmorenof\SdkRuntime\DTO
+final class MeterResourceBillingMeterEventAdjustmentCancel extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'identifier' => [

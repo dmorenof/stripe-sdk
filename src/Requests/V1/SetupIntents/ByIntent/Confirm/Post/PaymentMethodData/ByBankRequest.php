@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class ByBankRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByBankRequest extends \SDKGenerator\Runtime\DTO
 {
 }

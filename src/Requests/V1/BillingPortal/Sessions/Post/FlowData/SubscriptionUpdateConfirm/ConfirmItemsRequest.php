@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\Subscriptio
 /**
  * subscription_update_confirm_item_params
  */
-final class ConfirmItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

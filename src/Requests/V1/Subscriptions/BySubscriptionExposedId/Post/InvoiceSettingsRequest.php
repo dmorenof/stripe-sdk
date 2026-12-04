@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
  *
  * All invoices will be billed using the specified settings.
  */
-final class InvoiceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\InvoiceSettings\TaxIdsRequest $account_tax_ids;
     public \StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post\InvoiceSettings\CustomFieldsRequest $custom_fields;

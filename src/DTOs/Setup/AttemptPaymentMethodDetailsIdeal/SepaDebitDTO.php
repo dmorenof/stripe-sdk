@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Setup\AttemptPaymentMethodDetailsIdeal;
 
-final class SepaDebitDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SepaDebitDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Payment\Method::class, 'null'];
     protected const array SELECTOR = [

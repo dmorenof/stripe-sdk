@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceStatusTransitions
  */
-final class StatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class StatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time that the quote was accepted. Measured in seconds since Unix epoch.

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequest2Variant1;
 /**
  * visa_compliance
  */
-final class VisaComplianceRequest extends \Dmorenof\SdkRuntime\DTO
+final class VisaComplianceRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $fee_acknowledged;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Sources\BySource\SourceTransactions;
 
-final class BySourceTransaction extends \Dmorenof\SdkRuntime\DTO
+final class BySourceTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'source',

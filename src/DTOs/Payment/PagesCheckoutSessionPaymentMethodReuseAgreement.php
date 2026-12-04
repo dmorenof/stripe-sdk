@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionPaymentMethodReuseAgreement
  */
-final class PagesCheckoutSessionPaymentMethodReuseAgreement extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionPaymentMethodReuseAgreement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'position',

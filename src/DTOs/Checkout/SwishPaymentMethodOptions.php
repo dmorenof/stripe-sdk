@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSwishPaymentMethodOptions
  */
-final class SwishPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SwishPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

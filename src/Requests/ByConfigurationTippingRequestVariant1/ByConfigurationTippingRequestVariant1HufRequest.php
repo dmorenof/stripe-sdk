@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ByConfigurationTippingRequestVariant1;
 /**
  * currency_specific_config
  */
-final class ByConfigurationTippingRequestVariant1HufRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByConfigurationTippingRequestVariant1HufRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\IntegerCollection $fixed_amounts;
     public \StripeSDK\Collections\IntegerCollection $percentages;

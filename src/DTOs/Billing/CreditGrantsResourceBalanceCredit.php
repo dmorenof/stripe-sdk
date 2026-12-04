@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingCreditGrantsResourceBalanceCredit
  */
-final class CreditGrantsResourceBalanceCredit extends \Dmorenof\SdkRuntime\DTO
+final class CreditGrantsResourceBalanceCredit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

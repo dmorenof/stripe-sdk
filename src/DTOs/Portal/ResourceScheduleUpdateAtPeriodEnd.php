@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalResourceScheduleUpdateAtPeriodEnd
  */
-final class ResourceScheduleUpdateAtPeriodEnd extends \Dmorenof\SdkRuntime\DTO
+final class ResourceScheduleUpdateAtPeriodEnd extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'conditions',
@@ -21,7 +21,7 @@ final class ResourceScheduleUpdateAtPeriodEnd extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \StripeSDK\Collections\Portal\ResourceScheduleUpdateAtPeriodEnd\ConditionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Portal\ResourceScheduleUpdateAtPeriodEndCondition::class)) : parent::assignMember($name, $value),
+            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \StripeSDK\Collections\Portal\ResourceScheduleUpdateAtPeriodEnd\ConditionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Portal\ResourceScheduleUpdateAtPeriodEndCondition::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

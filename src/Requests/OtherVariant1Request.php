@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * other
  */
-final class OtherVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class OtherVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\EvidenceOtherRequestVariant1\AdditionalDocumentationRequest $additional_documentation;
     public \StripeSDK\Requests\EvidenceOtherRequestVariant1\EvidenceOtherRequestVariant1ExplanationRequest $explanation;

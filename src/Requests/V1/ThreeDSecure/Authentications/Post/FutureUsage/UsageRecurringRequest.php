@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\FutureUsage;
 /**
  * recurring
  */
-final class UsageRecurringRequest extends \Dmorenof\SdkRuntime\DTO
+final class UsageRecurringRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

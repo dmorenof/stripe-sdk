@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details on the result for a standalone 3DS Authentication.
  */
-final class OutcomeDetails extends \Dmorenof\SdkRuntime\DTO
+final class OutcomeDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'protocol_version',

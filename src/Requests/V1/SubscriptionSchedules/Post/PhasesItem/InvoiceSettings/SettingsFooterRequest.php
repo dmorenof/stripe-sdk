@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post\PhasesItem\InvoiceSettings;
 
-final class SettingsFooterRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class SettingsFooterRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\SettingsFooterRequest5Variant2\Request5Variant2Enum::class];
     protected const array SELECTOR = [

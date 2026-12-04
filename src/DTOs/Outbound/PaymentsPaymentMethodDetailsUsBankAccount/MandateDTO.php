@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Outbound\PaymentsPaymentMethodDetailsUsBankAccount;
 
-final class MandateDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class MandateDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Mandate::class];
     protected const array SELECTOR = [

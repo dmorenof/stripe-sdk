@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\Post\LifecycleControls;
 /**
  * lifecycle_conditions_param
  */
-final class CancelAfterRequest extends \Dmorenof\SdkRuntime\DTO
+final class CancelAfterRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_count',

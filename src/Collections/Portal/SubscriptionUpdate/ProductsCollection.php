@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\Portal\SubscriptionUpdate;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\DTOs\Portal\SubscriptionUpdateProduct> */
-final class ProductsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\DTOs\Portal\SubscriptionUpdateProduct> */
+final class ProductsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\DTOs\Portal\SubscriptionUpdateProduct::class;
 }

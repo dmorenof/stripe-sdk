@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Climate;
  * Orders represent your intent to purchase a particular Climate product. When you create an order, the
  * payment is deducted from your merchant balance.
  */
-final class Order extends \Dmorenof\SdkRuntime\DTO
+final class Order extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_fees',
@@ -171,7 +171,7 @@ final class Order extends \Dmorenof\SdkRuntime\DTO
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'delayed_at' => $value === null || is_int($value) ? $this->delayed_at = $value : parent::assignMember($name, $value),
             'delivered_at' => $value === null || is_int($value) ? $this->delivered_at = $value : parent::assignMember($name, $value),
-            'delivery_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->delivery_details = new \StripeSDK\Collections\Climate\Order\DeliveryDetailsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ClimateRemovals\OrderDeliveries::class)) : parent::assignMember($name, $value),
+            'delivery_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->delivery_details = new \StripeSDK\Collections\Climate\Order\DeliveryDetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ClimateRemovals\OrderDeliveries::class)) : parent::assignMember($name, $value),
             'expected_delivery_year' => is_int($value) ? $this->expected_delivery_year = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),

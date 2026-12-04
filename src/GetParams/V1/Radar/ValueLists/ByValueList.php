@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Radar\ValueLists;
 
-final class ByValueList extends \Dmorenof\SdkRuntime\DTO
+final class ByValueList extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ItemsItemDiscountsRequest4Variant1Item;
 /**
  * schedule_discounts_data_param
  */
-final class Request4Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'coupon' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Topups;
 
-final class ByTopup extends \Dmorenof\SdkRuntime\DTO
+final class ByTopup extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

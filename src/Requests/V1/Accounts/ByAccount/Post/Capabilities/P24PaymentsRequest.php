@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities;
 /**
  * capability_param
  */
-final class P24PaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class P24PaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

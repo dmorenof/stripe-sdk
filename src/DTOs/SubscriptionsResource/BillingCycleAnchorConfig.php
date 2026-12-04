@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
 /**
  * SubscriptionsResourceBillingCycleAnchorConfig
  */
-final class BillingCycleAnchorConfig extends \Dmorenof\SdkRuntime\DTO
+final class BillingCycleAnchorConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day_of_month',

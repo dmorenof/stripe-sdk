@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsDocumentRequest2Variant1;
 /**
  * document_options
  */
-final class Request2Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request2Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\OptionsDocumentRequest2Variant1\AllowedTypesCollection $allowed_types;
     public bool $require_id_number;

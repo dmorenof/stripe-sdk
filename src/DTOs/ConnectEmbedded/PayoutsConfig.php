@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedPayoutsConfig
  */
-final class PayoutsConfig extends \Dmorenof\SdkRuntime\DTO
+final class PayoutsConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

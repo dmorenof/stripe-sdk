@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_card_present
  */
-final class IntentPaymentMethodOptionsCardPresent extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsCardPresent extends \SDKGenerator\Runtime\DTO
 {
 }

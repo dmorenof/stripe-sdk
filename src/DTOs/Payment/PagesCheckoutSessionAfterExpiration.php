@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionAfterExpiration
  */
-final class PagesCheckoutSessionAfterExpiration extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionAfterExpiration extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When set, configuration used to recover the Checkout Session on expiry.

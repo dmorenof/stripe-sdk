@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * When a non-stripe BIN is used, any use of an [issued card](https://docs.stripe.com/issuing) must be settled directly with the card network. The net amount owed is represented by an Issuing `Settlement` object.
  */
-final class Settlement extends \Dmorenof\SdkRuntime\DTO
+final class Settlement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bin',

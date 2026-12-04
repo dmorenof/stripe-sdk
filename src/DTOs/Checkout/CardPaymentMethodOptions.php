@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutCardPaymentMethodOptions
  */
-final class CardPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class CardPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'request_three_d_secure',

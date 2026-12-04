@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingNetworkTokenWalletProvider
  */
-final class NetworkTokenWalletProvider extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenWalletProvider extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_id' => [

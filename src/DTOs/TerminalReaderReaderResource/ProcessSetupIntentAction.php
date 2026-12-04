@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a reader action to process a setup intent
  */
-final class ProcessSetupIntentAction extends \Dmorenof\SdkRuntime\DTO
+final class ProcessSetupIntentAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'setup_intent',

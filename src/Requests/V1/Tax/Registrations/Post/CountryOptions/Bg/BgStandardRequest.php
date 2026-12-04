@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Bg;
 /**
  * standard
  */
-final class BgStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class BgStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'place_of_supply_scheme',

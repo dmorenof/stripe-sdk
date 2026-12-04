@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_stripe_account
  */
-final class MethodDetailsStripeAccount extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsStripeAccount extends \SDKGenerator\Runtime\DTO
 {
 }

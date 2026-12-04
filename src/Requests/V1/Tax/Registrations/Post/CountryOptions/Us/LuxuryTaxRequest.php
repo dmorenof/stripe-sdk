@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * luxury_tax
  */
-final class LuxuryTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class LuxuryTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

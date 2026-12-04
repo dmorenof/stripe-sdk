@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SubscriptionItems\ByItem;
 
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Delete all usage for the given subscription item. Allowed only when the current plan's `usage_type` is `metered`.

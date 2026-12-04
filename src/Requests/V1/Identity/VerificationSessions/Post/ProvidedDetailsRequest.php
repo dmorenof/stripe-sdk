@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Identity\VerificationSessions\Post;
  *
  * Details provided about the user being verified. These details might be shown to the user.
  */
-final class ProvidedDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProvidedDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $email;
     public string $phone;

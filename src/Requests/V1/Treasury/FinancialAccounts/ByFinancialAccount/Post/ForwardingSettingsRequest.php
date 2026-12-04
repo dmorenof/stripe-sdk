@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
  *
  * A different bank account where funds can be deposited/debited in order to get the closing FA's balance to $0
  */
-final class ForwardingSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ForwardingSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

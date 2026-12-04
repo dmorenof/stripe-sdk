@@ -22,7 +22,7 @@ namespace StripeSDK\DTOs\Payment;
  * - [Multiple configurations on dynamic payment methods](https://docs.stripe.com/payments/multiple-payment-method-configs)
  * - [Multiple configurations for your Connect accounts](https://docs.stripe.com/connect/multiple-payment-method-configurations)
  */
-final class MethodConfiguration extends \Dmorenof\SdkRuntime\DTO
+final class MethodConfiguration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

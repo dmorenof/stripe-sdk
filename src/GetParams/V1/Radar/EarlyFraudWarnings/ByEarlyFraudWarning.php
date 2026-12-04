@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Radar\EarlyFraudWarnings;
 
-final class ByEarlyFraudWarning extends \Dmorenof\SdkRuntime\DTO
+final class ByEarlyFraudWarning extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

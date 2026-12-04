@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\InstantPayoutsPr
 /**
  * instant_payouts_promotion_features_param
  */
-final class PromotionFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class PromotionFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $disable_stripe_user_authentication;
     public bool $external_account_collection;

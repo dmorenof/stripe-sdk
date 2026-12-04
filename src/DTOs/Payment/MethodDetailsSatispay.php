@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_satispay
  */
-final class MethodDetailsSatispay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsSatispay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

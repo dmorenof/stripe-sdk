@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSepaDebitPaymentMethodOptions
  */
-final class SepaDebitPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

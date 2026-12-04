@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Customer\BalanceResourceCashBalanceTransactionResourceAdjustedForOverdraft;
 
-final class LinkedTransactionDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class LinkedTransactionDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Customer\CashBalanceTransaction::class];
     protected const array SELECTOR = [

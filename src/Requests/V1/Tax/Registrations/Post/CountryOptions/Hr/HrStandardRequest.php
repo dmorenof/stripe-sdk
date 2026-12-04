@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Hr;
 /**
  * standard
  */
-final class HrStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class HrStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'place_of_supply_scheme',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutAlipayPaymentMethodOptions
  */
-final class AlipayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class AlipayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

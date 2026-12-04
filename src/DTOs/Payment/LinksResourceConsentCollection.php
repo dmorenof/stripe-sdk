@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceConsentCollection
  */
-final class LinksResourceConsentCollection extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceConsentCollection extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Settings related to the payment method reuse text shown in the Checkout UI.

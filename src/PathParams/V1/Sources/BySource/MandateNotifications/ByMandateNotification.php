@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Sources\BySource\MandateNotifications;
 
-final class ByMandateNotification extends \Dmorenof\SdkRuntime\DTO
+final class ByMandateNotification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mandate_notification',

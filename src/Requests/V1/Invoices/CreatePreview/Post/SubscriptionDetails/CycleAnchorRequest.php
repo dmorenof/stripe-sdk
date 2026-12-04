@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails;
 /**
  * billing_cycle_anchor_param
  */
-final class CycleAnchorRequest extends \Dmorenof\SdkRuntime\DTO
+final class CycleAnchorRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

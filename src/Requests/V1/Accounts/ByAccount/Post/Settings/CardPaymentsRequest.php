@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings;
 /**
  * card_payments_settings_specs
  */
-final class CardPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor_prefix' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ExternalAccounts\ById\Post;
  *
  * Documents that may be submitted to satisfy various informational requests.
  */
-final class ByIdDocumentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByIdDocumentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\ExternalAccounts\ById\Post\Documents\OwnershipVerificationRequest $bank_account_ownership_verification;
 }

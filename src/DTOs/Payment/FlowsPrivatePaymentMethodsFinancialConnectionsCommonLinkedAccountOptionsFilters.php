@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsFinancialConnectionsCommonLinkedAccountOptionsFilters
  */
-final class FlowsPrivatePaymentMethodsFinancialConnectionsCommonLinkedAccountOptionsFilters extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsFinancialConnectionsCommonLinkedAccountOptionsFilters extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The account subcategories to use to filter for possible accounts to link. Valid subcategories are `checking` and `savings`.

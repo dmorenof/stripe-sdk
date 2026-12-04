@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsAlipay
  */
-final class FlowsPrivatePaymentMethodsAlipay extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsAlipay extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * radar_options_with_hidden_options
  */
-final class RadarOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class RadarOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'session' => [

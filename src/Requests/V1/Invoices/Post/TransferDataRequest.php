@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\Post;
  *
  * If specified, the funds from the invoice will be transferred to the destination and the ID of the resulting transfer will be found on the invoice's charge.
  */
-final class TransferDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

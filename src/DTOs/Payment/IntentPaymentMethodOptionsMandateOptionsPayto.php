@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_mandate_options_payto
  */
-final class IntentPaymentMethodOptionsMandateOptionsPayto extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMandateOptionsPayto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'end_date' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Prices\Post;
  *
  * These fields can be used to create a new product that this price will belong to.
  */
-final class ProductDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProductDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\Post\Billing;
 /**
  * required_address
  */
-final class BillingAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

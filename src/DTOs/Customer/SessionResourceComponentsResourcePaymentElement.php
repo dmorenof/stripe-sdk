@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the Payment Element is enabled and the features it supports.
  */
-final class SessionResourceComponentsResourcePaymentElement extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourcePaymentElement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

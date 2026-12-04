@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * TransactionEntries represent individual units of money movements within a single [Transaction](https://docs.stripe.com/api#transactions).
  */
-final class TransactionEntry extends \Dmorenof\SdkRuntime\DTO
+final class TransactionEntry extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'balance_impact',

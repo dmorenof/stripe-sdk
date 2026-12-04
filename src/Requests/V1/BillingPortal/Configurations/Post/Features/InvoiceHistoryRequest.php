@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features;
 /**
  * invoice_list_param
  */
-final class InvoiceHistoryRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceHistoryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\PriorUndisputedTransactionsItem;
 
-final class DeviceFingerprintRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class DeviceFingerprintRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\DeviceFingerprintRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * Recurring
  */
-final class Recurring extends \Dmorenof\SdkRuntime\DTO
+final class Recurring extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

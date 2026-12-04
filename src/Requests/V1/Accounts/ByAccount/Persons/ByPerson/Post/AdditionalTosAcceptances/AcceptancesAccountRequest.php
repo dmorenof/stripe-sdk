@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Persons\ByPerson\Post\Additio
 /**
  * settings_terms_of_service_specs
  */
-final class AcceptancesAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptancesAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: unix-time

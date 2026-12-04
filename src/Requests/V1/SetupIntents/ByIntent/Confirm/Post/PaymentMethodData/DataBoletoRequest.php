@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class DataBoletoRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataBoletoRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tax_id',

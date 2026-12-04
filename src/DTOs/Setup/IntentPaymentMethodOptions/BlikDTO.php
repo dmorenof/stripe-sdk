@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Setup\IntentPaymentMethodOptions;
 
-final class BlikDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class BlikDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Setup\IntentPaymentMethodOptionsBlik::class, \StripeSDK\DTOs\Setup\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `blik` PaymentMethod, this hash contains details about the BLIK payment method.
  */
-final class PaymentMethodsBlikRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsBlikRequest extends \SDKGenerator\Runtime\DTO
 {
 }

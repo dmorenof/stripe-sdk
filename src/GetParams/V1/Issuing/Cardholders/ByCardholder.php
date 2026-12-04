@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Issuing\Cardholders;
 
-final class ByCardholder extends \Dmorenof\SdkRuntime\DTO
+final class ByCardholder extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

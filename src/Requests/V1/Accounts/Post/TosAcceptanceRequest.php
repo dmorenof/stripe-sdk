@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * Details on the account's acceptance of the [Stripe Services Agreement](/connect/updating-accounts#tos-acceptance). This property can only be updated for accounts where [controller.requirement_collection](/api/accounts/object#account_object-controller-requirement_collection) is `application`, which includes Custom accounts. This property defaults to a `full` service agreement when empty.
  */
-final class TosAcceptanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class TosAcceptanceRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'service_agreement' => [

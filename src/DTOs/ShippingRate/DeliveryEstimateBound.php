@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ShippingRate;
 /**
  * ShippingRateDeliveryEstimateBound
  */
-final class DeliveryEstimateBound extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryEstimateBound extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'unit',

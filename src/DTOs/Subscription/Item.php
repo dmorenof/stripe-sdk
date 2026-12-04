@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Subscription;
  * Subscription items allow you to create customer subscriptions with more than
  * one plan, making it easy to represent complex billing relationships.
  */
-final class Item extends \Dmorenof\SdkRuntime\DTO
+final class Item extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',
@@ -121,7 +121,7 @@ final class Item extends \Dmorenof\SdkRuntime\DTO
             'price' => $value instanceof \stdClass ? $this->price = new \StripeSDK\DTOs\Price($value) : parent::assignMember($name, $value),
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
             'subscription' => is_string($value) ? $this->subscription = $value : parent::assignMember($name, $value),
-            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

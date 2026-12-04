@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionSavedPaymentMethodOptions
  */
-final class PagesCheckoutSessionSavedPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionSavedPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Uses the `allow_redisplay` value of each saved payment method to filter the set presented to a returning customer. By default, only saved payment methods with ’allow_redisplay: ‘always’ are shown in Checkout.

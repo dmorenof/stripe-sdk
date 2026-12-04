@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * EmailSent
  */
-final class EmailSent extends \Dmorenof\SdkRuntime\DTO
+final class EmailSent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email_sent_at',

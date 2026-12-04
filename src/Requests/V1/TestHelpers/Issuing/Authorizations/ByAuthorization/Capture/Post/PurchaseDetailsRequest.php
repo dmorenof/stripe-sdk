@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
  *
  * Additional purchase information that is optionally provided by the merchant.
  */
-final class PurchaseDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PurchaseDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

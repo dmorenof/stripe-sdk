@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Persons\ByPerson\Post\Documen
 /**
  * documents_param
  */
-final class DocumentsVisaRequest extends \Dmorenof\SdkRuntime\DTO
+final class DocumentsVisaRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\Accounts\ByAccount\Persons\ByPerson\Post\Documents\Visa\VisaFilesCollection $files;
 }

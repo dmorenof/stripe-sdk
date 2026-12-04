@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\CollectInputs\Post\Inp
 /**
  * selection_params
  */
-final class InputsItemSelectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class InputsItemSelectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'choices',

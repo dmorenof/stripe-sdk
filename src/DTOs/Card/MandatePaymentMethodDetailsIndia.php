@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Card;
 /**
  * card_mandate_payment_method_details_india
  */
-final class MandatePaymentMethodDetailsIndia extends \Dmorenof\SdkRuntime\DTO
+final class MandatePaymentMethodDetailsIndia extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The reason why the mandate has an `inactive` status. This field is only populated if the mandate is inactive.

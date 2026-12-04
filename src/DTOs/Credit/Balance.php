@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Credit;
 /**
  * CreditBalance
  */
-final class Balance extends \Dmorenof\SdkRuntime\DTO
+final class Balance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available_balance',

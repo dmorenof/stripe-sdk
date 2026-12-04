@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\ByPerson\Post;
  *
  * Demographic data related to the person.
  */
-final class CfpbDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class CfpbDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'self_identified_gender' => [

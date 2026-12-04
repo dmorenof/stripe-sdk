@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class DataCryptoRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataCryptoRequest extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Terminal;
  * A Configurations object represents how features should be configured for terminal readers.
  * For information about how to use it, see the [Terminal configurations documentation](https://docs.stripe.com/terminal/fleet/configurations-overview).
  */
-final class Configuration extends \Dmorenof\SdkRuntime\DTO
+final class Configuration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

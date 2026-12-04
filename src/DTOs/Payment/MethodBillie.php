@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_billie
  */
-final class MethodBillie extends \Dmorenof\SdkRuntime\DTO
+final class MethodBillie extends \SDKGenerator\Runtime\DTO
 {
 }

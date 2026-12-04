@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\ByCard\Post\Shipping;
 /**
  * required_address
  */
-final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

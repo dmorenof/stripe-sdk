@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Charges\ByCharge\Refund\Post;
 
-final class RefundMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class RefundMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\RefundMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\RefundMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

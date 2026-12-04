@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\ShippingOptionsItem\Shipp
 /**
  * fixed_amount
  */
-final class FixedAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class FixedAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

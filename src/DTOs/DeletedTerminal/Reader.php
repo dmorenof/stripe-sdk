@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\DeletedTerminal;
 /**
  * TerminalReaderDeletedReader
  */
-final class Reader extends \Dmorenof\SdkRuntime\DTO
+final class Reader extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

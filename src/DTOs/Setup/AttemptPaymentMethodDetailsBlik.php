@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_blik
  */
-final class AttemptPaymentMethodDetailsBlik extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsBlik extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

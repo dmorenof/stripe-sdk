@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_sunbit
  */
-final class MethodOptionsSunbit extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsSunbit extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

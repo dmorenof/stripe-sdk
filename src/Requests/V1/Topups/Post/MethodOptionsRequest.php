@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Topups\Post;
  *
  * Payment method-specific configuration for this top-up.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Topups\Post\PaymentMethodOptions\BankAccountRequest $us_bank_account;
 }

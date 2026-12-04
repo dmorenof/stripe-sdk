@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountDeclineChargeOn
  */
-final class DeclineChargeOn extends \Dmorenof\SdkRuntime\DTO
+final class DeclineChargeOn extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'avs_failure',

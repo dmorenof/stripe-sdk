@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a reader action to collect a payment method
  */
-final class CollectPaymentMethodAction extends \Dmorenof\SdkRuntime\DTO
+final class CollectPaymentMethodAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_intent',

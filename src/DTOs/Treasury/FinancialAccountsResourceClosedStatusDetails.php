@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryFinancialAccountsResourceClosedStatusDetails
  */
-final class FinancialAccountsResourceClosedStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceClosedStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reasons',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceComputed
  */
-final class Computed extends \Dmorenof\SdkRuntime\DTO
+final class Computed extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'upfront',

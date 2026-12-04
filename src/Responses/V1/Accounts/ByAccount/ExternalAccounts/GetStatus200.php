@@ -7,7 +7,7 @@ namespace StripeSDK\Responses\V1\Accounts\ByAccount\ExternalAccounts;
 /**
  * ExternalAccountList
  */
-final class GetStatus200 extends \Dmorenof\SdkRuntime\DTO
+final class GetStatus200 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

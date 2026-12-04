@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\ByPerson\Post;
  *
  * The Kanji variation of the person's address (Japan only).
  */
-final class AddressKanjiRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressKanjiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

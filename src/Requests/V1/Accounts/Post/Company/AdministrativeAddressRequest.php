@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Company;
 /**
  * address_specs
  */
-final class AdministrativeAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdministrativeAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

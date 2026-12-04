@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Climate;
  * A Climate product represents a type of carbon removal unit available for reservation.
  * You can retrieve it to see the current price and availability.
  */
-final class Product extends \Dmorenof\SdkRuntime\DTO
+final class Product extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',
@@ -100,7 +100,7 @@ final class Product extends \Dmorenof\SdkRuntime\DTO
             'metric_tons_available' => is_string($value) ? $this->metric_tons_available = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Climate\Product\ObjectEnum::from($value) : parent::assignMember($name, $value),
-            'suppliers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->suppliers = new \StripeSDK\Collections\Climate\Product\SuppliersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Climate\Supplier::class)) : parent::assignMember($name, $value),
+            'suppliers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->suppliers = new \StripeSDK\Collections\Climate\Product\SuppliersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Climate\Supplier::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

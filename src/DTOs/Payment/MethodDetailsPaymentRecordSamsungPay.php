@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_samsung_pay
  */
-final class MethodDetailsPaymentRecordSamsungPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordSamsungPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

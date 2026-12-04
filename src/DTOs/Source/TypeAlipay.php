@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeAlipay extends \Dmorenof\SdkRuntime\DTO
+final class TypeAlipay extends \SDKGenerator\Runtime\DTO
 {
     public ?string $data_string;
     public ?string $native_url;

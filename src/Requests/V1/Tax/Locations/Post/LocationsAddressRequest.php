@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Locations\Post;
  *
  * The physical address of the tax location.
  */
-final class LocationsAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class LocationsAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

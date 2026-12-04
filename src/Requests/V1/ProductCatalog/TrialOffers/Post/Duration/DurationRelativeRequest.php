@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ProductCatalog\TrialOffers\Post\Duration;
 /**
  * trial_offer_duration_relative_param
  */
-final class DurationRelativeRequest extends \Dmorenof\SdkRuntime\DTO
+final class DurationRelativeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'iterations',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ArrivalDateDTOVariant1;
 /**
  * range_query_specs
  */
-final class DateDTOVariant1DTO extends \Dmorenof\SdkRuntime\DTO
+final class DateDTOVariant1DTO extends \SDKGenerator\Runtime\DTO
 {
     public int $gt;
     public int $gte;

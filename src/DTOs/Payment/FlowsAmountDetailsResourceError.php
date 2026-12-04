@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsResourceError
  */
-final class FlowsAmountDetailsResourceError extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsResourceError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'message' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Climate\Orders;
 
-final class ByOrder extends \Dmorenof\SdkRuntime\DTO
+final class ByOrder extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

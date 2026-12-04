@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentMethodConfigBizPaymentMethodConfigurationDetails
  */
-final class MethodConfigBizPaymentMethodConfigurationDetails extends \Dmorenof\SdkRuntime\DTO
+final class MethodConfigBizPaymentMethodConfigurationDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

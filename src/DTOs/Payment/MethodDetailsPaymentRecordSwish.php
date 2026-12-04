@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_swish
  */
-final class MethodDetailsPaymentRecordSwish extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordSwish extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

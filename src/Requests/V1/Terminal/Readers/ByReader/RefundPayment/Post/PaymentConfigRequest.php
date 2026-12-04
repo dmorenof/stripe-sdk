@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\RefundPayment\Post;
  *
  * Configuration overrides for this refund, such as customer cancellation settings.
  */
-final class PaymentConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enable_customer_cancellation;
 

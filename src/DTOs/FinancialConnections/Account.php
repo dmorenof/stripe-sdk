@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections;
  *
  * A Financial Connections Account represents an account that exists outside of Stripe, to which you have been granted some degree of access.
  */
-final class Account extends \Dmorenof\SdkRuntime\DTO
+final class Account extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'category',
@@ -165,7 +165,7 @@ final class Account extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'account_holder' => $value === null || $value instanceof \stdClass ? $this->account_holder = $value === null ? null : new \StripeSDK\DTOs\BankConnectionsResource\Accountholder($value) : parent::assignMember($name, $value),
-            'account_numbers' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->account_numbers = $value === null ? null : new \StripeSDK\Collections\FinancialConnections\Account\AccountNumbersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\BankConnectionsResource\AccountNumberDetails::class)) : parent::assignMember($name, $value),
+            'account_numbers' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->account_numbers = $value === null ? null : new \StripeSDK\Collections\FinancialConnections\Account\AccountNumbersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\BankConnectionsResource\AccountNumberDetails::class)) : parent::assignMember($name, $value),
             'balance' => $value === null || $value instanceof \stdClass ? $this->balance = $value === null ? null : new \StripeSDK\DTOs\BankConnectionsResource\Balance($value) : parent::assignMember($name, $value),
             'balance_refresh' => $value === null || $value instanceof \stdClass ? $this->balance_refresh = $value === null ? null : new \StripeSDK\DTOs\BankConnectionsResource\BalanceRefresh($value) : parent::assignMember($name, $value),
             'category' => is_string($value) ? $this->category = \StripeSDK\Enums\FinancialConnections\Account\CategoryEnum::from($value) : parent::assignMember($name, $value),

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Checkout\Sessions\BySession\Post;
 
-final class ShippingOptionsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ShippingOptionsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\ShippingOptionsRequestVariant1Array\OptionsVariant1Collection::class, \StripeSDK\Enums\ShippingOptionsRequestVariant2\OptionsVariant2Enum::class];
     protected const array SELECTOR = [

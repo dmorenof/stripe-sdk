@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountBusinessProfile
  */
-final class BusinessProfile extends \Dmorenof\SdkRuntime\DTO
+final class BusinessProfile extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'mcc' => [

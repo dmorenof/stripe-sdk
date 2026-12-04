@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFleetFuelPriceData
  */
-final class TransactionFleetFuelPriceData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFleetFuelPriceData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Gross fuel amount that should equal Fuel Volume multiplied by Fuel Unit Cost, inclusive of taxes.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsAfterCompletionHostedConfirmation
  */
-final class FlowsAfterCompletionHostedConfirmation extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAfterCompletionHostedConfirmation extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_message' => [

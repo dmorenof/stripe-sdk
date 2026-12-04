@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_acss_debit
  */
-final class AttemptPaymentMethodDetailsAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsAcssDebit extends \SDKGenerator\Runtime\DTO
 {
 }

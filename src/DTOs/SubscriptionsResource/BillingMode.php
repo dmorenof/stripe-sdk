@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * The billing mode of the subscription.
  */
-final class BillingMode extends \Dmorenof\SdkRuntime\DTO
+final class BillingMode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

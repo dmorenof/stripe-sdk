@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_crypto
  */
-final class MethodCrypto extends \Dmorenof\SdkRuntime\DTO
+final class MethodCrypto extends \SDKGenerator\Runtime\DTO
 {
 }

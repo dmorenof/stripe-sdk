@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutTwintPaymentMethodOptions
  */
-final class TwintPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class TwintPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutAcssDebitMandateOptions
  */
-final class AcssDebitMandateOptions extends \Dmorenof\SdkRuntime\DTO
+final class AcssDebitMandateOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_mandate_url' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details specific to the individual network.
  */
-final class NetworkDetails extends \Dmorenof\SdkRuntime\DTO
+final class NetworkDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\ThreeDSecureStandaloneResource\CartesBancaires $cartes_bancaires;
 

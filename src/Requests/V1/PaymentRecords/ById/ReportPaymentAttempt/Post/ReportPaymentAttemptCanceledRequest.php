@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post;
  *
  * Information about the payment attempt cancelation.
  */
-final class ReportPaymentAttemptCanceledRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportPaymentAttemptCanceledRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'canceled_at',

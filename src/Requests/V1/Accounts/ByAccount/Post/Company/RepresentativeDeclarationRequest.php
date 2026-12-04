@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Company;
 /**
  * company_representative_declaration
  */
-final class RepresentativeDeclarationRequest extends \Dmorenof\SdkRuntime\DTO
+final class RepresentativeDeclarationRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'user_agent' => [

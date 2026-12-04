@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class RevolutPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

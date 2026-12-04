@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_kr_card
  */
-final class MethodDetailsKrCard extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsKrCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

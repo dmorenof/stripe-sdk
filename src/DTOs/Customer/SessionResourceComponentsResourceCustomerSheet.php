@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the customer sheet is enabled and the features it supports.
  */
-final class SessionResourceComponentsResourceCustomerSheet extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceCustomerSheet extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

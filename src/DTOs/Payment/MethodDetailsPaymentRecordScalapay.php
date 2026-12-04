@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_scalapay
  */
-final class MethodDetailsPaymentRecordScalapay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordScalapay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

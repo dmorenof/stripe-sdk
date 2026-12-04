@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BankAccountRequestVariant1\Documents;
 /**
  * documents_param
  */
-final class OwnershipVerificationRequest extends \Dmorenof\SdkRuntime\DTO
+final class OwnershipVerificationRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequestVariant1\Documents\BankAccountOwnershipVerification\VerificationFilesCollection $files;
 

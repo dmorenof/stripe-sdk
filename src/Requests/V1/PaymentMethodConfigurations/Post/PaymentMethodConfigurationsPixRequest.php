@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * Pix is a payment method popular in Brazil. When paying with Pix, customers authenticate and approve payments by scanning a QR code in their preferred banking app. Check this [page](https://docs.stripe.com/payments/pix) for more details.
  */
-final class PaymentMethodConfigurationsPixRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsPixRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Pix\DisplayPreferenceRequest $display_preference;
 }

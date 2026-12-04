@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvide
 /**
  * shipping_address
  */
-final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\PriorUndisputedTransactionsItem\ShippingAddress\AddressCityRequest $city;
     public \StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\PriorUndisputedTransactionsItem\ShippingAddress\AddressCountryRequest $country;

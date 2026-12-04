@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\WechatPayRequestVariant1;
 /**
  * payment_method_options_param
  */
-final class PayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'app_id' => [

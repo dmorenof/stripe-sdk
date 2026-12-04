@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsCardDetailsAPIResourceEnterpriseFeaturesOvercaptureOvercapture
  */
-final class FlowsPrivatePaymentMethodsCardDetailsApiResourceEnterpriseFeaturesOvercaptureOvercapture extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsCardDetailsApiResourceEnterpriseFeaturesOvercaptureOvercapture extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'maximum_amount_capturable',

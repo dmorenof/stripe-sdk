@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionLodgingData
  */
-final class TransactionLodgingData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionLodgingData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time of checking into the lodging.

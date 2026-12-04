@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\TaxAmountsRequest2Variant1Item;
 /**
  * tax_rate_data_param
  */
-final class RateDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class RateDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'display_name',

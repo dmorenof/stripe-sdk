@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_card_wallet
  */
-final class MethodDetailsCardWallet extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsCardWallet extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

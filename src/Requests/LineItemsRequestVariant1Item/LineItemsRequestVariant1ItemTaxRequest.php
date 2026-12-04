@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\LineItemsRequestVariant1Item;
 /**
  * amount_details_line_item_tax_param
  */
-final class LineItemsRequestVariant1ItemTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequestVariant1ItemTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'total_tax_amount',

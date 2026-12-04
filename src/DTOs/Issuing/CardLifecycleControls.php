@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardLifecycleControls
  */
-final class CardLifecycleControls extends \Dmorenof\SdkRuntime\DTO
+final class CardLifecycleControls extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cancel_after',

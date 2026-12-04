@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_nz_bank_account
  */
-final class AttemptPaymentMethodDetailsNzBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsNzBankAccount extends \SDKGenerator\Runtime\DTO
 {
 }

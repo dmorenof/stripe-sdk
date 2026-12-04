@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains the features the mobile payment element supports.
  */
-final class SessionResourceComponentsResourceMobilePaymentElementResourceFeatures extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceMobilePaymentElementResourceFeatures extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A list of [`allow_redisplay`](https://docs.stripe.com/api/payment_methods/object#payment_method_object-allow_redisplay) values that controls which saved payment methods the mobile payment element displays by filtering to only show payment methods with an `allow_redisplay` value that is present in this list.

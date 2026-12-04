@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationAuthenticationExemption
  */
-final class AuthorizationAuthenticationExemption extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationAuthenticationExemption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'claimed_by',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TopupResourceUSBankAccount
  */
-final class TopupResourceUsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class TopupResourceUsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'network',

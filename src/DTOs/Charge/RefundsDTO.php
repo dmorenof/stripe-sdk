@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Charge;
  *
  * A list of refunds that have been applied to the charge.
  */
-final class RefundsDTO extends \Dmorenof\SdkRuntime\DTO
+final class RefundsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',
@@ -56,7 +56,7 @@ final class RefundsDTO extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Charge\Refunds\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
+            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Charge\Refunds\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
             'has_more' => is_bool($value) ? $this->has_more = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Charge\Refunds\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

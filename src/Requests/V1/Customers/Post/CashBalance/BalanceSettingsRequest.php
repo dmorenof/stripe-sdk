@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\Post\CashBalance;
 /**
  * balance_settings_param
  */
-final class BalanceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BalanceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Customers\Post\CashBalance\Settings\ReconciliationModeEnum $reconciliation_mode;
 

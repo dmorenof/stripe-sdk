@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * tax_amount_with_tax_rate_param
  */
-final class AmountsDTOVariant1DTO extends \Dmorenof\SdkRuntime\DTO
+final class AmountsDTOVariant1DTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

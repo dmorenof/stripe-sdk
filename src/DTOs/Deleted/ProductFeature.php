@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Deleted;
 /**
  * DeletedProductFeature
  */
-final class ProductFeature extends \Dmorenof\SdkRuntime\DTO
+final class ProductFeature extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

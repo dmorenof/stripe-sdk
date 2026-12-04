@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * ABA Records contain U.S. bank account details per the ABA format.
  */
-final class FinancialAccountsResourceAbaRecord extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceAbaRecord extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_holder_name',

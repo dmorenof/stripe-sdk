@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Disputes and fraud](https://docs.stripe.com/disputes)
  */
-final class Dispute extends \Dmorenof\SdkRuntime\DTO
+final class Dispute extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -125,7 +125,7 @@ final class Dispute extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'amount' => is_int($value) ? $this->amount = $value : parent::assignMember($name, $value),
-            'balance_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->balance_transactions = new \StripeSDK\Collections\Dispute\BalanceTransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Transaction::class)) : parent::assignMember($name, $value),
+            'balance_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->balance_transactions = new \StripeSDK\Collections\Dispute\BalanceTransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Transaction::class)) : parent::assignMember($name, $value),
             'created' => is_int($value) ? $this->created = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'evidence' => $value instanceof \stdClass ? $this->evidence = new \StripeSDK\DTOs\Dispute\Evidence($value) : parent::assignMember($name, $value),

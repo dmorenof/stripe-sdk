@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedFinancialAccountTransactionsFeatures
  */
-final class FinancialAccountTransactionsFeatures extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountTransactionsFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'card_spend_dispute_management',

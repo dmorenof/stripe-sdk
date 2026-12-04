@@ -13,7 +13,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * If a [Customer](https://docs.stripe.com/api/customers) is created or provided, the names can be saved to the Customer object as well.
  */
-final class NameCollectionRequest extends \Dmorenof\SdkRuntime\DTO
+final class NameCollectionRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\NameCollection\CollectionBusinessRequest $business;
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\NameCollection\CollectionIndividualRequest $individual;

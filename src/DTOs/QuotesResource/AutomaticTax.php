@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceAutomaticTax
  */
-final class AutomaticTax extends \Dmorenof\SdkRuntime\DTO
+final class AutomaticTax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

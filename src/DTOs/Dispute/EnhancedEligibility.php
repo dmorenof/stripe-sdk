@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEnhancedEligibility
  */
-final class EnhancedEligibility extends \Dmorenof\SdkRuntime\DTO
+final class EnhancedEligibility extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Dispute\EnhancedEligibilityMastercardCompliance $mastercard_compliance;
     public \StripeSDK\DTOs\Dispute\EnhancedEligibilityVisaCompellingEvidence3 $visa_compelling_evidence_3;

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * The branding settings for the Checkout Session. This parameter is not allowed if ui_mode is `elements`.
  */
-final class BrandingSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BrandingSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'display_name' => [

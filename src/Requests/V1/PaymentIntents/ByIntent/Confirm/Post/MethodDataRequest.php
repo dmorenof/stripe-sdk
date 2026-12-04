@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post;
  * in the [payment_method](https://docs.stripe.com/api/payment_intents/object#payment_intent_object-payment_method)
  * property on the PaymentIntent.
  */
-final class MethodDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

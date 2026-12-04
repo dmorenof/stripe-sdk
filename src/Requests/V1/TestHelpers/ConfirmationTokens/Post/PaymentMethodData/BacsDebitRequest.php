@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class BacsDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_number' => [

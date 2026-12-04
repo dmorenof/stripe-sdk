@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `payto` PaymentMethod, this hash contains details about the PayTo payment method.
  */
-final class PaymentMethodsPaytoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsPaytoRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_number' => [

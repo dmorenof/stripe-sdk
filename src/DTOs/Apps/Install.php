@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Apps;
  * that the app's latest version requests but the account has not authorized yet. Use the Install API to
  * install, reauthorize, and uninstall apps, and to check the state of existing installs.
  */
-final class Install extends \Dmorenof\SdkRuntime\DTO
+final class Install extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionSchedulesResourceDefaultSettings
  */
-final class SchedulesResourceDefaultSettings extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesResourceDefaultSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_cycle_anchor',

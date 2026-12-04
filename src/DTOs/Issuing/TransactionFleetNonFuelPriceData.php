@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFleetNonFuelPriceData
  */
-final class TransactionFleetNonFuelPriceData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFleetNonFuelPriceData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Gross non-fuel amount that should equal the sum of the line items, inclusive of taxes.

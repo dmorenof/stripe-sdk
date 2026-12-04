@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\InvoiceCreation;
 /**
  * invoice_settings_params
  */
-final class InvoiceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Coupons\Post;
  *
  * A hash containing directions for what this Coupon will apply discounts to.
  */
-final class AppliesToRequest extends \Dmorenof\SdkRuntime\DTO
+final class AppliesToRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\Account\CapabilityFutureRequirements\CurrentlyDueCollection $products;
 

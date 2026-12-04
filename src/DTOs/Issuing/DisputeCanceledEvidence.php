@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingDisputeCanceledEvidence
  */
-final class DisputeCanceledEvidence extends \Dmorenof\SdkRuntime\DTO
+final class DisputeCanceledEvidence extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'cancellation_reason' => [

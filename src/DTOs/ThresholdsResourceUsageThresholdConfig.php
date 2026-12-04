@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * The usage threshold alert configuration enables setting up alerts for when a certain usage threshold on a specific meter is crossed.
  */
-final class ThresholdsResourceUsageThresholdConfig extends \Dmorenof\SdkRuntime\DTO
+final class ThresholdsResourceUsageThresholdConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'gte',
@@ -37,7 +37,7 @@ final class ThresholdsResourceUsageThresholdConfig extends \Dmorenof\SdkRuntime\
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'filters' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->filters = $value === null ? null : new \StripeSDK\Collections\ThresholdsResourceUsageThresholdConfig\FiltersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ThresholdsResourceUsageAlertFilter::class)) : parent::assignMember($name, $value),
+            'filters' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->filters = $value === null ? null : new \StripeSDK\Collections\ThresholdsResourceUsageThresholdConfig\FiltersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ThresholdsResourceUsageAlertFilter::class)) : parent::assignMember($name, $value),
             'gte' => is_int($value) ? $this->gte = $value : parent::assignMember($name, $value),
             'recurrence' => is_string($value) ? $this->recurrence = \StripeSDK\Enums\ThresholdsResourceUsageThresholdConfig\RecurrenceEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Post;
  *
  * Balance information and default balance settings for this customer.
  */
-final class CashBalanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class CashBalanceRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Customers\ByCustomer\Post\CashBalance\BalanceSettingsRequest $settings;
 }

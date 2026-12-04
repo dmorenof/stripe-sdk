@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\Meters\Post;
  *
  * The default settings to aggregate a meter's events with.
  */
-final class DefaultAggregationRequest extends \Dmorenof\SdkRuntime\DTO
+final class DefaultAggregationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'formula',

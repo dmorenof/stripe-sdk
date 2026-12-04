@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceStatusTransitions
  */
-final class StatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class StatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time that the invoice draft was finalized.

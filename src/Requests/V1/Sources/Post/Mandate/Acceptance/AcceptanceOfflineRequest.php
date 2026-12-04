@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Sources\Post\Mandate\Acceptance;
 /**
  * mandate_offline_acceptance_params
  */
-final class AcceptanceOfflineRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptanceOfflineRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contact_email',

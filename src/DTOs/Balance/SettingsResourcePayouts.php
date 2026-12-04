@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourcePayouts
  */
-final class SettingsResourcePayouts extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourcePayouts extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

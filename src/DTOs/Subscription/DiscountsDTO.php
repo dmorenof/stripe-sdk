@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Subscription;
 
-final class DiscountsDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class DiscountsDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Discount::class];
     protected const array SELECTOR = [

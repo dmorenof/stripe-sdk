@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsKlarnaRequest2Variant1SubscriptionsRequestVa
 /**
  * subscription_param
  */
-final class SubscriptionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

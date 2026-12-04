@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * SecretServiceResourceScope
  */
-final class SecretServiceResourceScope extends \Dmorenof\SdkRuntime\DTO
+final class SecretServiceResourceScope extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

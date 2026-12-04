@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\QuotesResource;
  *
  * The billing mode of the quote.
  */
-final class SubscriptionDataBillingMode extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionDataBillingMode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

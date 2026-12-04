@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceBalanceAPIResourceCreditBalance
  */
-final class BalanceApiResourceCreditBalance extends \Dmorenof\SdkRuntime\DTO
+final class BalanceApiResourceCreditBalance extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The credit that has been used by the account holder.

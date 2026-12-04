@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingAuthorizationFraudChallenge
  */
-final class AuthorizationFraudChallenge extends \Dmorenof\SdkRuntime\DTO
+final class AuthorizationFraudChallenge extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',

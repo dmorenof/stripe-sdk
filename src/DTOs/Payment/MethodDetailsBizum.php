@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_bizum
  */
-final class MethodDetailsBizum extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsBizum extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

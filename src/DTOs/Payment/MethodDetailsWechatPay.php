@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_wechat_pay
  */
-final class MethodDetailsWechatPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsWechatPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

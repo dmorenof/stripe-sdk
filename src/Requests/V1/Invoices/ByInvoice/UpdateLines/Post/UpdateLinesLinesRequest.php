@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\UpdateLines\Post;
 /**
  * lines_data_param
  */
-final class UpdateLinesLinesRequest extends \Dmorenof\SdkRuntime\DTO
+final class UpdateLinesLinesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

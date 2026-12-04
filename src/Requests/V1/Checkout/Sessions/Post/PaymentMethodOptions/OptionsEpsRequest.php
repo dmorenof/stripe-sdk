@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsEpsRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsEpsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Eps\FutureUsageEnum $setup_future_usage;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * Cards are a popular way for consumers and businesses to pay online or in person. Stripe supports global and local card networks.
  */
-final class PaymentMethodConfigurationsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Card\DisplayPreferenceRequest $display_preference;
 }

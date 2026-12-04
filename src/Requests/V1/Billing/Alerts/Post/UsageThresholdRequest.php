@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\Alerts\Post;
  *
  * The configuration of the usage threshold.
  */
-final class UsageThresholdRequest extends \Dmorenof\SdkRuntime\DTO
+final class UsageThresholdRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'gte',

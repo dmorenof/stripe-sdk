@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
 /**
  * fleet_reported_breakdown_specs
  */
-final class ReportedBreakdownRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportedBreakdownRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorization\Capture\Post\PurchaseDetails\Fleet\ReportedBreakdown\BreakdownFuelRequest $fuel;
     public \StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorization\Capture\Post\PurchaseDetails\Fleet\ReportedBreakdown\NonFuelRequest $non_fuel;

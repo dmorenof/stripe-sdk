@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\Post;
  *
  * Settings for the cost of shipping for this invoice.
  */
-final class ShippingCostRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingCostRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'shipping_rate' => [

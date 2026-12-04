@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsKlarnaRequest3Variant1SubscriptionsRequestVa
 /**
  * subscription_next_billing_param
  */
-final class NextBillingRequest extends \Dmorenof\SdkRuntime\DTO
+final class NextBillingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * automatic_transfer_rule
  */
-final class ValueVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ValueVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payout_method',

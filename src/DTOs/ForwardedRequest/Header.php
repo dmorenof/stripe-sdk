@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ForwardedRequest;
  *
  * Header data.
  */
-final class Header extends \Dmorenof\SdkRuntime\DTO
+final class Header extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

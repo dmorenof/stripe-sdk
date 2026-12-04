@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardShippingAddressValidation
  */
-final class CardShippingAddressValidation extends \Dmorenof\SdkRuntime\DTO
+final class CardShippingAddressValidation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mode',

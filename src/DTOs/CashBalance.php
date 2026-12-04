@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * A customer's `Cash balance` represents real funds. Customers can add funds to their cash balance by sending a bank transfer. These funds can be used for payment and can eventually be paid out to your bank account.
  */
-final class CashBalance extends \Dmorenof\SdkRuntime\DTO
+final class CashBalance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

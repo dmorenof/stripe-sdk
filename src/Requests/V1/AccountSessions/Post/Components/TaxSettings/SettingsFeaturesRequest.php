@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\TaxSettings;
 /**
  * base_features_param
  */
-final class SettingsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
 }

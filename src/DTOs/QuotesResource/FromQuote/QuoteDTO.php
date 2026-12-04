@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\QuotesResource\FromQuote;
 
-final class QuoteDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class QuoteDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Quote::class];
     protected const array SELECTOR = [

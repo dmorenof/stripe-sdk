@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post;
  *
  * Details about the customer associated with the payment evaluation.
  */
-final class CustomerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer' => [

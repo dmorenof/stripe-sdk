@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Represents the entities that the billing schedule applies to.
  */
-final class BillingSchedulesAppliesTo extends \Dmorenof\SdkRuntime\DTO
+final class BillingSchedulesAppliesTo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

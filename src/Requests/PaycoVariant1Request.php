@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class PaycoVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PaycoVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsPaycoRequestVariant1\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\OptionsPaycoRequestVariant1\FutureUsageEnum $setup_future_usage;

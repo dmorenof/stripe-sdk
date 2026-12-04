@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_acss_debit
  */
-final class AcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class AcssDebit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_schedule',

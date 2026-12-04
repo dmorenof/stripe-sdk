@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\AfterExpiration;
 /**
  * recovery_params
  */
-final class ExpirationRecoveryRequest extends \Dmorenof\SdkRuntime\DTO
+final class ExpirationRecoveryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

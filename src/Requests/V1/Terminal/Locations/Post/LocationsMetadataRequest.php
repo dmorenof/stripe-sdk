@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Terminal\Locations\Post;
 
-final class LocationsMetadataRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class LocationsMetadataRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\LocationsMetadataRequestVariant1Map\Variant1MapRequest::class, \StripeSDK\Enums\LocationsMetadataRequestVariant2\MetadataVariant2Enum::class];
     protected const array SELECTOR = [

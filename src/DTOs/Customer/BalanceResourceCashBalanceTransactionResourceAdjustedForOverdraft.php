@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * CustomerBalanceResourceCashBalanceTransactionResourceAdjustedForOverdraft
  */
-final class BalanceResourceCashBalanceTransactionResourceAdjustedForOverdraft extends \Dmorenof\SdkRuntime\DTO
+final class BalanceResourceCashBalanceTransactionResourceAdjustedForOverdraft extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'balance_transaction',

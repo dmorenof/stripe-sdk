@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post;
  *
  * Payment-method-specific configuration for this ConfirmationToken.
  */
-final class MethodOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMethodOptions\OptionsCardRequest $card;
 }

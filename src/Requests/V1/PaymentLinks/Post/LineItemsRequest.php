@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post;
 /**
  * line_items_create_params
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'quantity',

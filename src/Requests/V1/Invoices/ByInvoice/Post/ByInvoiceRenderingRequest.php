@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post;
  *
  * The rendering-related settings that control how invoices render in customer-facing interfaces such as the PDF or hosted invoice page.
  */
-final class ByInvoiceRenderingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByInvoiceRenderingRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'template' => [

@@ -10,7 +10,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post;
  * The parameters that you can use to automatically create a Transfer.
  * Learn more about the [use case for connected accounts](https://docs.stripe.com/payments/connected-accounts).
  */
-final class TransferDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination',

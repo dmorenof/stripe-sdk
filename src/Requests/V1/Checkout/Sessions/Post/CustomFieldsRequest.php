@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
 /**
  * custom_field_param
  */
-final class CustomFieldsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

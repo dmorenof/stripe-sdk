@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_us_bank_account
  */
-final class MethodDetailsUsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsUsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_name' => [

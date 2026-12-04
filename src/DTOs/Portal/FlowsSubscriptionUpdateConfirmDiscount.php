@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsSubscriptionUpdateConfirmDiscount
  */
-final class FlowsSubscriptionUpdateConfirmDiscount extends \Dmorenof\SdkRuntime\DTO
+final class FlowsSubscriptionUpdateConfirmDiscount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'coupon' => [

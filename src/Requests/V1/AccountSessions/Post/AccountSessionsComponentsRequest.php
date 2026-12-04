@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post;
  *
  * Each key of the dictionary represents an embedded component, and each embedded component maps to its configuration (e.g. whether it has been enabled or not).
  */
-final class AccountSessionsComponentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountSessionsComponentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\AccountSessions\Post\Components\AccountManagementRequest $account_management;
     public \StripeSDK\Requests\V1\AccountSessions\Post\Components\AccountOnboardingRequest $account_onboarding;

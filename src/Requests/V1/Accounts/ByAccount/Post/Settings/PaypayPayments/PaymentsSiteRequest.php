@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\PaypayPayments;
 /**
  * paypay_site_specs
  */
-final class PaymentsSiteRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsSiteRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\PaypayPayments\Site\SiteAccessibleRequest $accessible;
     public \StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\PaypayPayments\Site\InDevelopmentRequest $in_development;

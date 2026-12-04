@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Payment;
  *
  * Related guides: [Payment Methods](https://docs.stripe.com/payments/payment-methods) and [More Payment Scenarios](https://docs.stripe.com/payments/more-payment-scenarios).
  */
-final class Method extends \Dmorenof\SdkRuntime\DTO
+final class Method extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_details',

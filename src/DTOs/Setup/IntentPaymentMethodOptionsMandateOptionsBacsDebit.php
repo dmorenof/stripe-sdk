@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_mandate_options_bacs_debit
  */
-final class IntentPaymentMethodOptionsMandateOptionsBacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMandateOptionsBacsDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference_prefix' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ProductCatalog\TrialOffers\Post;
  *
  * Duration of one service period of the trial.
  */
-final class TrialOffersDurationRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrialOffersDurationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

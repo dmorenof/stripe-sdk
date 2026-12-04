@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\Post\Shipping;
 /**
  * address_validation_param
  */
-final class AddressValidationRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressValidationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mode',

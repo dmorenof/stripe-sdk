@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions;
 /**
  * setup_intent_payment_method_options_param
  */
-final class OptionsPixRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsPixRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Pix\MandateOptionsRequest $mandate_options;
 }

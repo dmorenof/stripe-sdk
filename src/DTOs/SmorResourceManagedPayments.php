@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * SmorResourceManagedPayments
  */
-final class SmorResourceManagedPayments extends \Dmorenof\SdkRuntime\DTO
+final class SmorResourceManagedPayments extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

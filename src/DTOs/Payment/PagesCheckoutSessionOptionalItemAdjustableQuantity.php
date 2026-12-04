@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionOptionalItemAdjustableQuantity
  */
-final class PagesCheckoutSessionOptionalItemAdjustableQuantity extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionOptionalItemAdjustableQuantity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

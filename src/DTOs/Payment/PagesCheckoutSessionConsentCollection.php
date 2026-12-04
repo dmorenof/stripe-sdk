@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionConsentCollection
  */
-final class PagesCheckoutSessionConsentCollection extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionConsentCollection extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If set to `hidden`, it will hide legal text related to the reuse of a payment method.

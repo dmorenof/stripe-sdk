@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post;
  *
  * Information for the person this token represents.
  */
-final class TokensPersonRequest extends \Dmorenof\SdkRuntime\DTO
+final class TokensPersonRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'first_name' => [

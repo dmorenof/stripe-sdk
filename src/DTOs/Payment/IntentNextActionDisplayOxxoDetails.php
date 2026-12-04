@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionDisplayOxxoDetails
  */
-final class IntentNextActionDisplayOxxoDetails extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionDisplayOxxoDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'hosted_voucher_url' => [

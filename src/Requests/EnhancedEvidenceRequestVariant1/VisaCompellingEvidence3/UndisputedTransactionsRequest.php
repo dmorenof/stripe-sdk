@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvide
 /**
  * visa_compelling_evidence3_prior_undisputed_transaction
  */
-final class UndisputedTransactionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class UndisputedTransactionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'charge',

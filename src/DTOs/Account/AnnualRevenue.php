@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountAnnualRevenue
  */
-final class AnnualRevenue extends \Dmorenof\SdkRuntime\DTO
+final class AnnualRevenue extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fiscal_year_end' => [

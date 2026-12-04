@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingBillResourceInvoicingParentsInvoiceQuoteParent
  */
-final class BillResourceInvoicingParentsInvoiceQuoteParent extends \Dmorenof\SdkRuntime\DTO
+final class BillResourceInvoicingParentsInvoiceQuoteParent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'quote',

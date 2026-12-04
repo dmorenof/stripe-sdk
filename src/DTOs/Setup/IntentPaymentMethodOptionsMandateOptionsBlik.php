@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_mandate_options_blik
  */
-final class IntentPaymentMethodOptionsMandateOptionsBlik extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMandateOptionsBlik extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Date at which the mandate expires.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\IntentPaymentMethodOptions;
 
-final class AlipayDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class AlipayDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Payment\MethodOptionsAlipay::class, \StripeSDK\DTOs\Payment\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

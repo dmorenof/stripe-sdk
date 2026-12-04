@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Reporting\ReportRuns\Post;
  *
  * Parameters specifying how the report should be run. Different Report Types have different required and optional parameters, listed in the [API Access to Reports](https://docs.stripe.com/reporting/statements/api) documentation.
  */
-final class ReportRunsParametersRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportRunsParametersRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reporting_category' => [

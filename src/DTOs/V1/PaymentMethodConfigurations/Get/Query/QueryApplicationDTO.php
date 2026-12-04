@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\V1\PaymentMethodConfigurations\Get\Query;
 
-final class QueryApplicationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class QueryApplicationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\ApplicationDTOVariant2Enum::class];
     protected const array SELECTOR = [

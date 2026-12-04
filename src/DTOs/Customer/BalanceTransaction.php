@@ -14,7 +14,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * Related guide: [Customer balance](https://docs.stripe.com/billing/customer/balance)
  */
-final class BalanceTransaction extends \Dmorenof\SdkRuntime\DTO
+final class BalanceTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

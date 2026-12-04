@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\NameCollectionRequestVariant1;
 /**
  * name_collection_business_params
  */
-final class NameCollectionRequestVariant1BusinessRequest extends \Dmorenof\SdkRuntime\DTO
+final class NameCollectionRequestVariant1BusinessRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

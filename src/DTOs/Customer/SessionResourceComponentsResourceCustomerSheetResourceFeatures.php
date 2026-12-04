@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains the features the customer sheet supports.
  */
-final class SessionResourceComponentsResourceCustomerSheetResourceFeatures extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceCustomerSheetResourceFeatures extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A list of [`allow_redisplay`](https://docs.stripe.com/api/payment_methods/object#payment_method_object-allow_redisplay) values that controls which saved payment methods the customer sheet displays by filtering to only show payment methods with an `allow_redisplay` value that is present in this list.

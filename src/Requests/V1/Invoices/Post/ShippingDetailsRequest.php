@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\Post;
  *
  * Shipping details for the invoice. The Invoice PDF will use the `shipping_details` value if it is set, otherwise the PDF will render the shipping address from the customer.
  */
-final class ShippingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

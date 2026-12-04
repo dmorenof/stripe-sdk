@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_us_bank_account_mandate_options
  */
-final class MethodOptionsUsBankAccountMandateOptions extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsUsBankAccountMandateOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Mandate collection method

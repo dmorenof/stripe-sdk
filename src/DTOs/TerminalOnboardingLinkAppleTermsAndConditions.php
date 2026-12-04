@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Options associated with the Apple Terms and Conditions link type.
  */
-final class TerminalOnboardingLinkAppleTermsAndConditions extends \Dmorenof\SdkRuntime\DTO
+final class TerminalOnboardingLinkAppleTermsAndConditions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'merchant_display_name',

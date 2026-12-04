@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post;
 /**
  * subscription_item_create_params
  */
-final class SubscriptionsItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

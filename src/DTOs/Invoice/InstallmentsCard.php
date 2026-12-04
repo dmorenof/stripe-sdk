@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_installments_card
  */
-final class InstallmentsCard extends \Dmorenof\SdkRuntime\DTO
+final class InstallmentsCard extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Whether Installments are enabled for this Invoice.

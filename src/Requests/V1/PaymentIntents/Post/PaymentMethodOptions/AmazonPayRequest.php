@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class AmazonPayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class AmazonPayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\PayVariant1Request::class, \StripeSDK\Enums\PayVariant2Enum::class];
     protected const array SELECTOR = [

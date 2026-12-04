@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * Options for customizing how the account functions within Stripe.
  */
-final class AccountsSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\Post\Settings\DebitPaymentsRequest $bacs_debit_payments;
     public \StripeSDK\Requests\V1\Accounts\Post\Settings\SettingsBrandingRequest $branding;

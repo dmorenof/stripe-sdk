@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * CustomerTaxLocation
  */
-final class TaxLocation extends \Dmorenof\SdkRuntime\DTO
+final class TaxLocation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

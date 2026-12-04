@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\ApplicationFees\ById;
 
-final class Refunds extends \Dmorenof\SdkRuntime\DTO
+final class Refunds extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

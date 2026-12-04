@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalResourceScheduleUpdateAtPeriodEndCondition
  */
-final class ResourceScheduleUpdateAtPeriodEndCondition extends \Dmorenof\SdkRuntime\DTO
+final class ResourceScheduleUpdateAtPeriodEndCondition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

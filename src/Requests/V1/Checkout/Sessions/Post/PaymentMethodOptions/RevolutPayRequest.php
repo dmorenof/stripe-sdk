@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class RevolutPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\RevolutPay\CaptureMethodEnum $capture_method;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\RevolutPay\FutureUsageEnum $setup_future_usage;

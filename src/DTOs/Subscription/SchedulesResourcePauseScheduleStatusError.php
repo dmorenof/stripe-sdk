@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionSchedulesResourcePauseScheduleStatusError
  */
-final class SchedulesResourcePauseScheduleStatusError extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesResourcePauseScheduleStatusError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

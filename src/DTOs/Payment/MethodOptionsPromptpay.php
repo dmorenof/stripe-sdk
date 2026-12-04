@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_promptpay
  */
-final class MethodOptionsPromptpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsPromptpay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

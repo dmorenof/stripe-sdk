@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\ByAuthorizati
  *
  * Information about fuel that was purchased with this transaction.
  */
-final class FinalizeAmountFuelRequest extends \Dmorenof\SdkRuntime\DTO
+final class FinalizeAmountFuelRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'industry_product_code' => [

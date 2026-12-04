@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Refunded Event details attached to this payment evaluation.
  */
-final class Refunded extends \Dmorenof\SdkRuntime\DTO
+final class Refunded extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Settings\PaypayPayments\Site;
 /**
  * paypay_site_in_development_specs
  */
-final class InDevelopmentRequest extends \Dmorenof\SdkRuntime\DTO
+final class InDevelopmentRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'password',

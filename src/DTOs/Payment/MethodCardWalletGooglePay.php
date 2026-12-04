@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card_wallet_google_pay
  */
-final class MethodCardWalletGooglePay extends \Dmorenof\SdkRuntime\DTO
+final class MethodCardWalletGooglePay extends \SDKGenerator\Runtime\DTO
 {
 }

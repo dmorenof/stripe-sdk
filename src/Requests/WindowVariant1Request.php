@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * reboot_window
  */
-final class WindowVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class WindowVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_hour',

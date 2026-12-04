@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\MethodCardGeneratedCard;
 
-final class SetupAttemptDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SetupAttemptDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Setup\Attempt::class, 'null'];
     protected const array SELECTOR = [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
 /**
  * subscription_cancel_updating_param
  */
-final class SubscriptionCancelRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionCancelRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\Features\SubscriptionCancel\CancellationReasonRequest $cancellation_reason;
     public bool $enabled;

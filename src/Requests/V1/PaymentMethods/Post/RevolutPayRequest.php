@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `revolut_pay` PaymentMethod, this hash contains details about the Revolut Pay payment method.
  */
-final class RevolutPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

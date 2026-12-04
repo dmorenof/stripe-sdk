@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_next_action_konbini_stores
  */
-final class IntentNextActionKonbiniStores extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionKonbiniStores extends \SDKGenerator\Runtime\DTO
 {
     /**
      * FamilyMart instruction details.

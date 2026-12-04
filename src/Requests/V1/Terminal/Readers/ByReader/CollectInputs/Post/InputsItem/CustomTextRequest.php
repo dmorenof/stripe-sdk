@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\CollectInputs\Post\Inp
 /**
  * custom_text_params
  */
-final class CustomTextRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomTextRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'title',

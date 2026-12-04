@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
 
-final class BillingSchedulesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class BillingSchedulesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\BillingSchedulesRequest2Variant1Array\Request2Variant1Collection::class, \StripeSDK\Enums\BillingSchedulesRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

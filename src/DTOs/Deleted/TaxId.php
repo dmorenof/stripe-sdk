@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Deleted;
 /**
  * deleted_tax_id
  */
-final class TaxId extends \Dmorenof\SdkRuntime\DTO
+final class TaxId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

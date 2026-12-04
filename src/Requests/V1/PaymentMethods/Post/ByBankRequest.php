@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `pay_by_bank` PaymentMethod, this hash contains details about the PayByBank payment method.
  */
-final class ByBankRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByBankRequest extends \SDKGenerator\Runtime\DTO
 {
 }

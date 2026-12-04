@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * SetupIntentNextAction
  */
-final class IntentNextAction extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

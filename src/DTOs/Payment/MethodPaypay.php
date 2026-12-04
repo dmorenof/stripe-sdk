@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_paypay
  */
-final class MethodPaypay extends \Dmorenof\SdkRuntime\DTO
+final class MethodPaypay extends \SDKGenerator\Runtime\DTO
 {
 }

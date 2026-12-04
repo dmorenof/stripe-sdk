@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentPaymentMethodOptions
  */
-final class IntentPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\IntentPaymentMethodOptions\AcssDebitDTO $acss_debit;
     public \StripeSDK\DTOs\Payment\IntentPaymentMethodOptions\AffirmDTO $affirm;

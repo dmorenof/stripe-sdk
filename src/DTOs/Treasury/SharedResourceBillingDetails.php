@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasurySharedResourceBillingDetails
  */
-final class SharedResourceBillingDetails extends \Dmorenof\SdkRuntime\DTO
+final class SharedResourceBillingDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

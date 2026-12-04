@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountTreasurySettings
  */
-final class TreasurySettings extends \Dmorenof\SdkRuntime\DTO
+final class TreasurySettings extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Account\TermsOfService $tos_acceptance;
 

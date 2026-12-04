@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedDisputesListFeatures
  */
-final class DisputesListFeatures extends \Dmorenof\SdkRuntime\DTO
+final class DisputesListFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'capture_payments',

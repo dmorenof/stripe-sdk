@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\ShippingOptionsItem\Shipp
 /**
  * delivery_estimate
  */
-final class DeliveryEstimateRequest extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryEstimateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\ShippingOptionsItem\ShippingRateData\DeliveryEstimate\EstimateMaximumRequest $maximum;
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\ShippingOptionsItem\ShippingRateData\DeliveryEstimate\EstimateMinimumRequest $minimum;

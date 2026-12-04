@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\ByCardholder\Post\SpendingCo
 /**
  * spending_limits_param
  */
-final class SpendingLimitsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SpendingLimitsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

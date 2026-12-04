@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodOptions;
 
-final class OptionsCashappRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OptionsCashappRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CashappVariant1Request::class, \StripeSDK\Enums\CashappVariant2Enum::class];
     protected const array SELECTOR = [

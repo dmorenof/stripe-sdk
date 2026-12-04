@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_card_checks
  */
-final class AttemptPaymentMethodDetailsCardChecks extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsCardChecks extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1_check' => [

@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Card payments with Sources](https://docs.stripe.com/sources/cards)
  */
-final class Card extends \Dmorenof\SdkRuntime\DTO
+final class Card extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brand',

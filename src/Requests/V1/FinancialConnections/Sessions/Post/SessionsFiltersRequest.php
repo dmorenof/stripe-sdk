@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\FinancialConnections\Sessions\Post;
  *
  * Filters to restrict the kinds of accounts to collect.
  */
-final class SessionsFiltersRequest extends \Dmorenof\SdkRuntime\DTO
+final class SessionsFiltersRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

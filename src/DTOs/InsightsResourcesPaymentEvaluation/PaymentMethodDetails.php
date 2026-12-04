@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Payment method details attached to this payment evaluation.
  */
-final class PaymentMethodDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_method',

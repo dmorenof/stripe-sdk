@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsCardRequest7Variant1;
 /**
  * payment_intent_param
  */
-final class Request7Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request7Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'cvc_token' => [

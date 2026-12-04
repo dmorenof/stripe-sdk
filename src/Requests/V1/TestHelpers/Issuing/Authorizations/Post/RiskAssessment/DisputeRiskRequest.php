@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\RiskAsse
 /**
  * merchant_dispute_risk_specs
  */
-final class DisputeRiskRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisputeRiskRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'level',

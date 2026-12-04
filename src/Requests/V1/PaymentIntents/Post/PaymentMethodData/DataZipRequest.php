@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataZipRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataZipRequest extends \SDKGenerator\Runtime\DTO
 {
 }

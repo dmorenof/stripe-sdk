@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Receiving payouts](https://docs.stripe.com/payouts)
  */
-final class Payout extends \Dmorenof\SdkRuntime\DTO
+final class Payout extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Deleted;
 /**
  * DeletedInvoiceItem
  */
-final class Invoiceitem extends \Dmorenof\SdkRuntime\DTO
+final class Invoiceitem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

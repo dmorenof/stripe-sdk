@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodData\BillingDetails;
 
-final class DetailsNameRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class DetailsNameRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\DetailsNameRequest6Variant2\Request6Variant2Enum::class];
     protected const array SELECTOR = [

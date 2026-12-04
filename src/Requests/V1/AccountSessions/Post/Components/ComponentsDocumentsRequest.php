@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * base_config_param
  */
-final class ComponentsDocumentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ComponentsDocumentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

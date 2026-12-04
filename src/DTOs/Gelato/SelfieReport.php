@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Result from a selfie check
  */
-final class SelfieReport extends \Dmorenof\SdkRuntime\DTO
+final class SelfieReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

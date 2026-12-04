@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Quotes\Post;
  *
  * All invoices will be billed using the specified settings.
  */
-final class InvoiceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Quotes\Post\InvoiceSettings\CustomFieldsRequest $custom_fields;
     public int $days_until_due;

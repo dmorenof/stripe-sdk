@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PromotionCodes\Post;
  *
  * Settings that restrict the redemption of the promotion code.
  */
-final class PromotionCodesRestrictionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PromotionCodesRestrictionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PromotionCodes\Post\Restrictions\OptionsMapRequest $currency_options;
     public bool $first_time_transaction;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Issuing\DisputeDuplicateEvidence;
 
-final class CashReceiptDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CashReceiptDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class, 'null'];
     protected const array SELECTOR = [

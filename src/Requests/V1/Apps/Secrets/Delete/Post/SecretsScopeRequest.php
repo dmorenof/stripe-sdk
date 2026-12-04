@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Apps\Secrets\Delete\Post;
  *
  * Specifies the scoping of the secret. Requests originating from UI extensions can only access account-scoped secrets or secrets scoped to their own user.
  */
-final class SecretsScopeRequest extends \Dmorenof\SdkRuntime\DTO
+final class SecretsScopeRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

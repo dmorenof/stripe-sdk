@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * Related guide: [Issued card authorizations](https://docs.stripe.com/issuing/purchases/authorizations)
  */
-final class Authorization extends \Dmorenof\SdkRuntime\DTO
+final class Authorization extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -184,13 +184,13 @@ final class Authorization extends \Dmorenof\SdkRuntime\DTO
             'amount_details' => $value === null || $value instanceof \stdClass ? $this->amount_details = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationAmountDetails($value) : parent::assignMember($name, $value),
             'approved' => is_bool($value) ? $this->approved = $value : parent::assignMember($name, $value),
             'authorization_method' => is_string($value) ? $this->authorization_method = \StripeSDK\Enums\Issuing\Authorization\AuthorizationMethodEnum::from($value) : parent::assignMember($name, $value),
-            'balance_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->balance_transactions = new \StripeSDK\Collections\Dispute\BalanceTransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Transaction::class)) : parent::assignMember($name, $value),
+            'balance_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->balance_transactions = new \StripeSDK\Collections\Dispute\BalanceTransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Balance\Transaction::class)) : parent::assignMember($name, $value),
             'card' => $value instanceof \stdClass ? $this->card = new \StripeSDK\DTOs\Issuing\Card($value) : parent::assignMember($name, $value),
             'card_presence' => $value === null || is_string($value) ? $this->card_presence = $value === null ? null : \StripeSDK\Enums\Issuing\Authorization\CardPresenceEnum::from($value) : parent::assignMember($name, $value),
             'created' => is_int($value) ? $this->created = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'fleet' => $value === null || $value instanceof \stdClass ? $this->fleet = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationFleetData($value) : parent::assignMember($name, $value),
-            'fraud_challenges' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fraud_challenges = $value === null ? null : new \StripeSDK\Collections\Issuing\Authorization\FraudChallengesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\AuthorizationFraudChallenge::class)) : parent::assignMember($name, $value),
+            'fraud_challenges' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fraud_challenges = $value === null ? null : new \StripeSDK\Collections\Issuing\Authorization\FraudChallengesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\AuthorizationFraudChallenge::class)) : parent::assignMember($name, $value),
             'fuel' => $value === null || $value instanceof \stdClass ? $this->fuel = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationFuelData($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
@@ -200,9 +200,9 @@ final class Authorization extends \Dmorenof\SdkRuntime\DTO
             'network_data' => $value === null || $value instanceof \stdClass ? $this->network_data = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationNetworkData($value) : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Issuing\Authorization\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'pending_request' => $value === null || $value instanceof \stdClass ? $this->pending_request = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationPending\Request($value) : parent::assignMember($name, $value),
-            'request_history' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->request_history = new \StripeSDK\Collections\Issuing\Authorization\HistoryCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\Authorization\Request::class)) : parent::assignMember($name, $value),
+            'request_history' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->request_history = new \StripeSDK\Collections\Issuing\Authorization\HistoryCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\Authorization\Request::class)) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \StripeSDK\Enums\Issuing\Authorization\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \StripeSDK\Collections\Issuing\Authorization\TransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\Transaction::class)) : parent::assignMember($name, $value),
+            'transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->transactions = new \StripeSDK\Collections\Issuing\Authorization\TransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\Transaction::class)) : parent::assignMember($name, $value),
             'treasury' => $value === null || $value instanceof \stdClass ? $this->treasury = $value === null ? null : new \StripeSDK\DTOs\Issuing\AuthorizationTreasury($value) : parent::assignMember($name, $value),
             'verification_data' => $value instanceof \stdClass ? $this->verification_data = new \StripeSDK\DTOs\Issuing\AuthorizationVerificationData($value) : parent::assignMember($name, $value),
             'verified_by_fraud_challenge' => $value === null || is_bool($value) ? $this->verified_by_fraud_challenge = $value : parent::assignMember($name, $value),

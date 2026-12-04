@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomerBalanceRequest7Variant1;
 /**
  * payment_intent_payment_method_options_param
  */
-final class Request7Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request7Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\CustomerBalanceRequest7Variant1\BankTransferRequest $bank_transfer;
     public \StripeSDK\Enums\CustomerBalanceRequest7Variant1\FundingTypeEnum $funding_type;

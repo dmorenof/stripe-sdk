@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceConfirmationSecret
  */
-final class ConfirmationSecret extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmationSecret extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_secret',

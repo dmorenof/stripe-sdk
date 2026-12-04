@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post;
  *
  * The person's verification status.
  */
-final class PeopleVerificationRequest extends \Dmorenof\SdkRuntime\DTO
+final class PeopleVerificationRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\ByAccount\People\Post\Verification\AdditionalDocumentRequest $additional_document;
     public \StripeSDK\Requests\V1\Accounts\ByAccount\People\Post\Verification\VerificationDocumentRequest $document;

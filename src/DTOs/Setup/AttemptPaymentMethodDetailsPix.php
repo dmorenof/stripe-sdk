@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_pix
  */
-final class AttemptPaymentMethodDetailsPix extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsPix extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

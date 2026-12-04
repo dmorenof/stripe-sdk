@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Sources\Post\SourceOrder\Shipping;
 /**
  * address
  */
-final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'line1',

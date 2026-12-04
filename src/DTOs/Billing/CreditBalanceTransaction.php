@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * A credit balance transaction is a resource representing a transaction (either a credit or a debit) against an existing credit grant.
  */
-final class CreditBalanceTransaction extends \Dmorenof\SdkRuntime\DTO
+final class CreditBalanceTransaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

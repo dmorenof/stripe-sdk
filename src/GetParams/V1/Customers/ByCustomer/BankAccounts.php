@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Customers\ByCustomer;
 
-final class BankAccounts extends \Dmorenof\SdkRuntime\DTO
+final class BankAccounts extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

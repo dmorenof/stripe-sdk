@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class ScalapayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ScalapayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsScalapayRequestVariant1\CaptureMethodEnum $capture_method;
 

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PaymentMethodsCardRequestVariant1;
 /**
  * card_details_params
  */
-final class CardVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CardVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'exp_month',

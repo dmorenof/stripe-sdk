@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BankAccountRequest2Variant1;
 /**
  * external_account_payout_bank_account
  */
-final class Request2Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request2Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

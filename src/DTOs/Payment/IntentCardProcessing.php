@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentCardProcessing
  */
-final class IntentCardProcessing extends \Dmorenof\SdkRuntime\DTO
+final class IntentCardProcessing extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\IntentProcessingCustomerNotification $customer_notification;
 

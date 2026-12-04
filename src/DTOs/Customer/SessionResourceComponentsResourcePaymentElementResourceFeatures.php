@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains the features the Payment Element supports.
  */
-final class SessionResourceComponentsResourcePaymentElementResourceFeatures extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourcePaymentElementResourceFeatures extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_method_allow_redisplay_filters',

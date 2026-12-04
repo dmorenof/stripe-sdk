@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post\PaymentMethodOptions\Card\Thre
 /**
  * cartes_bancaires_network_options_param
  */
-final class CartesBancairesRequest extends \Dmorenof\SdkRuntime\DTO
+final class CartesBancairesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cb_avalgo',

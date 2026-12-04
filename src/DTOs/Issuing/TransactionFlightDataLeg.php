@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFlightDataLeg
  */
-final class TransactionFlightDataLeg extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFlightDataLeg extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'arrival_airport_code' => [

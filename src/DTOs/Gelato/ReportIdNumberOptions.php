@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoReportIdNumberOptions
  */
-final class ReportIdNumberOptions extends \Dmorenof\SdkRuntime\DTO
+final class ReportIdNumberOptions extends \SDKGenerator\Runtime\DTO
 {
 }

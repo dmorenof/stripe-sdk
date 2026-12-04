@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components\PaymentElement;
 /**
  * features_param
  */
-final class ElementFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ElementFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\CustomerSessions\Post\Components\PaymentElement\Features\RedisplayFiltersCollection $payment_method_allow_redisplay_filters;
     public \StripeSDK\Enums\V1\CustomerSessions\Post\Components\PaymentElement\Features\MethodRedisplayEnum $payment_method_redisplay;

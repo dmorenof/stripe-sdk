@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
 /**
  * FrictionlessDetailsResource
  */
-final class FrictionlessDetails extends \Dmorenof\SdkRuntime\DTO
+final class FrictionlessDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

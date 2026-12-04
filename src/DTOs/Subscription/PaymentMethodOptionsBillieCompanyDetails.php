@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_billie_company_details
  */
-final class PaymentMethodOptionsBillieCompanyDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBillieCompanyDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'registered_name' => [

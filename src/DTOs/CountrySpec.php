@@ -14,7 +14,7 @@ namespace StripeSDK\DTOs;
  * You can also view the information from this API call as [an online
  * guide](/docs/connect/required-verification-information).
  */
-final class CountrySpec extends \Dmorenof\SdkRuntime\DTO
+final class CountrySpec extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'default_currency',

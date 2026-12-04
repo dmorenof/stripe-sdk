@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingNetworkTokenNetworkData
  */
-final class NetworkTokenNetworkData extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenNetworkData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

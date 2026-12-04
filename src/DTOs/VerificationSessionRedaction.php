@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * verification_session_redaction
  */
-final class VerificationSessionRedaction extends \Dmorenof\SdkRuntime\DTO
+final class VerificationSessionRedaction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

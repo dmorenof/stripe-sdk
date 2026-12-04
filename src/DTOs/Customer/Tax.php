@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * CustomerTax
  */
-final class Tax extends \Dmorenof\SdkRuntime\DTO
+final class Tax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_tax',

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\PayoutsList;
 /**
  * base_features_param
  */
-final class ListFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ListFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
 }

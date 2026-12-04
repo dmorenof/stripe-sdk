@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsFlowCustomerUpdate
  */
-final class FlowsFlowCustomerUpdate extends \Dmorenof\SdkRuntime\DTO
+final class FlowsFlowCustomerUpdate extends \SDKGenerator\Runtime\DTO
 {
 }

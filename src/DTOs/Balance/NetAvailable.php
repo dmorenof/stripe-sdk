@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceNetAvailable
  */
-final class NetAvailable extends \Dmorenof\SdkRuntime\DTO
+final class NetAvailable extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

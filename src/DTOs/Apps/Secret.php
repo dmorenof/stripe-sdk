@@ -17,7 +17,7 @@ namespace StripeSDK\DTOs\Apps;
  *
  * Related guide: [Store data between page reloads](https://docs.stripe.com/stripe-apps/store-auth-data-custom-objects)
  */
-final class Secret extends \Dmorenof\SdkRuntime\DTO
+final class Secret extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

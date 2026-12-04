@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryInboundTransfersResourceInboundTransferResourceLinkedFlows
  */
-final class InboundTransfersResourceInboundTransferResourceLinkedFlows extends \Dmorenof\SdkRuntime\DTO
+final class InboundTransfersResourceInboundTransferResourceLinkedFlows extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'received_debit' => [

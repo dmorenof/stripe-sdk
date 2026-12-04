@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Billing\CreditBalanceSummary\Get\Query;
 /**
  * balance_summary_filter_param
  */
-final class QueryFilterDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryFilterDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

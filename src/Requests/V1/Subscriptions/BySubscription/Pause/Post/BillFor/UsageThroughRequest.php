@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscription\Pause\Post\BillFor;
 /**
  * outstanding_usage_through_param
  */
-final class UsageThroughRequest extends \Dmorenof\SdkRuntime\DTO
+final class UsageThroughRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

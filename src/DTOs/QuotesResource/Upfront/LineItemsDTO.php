@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\QuotesResource\Upfront;
  *
  * The line items that will appear on the next invoice after this quote is accepted. This does not include pending invoice items that exist on the customer but may still be included in the next invoice.
  */
-final class LineItemsDTO extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',
@@ -56,7 +56,7 @@ final class LineItemsDTO extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Checkout\Session\LineItems\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Item::class)) : parent::assignMember($name, $value),
+            'data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->data = new \StripeSDK\Collections\Checkout\Session\LineItems\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Item::class)) : parent::assignMember($name, $value),
             'has_more' => is_bool($value) ? $this->has_more = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\QuotesResource\Upfront\LineItems\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

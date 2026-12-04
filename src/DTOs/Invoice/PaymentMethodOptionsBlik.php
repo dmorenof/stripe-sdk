@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_blik
  */
-final class PaymentMethodOptionsBlik extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBlik extends \SDKGenerator\Runtime\DTO
 {
 }

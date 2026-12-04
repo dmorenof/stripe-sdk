@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Documents;
 /**
  * signer_param
  */
-final class ProofRegistrationRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProofRegistrationRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequestVariant1\Documents\BankAccountOwnershipVerification\VerificationFilesCollection $files;
     public \StripeSDK\Requests\V1\Accounts\ByAccount\Post\Documents\ProofOfRegistration\RegistrationSignerRequest $signer;

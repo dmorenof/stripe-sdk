@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsBlikRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsBlikRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\Blik\MandateOptionsRequest $mandate_options;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Blik\FutureUsageEnum $setup_future_usage;

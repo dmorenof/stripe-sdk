@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\CreditGrants\Post;
  *
  * Amount of this credit grant.
  */
-final class CreditGrantsAmountRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreditGrantsAmountRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

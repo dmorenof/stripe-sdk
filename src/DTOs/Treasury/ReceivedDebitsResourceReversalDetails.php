@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryReceivedDebitsResourceReversalDetails
  */
-final class ReceivedDebitsResourceReversalDetails extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedDebitsResourceReversalDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Time before which a ReceivedDebit can be reversed.

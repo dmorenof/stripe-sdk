@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class AlmaVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class AlmaVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsAlmaRequestVariant1\CaptureMethodEnum $capture_method;
 

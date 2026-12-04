@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * payment_method_options_param
  */
-final class OptionsUpiRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsUpiRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodOptions\Upi\MandateOptionsRequest $mandate_options;
     public \StripeSDK\Enums\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethodOptions\Upi\FutureUsageEnum $setup_future_usage;

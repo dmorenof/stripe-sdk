@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionDisplayMultibancoDetails
  */
-final class IntentNextActionDisplayMultibancoDetails extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionDisplayMultibancoDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'entity' => [

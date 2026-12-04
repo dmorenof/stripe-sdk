@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardAuthorizationControls
  */
-final class CardAuthorizationControls extends \Dmorenof\SdkRuntime\DTO
+final class CardAuthorizationControls extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Array of card presence statuses from which authorizations will be allowed. Possible options are `present`, `not_present`. All other statuses will be blocked. Cannot be set with `blocked_card_presences`. Provide an empty value to unset this control.
@@ -48,7 +48,7 @@ final class CardAuthorizationControls extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'allowed_merchant_countries' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item))) ? $this->allowed_merchant_countries = $value === null ? null : new \StripeSDK\Collections\Account\CapabilityFutureRequirements\CurrentlyDueCollection($value) : parent::assignMember($name, $value),
             'blocked_merchant_countries' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item))) ? $this->blocked_merchant_countries = $value === null ? null : new \StripeSDK\Collections\Account\CapabilityFutureRequirements\CurrentlyDueCollection($value) : parent::assignMember($name, $value),
-            'spending_limits' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->spending_limits = $value === null ? null : new \StripeSDK\Collections\Issuing\CardAuthorizationControls\SpendingLimitsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\CardSpendingLimit::class)) : parent::assignMember($name, $value),
+            'spending_limits' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->spending_limits = $value === null ? null : new \StripeSDK\Collections\Issuing\CardAuthorizationControls\SpendingLimitsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Issuing\CardSpendingLimit::class)) : parent::assignMember($name, $value),
             'spending_limits_currency' => $value === null || is_string($value) ? $this->spending_limits_currency = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

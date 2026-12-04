@@ -9,7 +9,7 @@ namespace StripeSDK\Requests;
  *
  * The product whose pricing the created plan will represent. This can either be the ID of an existing product, or a dictionary containing fields used to create a [service product](https://docs.stripe.com/api#product_object-type).
  */
-final class ProductVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class ProductVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

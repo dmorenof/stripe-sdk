@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Account;
  *
  * Related guide: [Connect Onboarding](https://docs.stripe.com/connect/custom/hosted-onboarding)
  */
-final class Link extends \Dmorenof\SdkRuntime\DTO
+final class Link extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

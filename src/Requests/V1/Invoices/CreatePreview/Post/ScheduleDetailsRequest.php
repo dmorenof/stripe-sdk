@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post;
  *
  * The schedule creation or modification params to apply as a preview. Cannot be used with `subscription` or `subscription_` prefixed fields.
  */
-final class ScheduleDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ScheduleDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Invoices\CreatePreview\Post\ScheduleDetails\BillingModeRequest $billing_mode;
     public \StripeSDK\Enums\V1\Invoices\CreatePreview\Post\ScheduleDetails\EndBehaviorEnum $end_behavior;

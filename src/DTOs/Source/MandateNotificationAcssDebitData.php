@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceMandateNotificationAcssDebitData
  */
-final class MandateNotificationAcssDebitData extends \Dmorenof\SdkRuntime\DTO
+final class MandateNotificationAcssDebitData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'statement_descriptor' => [

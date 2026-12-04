@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_mobilepay
  */
-final class MethodDetailsPaymentRecordMobilepay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordMobilepay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Internal card details

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * InvoicingRule
  */
-final class InvoicingRule extends \Dmorenof\SdkRuntime\DTO
+final class InvoicingRule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

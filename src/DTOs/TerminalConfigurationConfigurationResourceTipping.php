@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceTipping
  */
-final class TerminalConfigurationConfigurationResourceTipping extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceTipping extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\TerminalConfigurationConfigurationResourceCurrencySpecificConfig $aed;
     public \StripeSDK\DTOs\TerminalConfigurationConfigurationResourceCurrencySpecificConfig $aud;

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\FlowPreference
 /**
  * frictionless
  */
-final class PreferenceFrictionlessRequest extends \Dmorenof\SdkRuntime\DTO
+final class PreferenceFrictionlessRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

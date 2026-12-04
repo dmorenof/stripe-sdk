@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `au_becs_debit` PaymentMethod, this hash contains details about the bank account.
  */
-final class BecsDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class BecsDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post;
 
-final class ReturnUrlRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ReturnUrlRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\ReturnUrlRequestVariant2\UrlVariant2Enum::class];
     protected const array SELECTOR = [

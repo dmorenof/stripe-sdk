@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Identity\VerificationSessions\Post;
  *
  * Tokens referencing a Person resource and its associated account.
  */
-final class RelatedPersonRequest extends \Dmorenof\SdkRuntime\DTO
+final class RelatedPersonRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

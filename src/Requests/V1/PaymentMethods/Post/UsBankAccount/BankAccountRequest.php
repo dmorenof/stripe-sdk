@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post\UsBankAccount;
  *
  * If this is an `us_bank_account` PaymentMethod, this hash contains details about the US bank account payment method.
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_number' => [

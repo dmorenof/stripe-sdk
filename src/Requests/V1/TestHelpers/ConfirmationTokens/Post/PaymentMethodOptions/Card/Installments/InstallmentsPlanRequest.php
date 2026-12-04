@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * installment_plan
  */
-final class InstallmentsPlanRequest extends \Dmorenof\SdkRuntime\DTO
+final class InstallmentsPlanRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

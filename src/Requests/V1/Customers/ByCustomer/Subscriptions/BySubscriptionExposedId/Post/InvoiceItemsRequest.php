@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptio
 /**
  * add_invoice_item_entry
  */
-final class InvoiceItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'price' => [

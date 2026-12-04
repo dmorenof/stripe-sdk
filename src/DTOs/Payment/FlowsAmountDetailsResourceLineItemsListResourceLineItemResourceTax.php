@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsResourceLineItemsListResourceLineItemResourceTax
  */
-final class FlowsAmountDetailsResourceLineItemsListResourceLineItemResourceTax extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsResourceLineItemsListResourceLineItemResourceTax extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'total_tax_amount',

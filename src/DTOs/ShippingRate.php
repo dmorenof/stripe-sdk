@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs;
  * Shipping rates describe the price of shipping presented to your customers and
  * applied to a purchase. For more information, see [Charge for shipping](https://docs.stripe.com/payments/during-payment/charge-shipping).
  */
-final class ShippingRate extends \Dmorenof\SdkRuntime\DTO
+final class ShippingRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

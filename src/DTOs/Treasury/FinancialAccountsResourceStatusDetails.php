@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryFinancialAccountsResourceStatusDetails
  */
-final class FinancialAccountsResourceStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Details related to the closure of this FinancialAccount

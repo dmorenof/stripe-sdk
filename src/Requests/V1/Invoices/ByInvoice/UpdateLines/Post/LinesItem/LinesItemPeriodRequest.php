@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\UpdateLines\Post\LinesItem;
 /**
  * period
  */
-final class LinesItemPeriodRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinesItemPeriodRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

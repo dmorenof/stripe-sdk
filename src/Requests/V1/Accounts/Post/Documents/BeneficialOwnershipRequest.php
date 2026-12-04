@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Documents;
 /**
  * signer_param
  */
-final class BeneficialOwnershipRequest extends \Dmorenof\SdkRuntime\DTO
+final class BeneficialOwnershipRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\BankAccountRequestVariant1\Documents\BankAccountOwnershipVerification\VerificationFilesCollection $files;
     public \StripeSDK\Requests\V1\Accounts\Post\Documents\ProofOfUltimateBeneficialOwnership\OwnershipSignerRequest $signer;

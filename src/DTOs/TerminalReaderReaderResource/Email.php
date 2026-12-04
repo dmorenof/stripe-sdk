@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Information about a email being collected using a reader
  */
-final class Email extends \Dmorenof\SdkRuntime\DTO
+final class Email extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'value' => [

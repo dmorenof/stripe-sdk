@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_fpx
  */
-final class MethodOptionsFpx extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsFpx extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

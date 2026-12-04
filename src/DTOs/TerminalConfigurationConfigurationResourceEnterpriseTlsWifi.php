@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceEnterpriseTLSWifi
  */
-final class TerminalConfigurationConfigurationResourceEnterpriseTlsWifi extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceEnterpriseTlsWifi extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_certificate_file',

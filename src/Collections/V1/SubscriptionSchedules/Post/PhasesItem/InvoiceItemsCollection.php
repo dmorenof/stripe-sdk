@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\V1\SubscriptionSchedules\Post\PhasesItem;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\Requests\V1\SubscriptionSchedules\Post\PhasesItem\InvoiceItemsRequest> */
-final class InvoiceItemsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\Requests\V1\SubscriptionSchedules\Post\PhasesItem\InvoiceItemsRequest> */
+final class InvoiceItemsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\Requests\V1\SubscriptionSchedules\Post\PhasesItem\InvoiceItemsRequest::class;
 }

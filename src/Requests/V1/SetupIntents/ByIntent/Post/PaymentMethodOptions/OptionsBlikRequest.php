@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions;
 /**
  * setup_intent_payment_method_options_param
  */
-final class OptionsBlikRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsBlikRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'code' => [

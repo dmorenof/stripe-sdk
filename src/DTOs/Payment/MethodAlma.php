@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_alma
  */
-final class MethodAlma extends \Dmorenof\SdkRuntime\DTO
+final class MethodAlma extends \SDKGenerator\Runtime\DTO
 {
 }

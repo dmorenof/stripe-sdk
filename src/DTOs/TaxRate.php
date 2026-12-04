@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Tax rates](/billing/taxes/tax-rates)
  */
-final class TaxRate extends \Dmorenof\SdkRuntime\DTO
+final class TaxRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

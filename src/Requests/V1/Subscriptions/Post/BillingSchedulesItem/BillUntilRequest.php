@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\Post\BillingSchedulesItem;
 /**
  * billing_schedules_bill_until
  */
-final class BillUntilRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillUntilRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsCardPaymentIntentAmountDetailsLineItemPaymentMethodOptions
  */
-final class FlowsPrivatePaymentMethodsCardPaymentIntentAmountDetailsLineItemPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsCardPaymentIntentAmountDetailsLineItemPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'commodity_code' => [

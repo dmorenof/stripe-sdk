@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\ProcessPaymentIntent\P
  *
  * Configuration overrides for this transaction, such as tipping and customer cancellation settings.
  */
-final class ProcessConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProcessConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Terminal\Readers\ByReader\ProcessPaymentIntent\Post\ProcessConfig\AllowRedisplayEnum $allow_redisplay;
     public bool $enable_customer_cancellation;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Invoices;
 
-final class ByInvoice extends \Dmorenof\SdkRuntime\DTO
+final class ByInvoice extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

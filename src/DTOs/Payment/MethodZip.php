@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_zip
  */
-final class MethodZip extends \Dmorenof\SdkRuntime\DTO
+final class MethodZip extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_satispay
  */
-final class MethodOptionsSatispay extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsSatispay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

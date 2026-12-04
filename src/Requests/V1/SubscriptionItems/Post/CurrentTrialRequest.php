@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\SubscriptionItems\Post;
  *
  * The trial offer to apply to this subscription item.
  */
-final class CurrentTrialRequest extends \Dmorenof\SdkRuntime\DTO
+final class CurrentTrialRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'trial_offer',

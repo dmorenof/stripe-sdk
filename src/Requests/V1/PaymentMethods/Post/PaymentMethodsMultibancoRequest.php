@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `multibanco` PaymentMethod, this hash contains details about the Multibanco payment method.
  */
-final class PaymentMethodsMultibancoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsMultibancoRequest extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Quote;
 
-final class SubscriptionScheduleDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SubscriptionScheduleDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Subscription\Schedule::class, 'null'];
     protected const array SELECTOR = [

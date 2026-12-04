@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BillingThresholdsRequest8Variant1;
 /**
  * item_billing_thresholds_param
  */
-final class Request8Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request8Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'usage_gte',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\IncrementAuthorization\P
  *
  * Provides industry-specific information about the charge.
  */
-final class PaymentDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\IncrementAuthorization\Post\PaymentDetails\CustomerReferenceRequest $customer_reference;
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\IncrementAuthorization\Post\PaymentDetails\OrderReferenceRequest $order_reference;

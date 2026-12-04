@@ -15,7 +15,7 @@ namespace StripeSDK\DTOs;
  * - [Finalize payments on the server](https://docs.stripe.com/payments/finalize-payments-on-the-server)
  * - [Build two-step confirmation](https://docs.stripe.com/payments/build-a-two-step-confirmation).
  */
-final class ConfirmationToken extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmationToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

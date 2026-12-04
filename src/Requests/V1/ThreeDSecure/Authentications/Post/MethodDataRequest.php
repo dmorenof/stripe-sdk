@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post;
  *
  * Hash used to generate the PaymentMethod to be used for this Authentication. This is mutually exclusive with the `payment_method` parameter.
  */
-final class MethodDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'card',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tokens\Post\Account;
 /**
  * connect_js_account_token_company_specs
  */
-final class AccountCompanyRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountCompanyRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'export_license_id' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PauseCollectionRequest2Variant1;
 /**
  * pause_collection_param
  */
-final class Request2Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request2Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'behavior',

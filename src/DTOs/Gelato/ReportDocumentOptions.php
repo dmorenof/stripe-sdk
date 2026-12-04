@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoReportDocumentOptions
  */
-final class ReportDocumentOptions extends \Dmorenof\SdkRuntime\DTO
+final class ReportDocumentOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Array of strings of allowed identity document types. If the provided identity document isn’t one of the allowed types, the verification check will fail with a document_type_not_allowed error code.

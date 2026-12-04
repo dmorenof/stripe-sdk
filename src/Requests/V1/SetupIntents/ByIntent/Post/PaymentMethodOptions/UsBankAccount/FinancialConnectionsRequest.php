@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\
 /**
  * linked_account_options_param
  */
-final class FinancialConnectionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class FinancialConnectionsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'return_url' => [

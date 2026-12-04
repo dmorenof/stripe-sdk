@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Payment;
  *
  * Related guide: [Payment method domains](https://docs.stripe.com/payments/payment-methods/pmd-registration).
  */
-final class MethodDomain extends \Dmorenof\SdkRuntime\DTO
+final class MethodDomain extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amazon_pay',

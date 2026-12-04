@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Responses\V1\Accounts\ByAccount\ExternalAccounts\GetStatus200;
 
-final class GetStatus200DataResponse extends \Dmorenof\SdkRuntime\AnyOf
+final class GetStatus200DataResponse extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\BankAccount::class, \StripeSDK\DTOs\Card::class];
     protected const array SELECTOR = [

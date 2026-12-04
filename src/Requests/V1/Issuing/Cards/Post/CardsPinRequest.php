@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cards\Post;
  *
  * The desired PIN for this card.
  */
-final class CardsPinRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardsPinRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'encrypted_number' => [

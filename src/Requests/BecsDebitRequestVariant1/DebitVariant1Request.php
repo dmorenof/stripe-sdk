@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\BecsDebitRequestVariant1;
 /**
  * payment_intent_payment_method_options_param
  */
-final class DebitVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DebitVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

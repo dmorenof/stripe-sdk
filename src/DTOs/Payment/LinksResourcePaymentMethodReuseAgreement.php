@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourcePaymentMethodReuseAgreement
  */
-final class LinksResourcePaymentMethodReuseAgreement extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourcePaymentMethodReuseAgreement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'position',

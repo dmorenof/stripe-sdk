@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class TypeSepaDebit extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bank_code;
     public ?string $branch_code;

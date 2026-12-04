@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_pix
  */
-final class MethodDetailsPaymentRecordPix extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordPix extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank_transaction_id' => [

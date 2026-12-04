@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Post\PaymentMethodOptions;
 
-final class SamsungPayRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class SamsungPayRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\SamsungPayRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\SamsungPayRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

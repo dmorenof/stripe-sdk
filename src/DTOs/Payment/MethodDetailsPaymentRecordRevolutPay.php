@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_revolut_pay
  */
-final class MethodDetailsPaymentRecordRevolutPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordRevolutPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'transaction_id' => [

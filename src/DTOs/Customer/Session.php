@@ -14,7 +14,7 @@ namespace StripeSDK\DTOs\Customer;
  * [Customer Session with the Pricing Table](/payments/checkout/pricing-table#customer-session),
  * [Customer Session with the Buy Button](/payment-links/buy-button#pass-an-existing-customer).
  */
-final class Session extends \Dmorenof\SdkRuntime\DTO
+final class Session extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_secret',

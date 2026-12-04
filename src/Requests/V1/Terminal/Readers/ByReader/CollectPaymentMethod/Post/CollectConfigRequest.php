@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\CollectPaymentMethod\P
  *
  * Configuration overrides for this collection, such as tipping, surcharging, and customer cancellation settings.
  */
-final class CollectConfigRequest extends \Dmorenof\SdkRuntime\DTO
+final class CollectConfigRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Terminal\Readers\ByReader\CollectPaymentMethod\Post\CollectConfig\AllowRedisplayEnum $allow_redisplay;
     public bool $enable_customer_cancellation;

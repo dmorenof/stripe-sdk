@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Subscription;
  *
  * An Add Invoice Item describes the prices and quantities that will be added as pending invoice items when entering a phase.
  */
-final class ScheduleAddInvoiceItem extends \Dmorenof\SdkRuntime\DTO
+final class ScheduleAddInvoiceItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'discounts',
@@ -47,10 +47,10 @@ final class ScheduleAddInvoiceItem extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'discountable' => $value === null || is_bool($value) ? $this->discountable = $value : parent::assignMember($name, $value),
-            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Subscription\ScheduleAddInvoiceItem\DiscountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceStackableDiscountWithDiscountEnd::class)) : parent::assignMember($name, $value),
+            'discounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discounts = new \StripeSDK\Collections\Subscription\ScheduleAddInvoiceItem\DiscountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceStackableDiscountWithDiscountEnd::class)) : parent::assignMember($name, $value),
             'period' => $value instanceof \stdClass ? $this->period = new \StripeSDK\DTOs\Subscription\ScheduleAddInvoiceItemPeriod($value) : parent::assignMember($name, $value),
             'quantity' => $value === null || is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
-            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
+            'tax_rates' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_rates = $value === null ? null : new \StripeSDK\Collections\Credit\NoteLineItem\TaxRatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxRate::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

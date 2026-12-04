@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\TokensCardRequestVariant1;
 /**
  * networks_param_specs
  */
-final class TokensCardRequestVariant1NetworksRequest extends \Dmorenof\SdkRuntime\DTO
+final class TokensCardRequestVariant1NetworksRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\TokensCardRequestVariant1\Networks\NetworksPreferredEnum $preferred;
 

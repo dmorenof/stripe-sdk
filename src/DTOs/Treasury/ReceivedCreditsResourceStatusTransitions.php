@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryReceivedCreditsResourceStatusTransitions
  */
-final class ReceivedCreditsResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedCreditsResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp describing when the CreditReversal changed status to `posted`

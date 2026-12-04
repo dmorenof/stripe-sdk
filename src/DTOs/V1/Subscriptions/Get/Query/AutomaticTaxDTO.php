@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\Subscriptions\Get\Query;
 /**
  * automatic_tax_filter_params
  */
-final class AutomaticTaxDTO extends \Dmorenof\SdkRuntime\DTO
+final class AutomaticTaxDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

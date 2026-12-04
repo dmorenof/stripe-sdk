@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post;
  *
  * Details about the customer you want to invoice or overrides for an existing customer. If `automatic_tax` is enabled then one of `customer`, `customer_details`, `subscription`, or `schedule` must be set.
  */
-final class CustomerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Invoices\CreatePreview\Post\CustomerDetails\DetailsAddressRequest $address;
     public \StripeSDK\Requests\V1\Invoices\CreatePreview\Post\CustomerDetails\DetailsShippingRequest $shipping;

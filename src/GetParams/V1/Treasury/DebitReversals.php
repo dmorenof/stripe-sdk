@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Treasury;
 
-final class DebitReversals extends \Dmorenof\SdkRuntime\DTO
+final class DebitReversals extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'financial_account',

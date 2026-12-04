@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post;
  *
  * The relationship that this person has with the account's legal entity.
  */
-final class PeopleRelationshipRequest extends \Dmorenof\SdkRuntime\DTO
+final class PeopleRelationshipRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'title' => [

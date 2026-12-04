@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\RiskAsse
 /**
  * card_testing_risk_specs
  */
-final class TestingRiskRequest extends \Dmorenof\SdkRuntime\DTO
+final class TestingRiskRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'level',

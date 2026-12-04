@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\SubscriptionsResource;
  *
  * Describes changes to the subscription's status.
  */
-final class StatusDetailsPublic extends \Dmorenof\SdkRuntime\DTO
+final class StatusDetailsPublic extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'paused',

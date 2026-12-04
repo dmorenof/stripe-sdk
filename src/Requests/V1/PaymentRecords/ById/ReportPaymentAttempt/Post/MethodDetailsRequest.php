@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post;
  *
  * Information about the Payment Method debited for this payment.
  */
-final class MethodDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'payment_method' => [

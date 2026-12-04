@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * networks
  */
-final class Networks extends \Dmorenof\SdkRuntime\DTO
+final class Networks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available',

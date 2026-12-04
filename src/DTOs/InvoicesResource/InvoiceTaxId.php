@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceInvoiceTaxID
  */
-final class InvoiceTaxId extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceTaxId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

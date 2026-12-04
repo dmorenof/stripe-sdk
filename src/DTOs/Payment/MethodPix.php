@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_pix
  */
-final class MethodPix extends \Dmorenof\SdkRuntime\DTO
+final class MethodPix extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'fingerprint' => [

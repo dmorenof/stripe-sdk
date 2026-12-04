@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Person;
 /**
  * PersonAdditionalTOSAcceptances
  */
-final class AdditionalTosAcceptances extends \Dmorenof\SdkRuntime\DTO
+final class AdditionalTosAcceptances extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Details on the legal guardian's acceptance of the main Stripe service agreement.

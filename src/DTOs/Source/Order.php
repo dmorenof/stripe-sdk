@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceOrder
  */
-final class Order extends \Dmorenof\SdkRuntime\DTO
+final class Order extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -50,7 +50,7 @@ final class Order extends \Dmorenof\SdkRuntime\DTO
             'amount' => is_int($value) ? $this->amount = $value : parent::assignMember($name, $value),
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
-            'items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->items = $value === null ? null : new \StripeSDK\Collections\Source\Order\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Source\OrderItem::class)) : parent::assignMember($name, $value),
+            'items' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->items = $value === null ? null : new \StripeSDK\Collections\Source\Order\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Source\OrderItem::class)) : parent::assignMember($name, $value),
             'shipping' => $value instanceof \stdClass ? $this->shipping = new \StripeSDK\DTOs\Shipping($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

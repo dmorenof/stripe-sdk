@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\AfterComple
 /**
  * after_completion_hosted_confirmation_param
  */
-final class HostedConfirmationRequest extends \Dmorenof\SdkRuntime\DTO
+final class HostedConfirmationRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_message' => [

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
  *
  * Generate a post-purchase Invoice for one-time payments.
  */
-final class InvoiceCreationRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceCreationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

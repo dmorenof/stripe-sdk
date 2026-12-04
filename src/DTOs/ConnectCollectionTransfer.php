@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ConnectCollectionTransfer
  */
-final class ConnectCollectionTransfer extends \Dmorenof\SdkRuntime\DTO
+final class ConnectCollectionTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

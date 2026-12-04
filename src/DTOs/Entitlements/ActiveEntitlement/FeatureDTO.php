@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Entitlements\ActiveEntitlement;
 
-final class FeatureDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class FeatureDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Entitlements\Feature::class];
     protected const array SELECTOR = [

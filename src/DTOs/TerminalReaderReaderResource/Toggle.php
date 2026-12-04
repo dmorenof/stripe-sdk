@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Information about an input's toggle
  */
-final class Toggle extends \Dmorenof\SdkRuntime\DTO
+final class Toggle extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

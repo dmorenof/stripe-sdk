@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
 /**
  * aba_access
  */
-final class AddressesAbaRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressesAbaRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

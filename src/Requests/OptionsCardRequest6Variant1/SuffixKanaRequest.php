@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\OptionsCardRequest6Variant1;
 
-final class SuffixKanaRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class SuffixKanaRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\SuffixKanaRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

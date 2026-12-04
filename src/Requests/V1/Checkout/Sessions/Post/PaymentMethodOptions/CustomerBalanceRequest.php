@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class CustomerBalanceRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerBalanceRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\CustomerBalance\BankTransferRequest $bank_transfer;
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\CustomerBalance\FundingTypeEnum $funding_type;

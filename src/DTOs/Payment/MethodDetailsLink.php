@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_link
  */
-final class MethodDetailsLink extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsLink extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'country' => [

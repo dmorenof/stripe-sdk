@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Issuing\PhysicalBundles;
 
-final class ByPhysicalBundle extends \Dmorenof\SdkRuntime\DTO
+final class ByPhysicalBundle extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

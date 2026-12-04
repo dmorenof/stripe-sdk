@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Person;
 /**
  * PersonRaceDetails
  */
-final class RaceDetails extends \Dmorenof\SdkRuntime\DTO
+final class RaceDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'race_other' => [

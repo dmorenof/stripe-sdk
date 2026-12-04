@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings;
 /**
  * paypay_payments_settings_specs
  */
-final class PaypayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaypayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\Account\CapabilityFutureRequirements\CurrentlyDueCollection $additional_files;
     public \StripeSDK\Enums\V1\Accounts\ByAccount\Post\Settings\PaypayPayments\GoodsTypeEnum $goods_type;

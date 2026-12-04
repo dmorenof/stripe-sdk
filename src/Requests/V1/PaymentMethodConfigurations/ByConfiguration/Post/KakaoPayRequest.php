@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post
  *
  * Kakao Pay is a popular local wallet available in South Korea.
  */
-final class KakaoPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class KakaoPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post\KakaoPay\DisplayPreferenceRequest $display_preference;
 }

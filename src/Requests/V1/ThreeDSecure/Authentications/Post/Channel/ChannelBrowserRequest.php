@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\Channel;
 /**
  * browser
  */
-final class ChannelBrowserRequest extends \Dmorenof\SdkRuntime\DTO
+final class ChannelBrowserRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accept_header',

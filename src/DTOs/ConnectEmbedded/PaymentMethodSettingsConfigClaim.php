@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedPaymentMethodSettingsConfigClaim
  */
-final class PaymentMethodSettingsConfigClaim extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodSettingsConfigClaim extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

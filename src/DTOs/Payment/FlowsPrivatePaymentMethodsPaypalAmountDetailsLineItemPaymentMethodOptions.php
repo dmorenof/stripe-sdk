@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsPaypalAmountDetailsLineItemPaymentMethodOptions
  */
-final class FlowsPrivatePaymentMethodsPaypalAmountDetailsLineItemPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsPaypalAmountDetailsLineItemPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

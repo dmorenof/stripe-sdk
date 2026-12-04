@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ReportPayment\Post;
  *
  * The amount you initially requested for this payment.
  */
-final class AmountRequestedRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmountRequestedRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

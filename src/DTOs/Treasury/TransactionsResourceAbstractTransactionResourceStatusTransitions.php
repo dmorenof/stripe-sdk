@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryTransactionsResourceAbstractTransactionResourceStatusTransitions
  */
-final class TransactionsResourceAbstractTransactionResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class TransactionsResourceAbstractTransactionResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp describing when the Transaction changed status to `posted`.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeP24 extends \Dmorenof\SdkRuntime\DTO
+final class TypeP24 extends \SDKGenerator\Runtime\DTO
 {
     public ?string $reference;
 

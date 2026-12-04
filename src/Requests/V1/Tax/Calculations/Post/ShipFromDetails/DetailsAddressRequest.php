@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Calculations\Post\ShipFromDetails;
 /**
  * merchant_postal_address
  */
-final class DetailsAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

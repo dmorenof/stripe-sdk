@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * registration_date_specs
  */
-final class DateVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DateVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day',

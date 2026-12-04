@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxSettingsHeadOffice
  */
-final class ResourceTaxSettingsHeadOffice extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxSettingsHeadOffice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

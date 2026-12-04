@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 /**
  * param
  */
-final class DataGiropayRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataGiropayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

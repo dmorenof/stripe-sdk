@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingClocksResourceStatusDetailsStatusDetails
  */
-final class ClocksResourceStatusDetailsStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class ClocksResourceStatusDetailsStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Billing\ClocksResourceStatusDetailsAdvancingStatusDetails $advancing;
 

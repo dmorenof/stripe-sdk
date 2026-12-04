@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingCreditGrantsResourceApplicablePrice
  */
-final class CreditGrantsResourceApplicablePrice extends \Dmorenof\SdkRuntime\DTO
+final class CreditGrantsResourceApplicablePrice extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

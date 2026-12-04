@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\PaymentDetails;
 /**
  * payments_features_param
  */
-final class DetailsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $capture_payments;
     public bool $destination_on_behalf_of_charge_management;

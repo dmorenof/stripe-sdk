@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsBilliePaymentMethodOptionsResourceCompanyDetails
  */
-final class FlowsPrivatePaymentMethodsBilliePaymentMethodOptionsResourceCompanyDetails extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsBilliePaymentMethodOptionsResourceCompanyDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'registered_name' => [

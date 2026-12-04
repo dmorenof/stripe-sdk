@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * SetupIntentNextActionRedirectToUrl
  */
-final class IntentNextActionRedirectToUrl extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionRedirectToUrl extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'return_url' => [

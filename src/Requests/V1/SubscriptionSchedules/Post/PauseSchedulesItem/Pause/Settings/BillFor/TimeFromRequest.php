@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post\PauseSchedulesItem\Pa
 /**
  * pause_settings_bill_for_unused_time_from_params
  */
-final class TimeFromRequest extends \Dmorenof\SdkRuntime\DTO
+final class TimeFromRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\SubscriptionSchedules\Post\PauseSchedulesItem\Pause\Settings\BillFor\UnusedTimeFrom\FromTypeEnum $type;
 

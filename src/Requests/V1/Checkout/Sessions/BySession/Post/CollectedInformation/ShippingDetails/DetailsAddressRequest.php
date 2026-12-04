@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\BySession\Post\CollectedInform
 /**
  * shipping_address
  */
-final class DetailsAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

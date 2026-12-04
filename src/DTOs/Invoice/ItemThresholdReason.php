@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * InvoiceItemThresholdReason
  */
-final class ItemThresholdReason extends \Dmorenof\SdkRuntime\DTO
+final class ItemThresholdReason extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'line_item_ids',

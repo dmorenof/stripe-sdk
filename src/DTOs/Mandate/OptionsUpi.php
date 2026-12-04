@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_options_upi
  */
-final class OptionsUpi extends \Dmorenof\SdkRuntime\DTO
+final class OptionsUpi extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

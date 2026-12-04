@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Source;
  * a source mandate must be sent to the payer. They will trigger a webhook or
  * deliver an email to the customer.
  */
-final class MandateNotification extends \Dmorenof\SdkRuntime\DTO
+final class MandateNotification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

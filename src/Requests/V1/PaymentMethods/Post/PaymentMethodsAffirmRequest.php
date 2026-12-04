@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `affirm` PaymentMethod, this hash contains details about the Affirm payment method.
  */
-final class PaymentMethodsAffirmRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsAffirmRequest extends \SDKGenerator\Runtime\DTO
 {
 }

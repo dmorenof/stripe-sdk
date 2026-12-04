@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * A Mandate is a record of the permission that your customer gives you to debit their payment method.
  */
-final class Mandate extends \Dmorenof\SdkRuntime\DTO
+final class Mandate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer_acceptance',

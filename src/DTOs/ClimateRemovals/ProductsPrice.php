@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ClimateRemovals;
 /**
  * ClimateRemovalsProductsPrice
  */
-final class ProductsPrice extends \Dmorenof\SdkRuntime\DTO
+final class ProductsPrice extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_fees',

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_revolut_pay
  */
-final class RevolutPay extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPay extends \SDKGenerator\Runtime\DTO
 {
 }

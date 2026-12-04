@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\CountrySpec;
 /**
  * CountrySpecVerificationFieldDetails
  */
-final class VerificationFieldDetails extends \Dmorenof\SdkRuntime\DTO
+final class VerificationFieldDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'additional',

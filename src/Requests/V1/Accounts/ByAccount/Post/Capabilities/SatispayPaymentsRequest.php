@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities;
 /**
  * capability_param
  */
-final class SatispayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SatispayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

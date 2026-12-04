@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Responses\V1\Customers\ByCustomer\Cards\ById\PostStatus200;
 
-final class ByIdPostStatus200Response extends \Dmorenof\SdkRuntime\AnyOf
+final class ByIdPostStatus200Response extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Card::class, \StripeSDK\DTOs\BankAccount::class, \StripeSDK\DTOs\Source::class];
     protected const array SELECTOR = [

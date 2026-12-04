@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * A representation of an amount of money, consisting of an amount and a currency.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceAmount extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceAmount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

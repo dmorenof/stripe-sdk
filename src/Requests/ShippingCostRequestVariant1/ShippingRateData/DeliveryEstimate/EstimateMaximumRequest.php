@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ShippingCostRequestVariant1\ShippingRateData\Delive
 /**
  * delivery_estimate_bound
  */
-final class EstimateMaximumRequest extends \Dmorenof\SdkRuntime\DTO
+final class EstimateMaximumRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'unit',

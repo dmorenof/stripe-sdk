@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\BusinessProfile;
 /**
  * monthly_estimated_revenue_specs
  */
-final class EstimatedRevenueRequest extends \Dmorenof\SdkRuntime\DTO
+final class EstimatedRevenueRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

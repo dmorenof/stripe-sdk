@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutP24PaymentMethodOptions
  */
-final class P24PaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class P24PaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

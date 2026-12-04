@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Locations\ByLocation\Post;
  *
  * The Kanji variation of the full address of the location (Japan only).
  */
-final class AddressKanjiRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddressKanjiRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

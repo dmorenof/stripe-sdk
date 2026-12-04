@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_cashapp
  */
-final class MethodOptionsCashapp extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsCashapp extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

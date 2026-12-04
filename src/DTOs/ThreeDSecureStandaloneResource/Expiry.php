@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Information about recurring payment expiry
  */
-final class Expiry extends \Dmorenof\SdkRuntime\DTO
+final class Expiry extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

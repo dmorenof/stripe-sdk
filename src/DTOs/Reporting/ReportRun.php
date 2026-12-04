@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs\Reporting;
  * Note that certain report types can only be run based on your live-mode data (not test-mode
  * data), and will error when queried without a [live-mode API key](https://docs.stripe.com/keys#test-live-modes).
  */
-final class ReportRun extends \Dmorenof\SdkRuntime\DTO
+final class ReportRun extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

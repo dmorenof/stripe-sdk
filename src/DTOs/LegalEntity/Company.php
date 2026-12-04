@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityCompany
  */
-final class Company extends \Dmorenof\SdkRuntime\DTO
+final class Company extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'export_license_id' => [

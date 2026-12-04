@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post\SubscriptionDetails;
 /**
  * subscription_item_update_params
  */
-final class DetailsItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

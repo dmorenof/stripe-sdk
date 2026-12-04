@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * A Tax Association exposes the Tax Transactions that Stripe attempted to create on your behalf based on the PaymentIntent input
  */
-final class Association extends \Dmorenof\SdkRuntime\DTO
+final class Association extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'calculation',
@@ -80,7 +80,7 @@ final class Association extends \Dmorenof\SdkRuntime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Tax\Association\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'payment_intent' => is_string($value) ? $this->payment_intent = $value : parent::assignMember($name, $value),
-            'tax_transaction_attempts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_transaction_attempts = $value === null ? null : new \StripeSDK\Collections\Tax\Association\TransactionAttemptsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceTaxAssociationTransactionAttempts::class)) : parent::assignMember($name, $value),
+            'tax_transaction_attempts' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_transaction_attempts = $value === null ? null : new \StripeSDK\Collections\Tax\Association\TransactionAttemptsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceTaxAssociationTransactionAttempts::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

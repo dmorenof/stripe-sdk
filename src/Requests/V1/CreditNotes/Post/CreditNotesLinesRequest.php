@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CreditNotes\Post;
 /**
  * credit_note_line_item_params
  */
-final class CreditNotesLinesRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreditNotesLinesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

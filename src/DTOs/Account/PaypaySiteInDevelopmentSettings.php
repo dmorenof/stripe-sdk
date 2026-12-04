@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountPaypaySiteInDevelopmentSettings
  */
-final class PaypaySiteInDevelopmentSettings extends \Dmorenof\SdkRuntime\DTO
+final class PaypaySiteInDevelopmentSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'username' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\CardPayments;
 /**
  * decline_charge_on_specs
  */
-final class DeclineOnRequest extends \Dmorenof\SdkRuntime\DTO
+final class DeclineOnRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $avs_failure;
     public bool $cvc_failure;

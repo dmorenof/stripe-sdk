@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataBizumRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataBizumRequest extends \SDKGenerator\Runtime\DTO
 {
 }

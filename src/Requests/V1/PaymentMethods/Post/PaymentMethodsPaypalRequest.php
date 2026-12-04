@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `paypal` PaymentMethod, this hash contains details about the PayPal payment method.
  */
-final class PaymentMethodsPaypalRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsPaypalRequest extends \SDKGenerator\Runtime\DTO
 {
 }

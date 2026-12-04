@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\OutboundTransfers\ByOutboun
  *
  * Details about a returned OutboundTransfer.
  */
-final class ReturnedDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReturnedDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\TestHelpers\Treasury\OutboundTransfers\ByOutboundTransfer\ReturnResource\Post\ReturnedDetails\DetailsCodeEnum $code;
 

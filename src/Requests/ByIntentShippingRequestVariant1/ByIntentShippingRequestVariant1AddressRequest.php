@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ByIntentShippingRequestVariant1;
 /**
  * optional_fields_address
  */
-final class ByIntentShippingRequestVariant1AddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByIntentShippingRequestVariant1AddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutFpxPaymentMethodOptions
  */
-final class FpxPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FpxPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

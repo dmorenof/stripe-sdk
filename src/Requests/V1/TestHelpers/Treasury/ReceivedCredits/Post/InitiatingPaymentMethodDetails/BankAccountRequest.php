@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\ReceivedCredits\Post\Initia
 /**
  * us_bank_account_source_params
  */
-final class BankAccountRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_holder_name' => [

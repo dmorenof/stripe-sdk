@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceBalanceRefresh
  */
-final class BalanceRefresh extends \Dmorenof\SdkRuntime\DTO
+final class BalanceRefresh extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'last_attempted_at',

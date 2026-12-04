@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Radar;
  *
  * Options to configure Radar. See [Radar Session](https://docs.stripe.com/radar/radar-session) for more information.
  */
-final class RadarOptions extends \Dmorenof\SdkRuntime\DTO
+final class RadarOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'session' => [

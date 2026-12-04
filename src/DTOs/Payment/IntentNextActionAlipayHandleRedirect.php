@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionAlipayHandleRedirect
  */
-final class IntentNextActionAlipayHandleRedirect extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionAlipayHandleRedirect extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'native_data' => [

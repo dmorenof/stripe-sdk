@@ -16,7 +16,7 @@ namespace StripeSDK\DTOs\Invoice;
  * This resource and its endpoints allows you to easily track if a payment is associated with a specific invoice and
  * monitor the allocation details of the payments.
  */
-final class Payment extends \Dmorenof\SdkRuntime\DTO
+final class Payment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_requested',

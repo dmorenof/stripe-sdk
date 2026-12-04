@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_klarna
  */
-final class MethodKlarna extends \Dmorenof\SdkRuntime\DTO
+final class MethodKlarna extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The customer's date of birth, if provided.

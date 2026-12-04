@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * APIErrors
  */
-final class ApiErrors extends \Dmorenof\SdkRuntime\DTO
+final class ApiErrors extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

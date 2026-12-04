@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttemptInformat
  *
  * Customer information for this payment.
  */
-final class CustomerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer' => [

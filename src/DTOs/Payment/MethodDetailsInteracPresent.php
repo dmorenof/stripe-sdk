@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_interac_present
  */
-final class MethodDetailsInteracPresent extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsInteracPresent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'exp_month',

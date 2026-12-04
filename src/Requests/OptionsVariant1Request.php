@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * checkout_rendering_options_param
  */
-final class OptionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class OptionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'template' => [

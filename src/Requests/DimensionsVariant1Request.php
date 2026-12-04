@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * package_dimensions_specs
  */
-final class DimensionsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DimensionsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'height',

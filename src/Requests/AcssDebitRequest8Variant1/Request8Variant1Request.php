@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\AcssDebitRequest8Variant1;
 /**
  * invoice_payment_method_options_param
  */
-final class Request8Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request8Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\AcssDebitRequest8Variant1\MandateOptionsRequest $mandate_options;
     public \StripeSDK\Enums\AcssDebitRequest8Variant1\VerificationMethodEnum $verification_method;

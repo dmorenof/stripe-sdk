@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post;
  *
  * Detailed breakdown of amount components. These amounts are denominated in `currency` and in the [smallest currency unit](https://docs.stripe.com/currencies#zero-decimal).
  */
-final class AmountDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmountDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $atm_fee;
     public int $cashback_amount;

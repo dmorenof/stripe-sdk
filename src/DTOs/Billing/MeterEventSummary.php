@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * Note: Meters events are aggregated asynchronously so the meter event summaries provide an eventually consistent view of the reported usage.
  */
-final class MeterEventSummary extends \Dmorenof\SdkRuntime\DTO
+final class MeterEventSummary extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'aggregated_value',

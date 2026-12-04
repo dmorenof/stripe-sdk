@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features;
 /**
  * payment_method_update_param
  */
-final class MethodUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

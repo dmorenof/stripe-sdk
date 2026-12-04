@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Point in Time
  */
-final class DataDocumentReportDateOfBirth extends \Dmorenof\SdkRuntime\DTO
+final class DataDocumentReportDateOfBirth extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Numerical day between 1 and 31.

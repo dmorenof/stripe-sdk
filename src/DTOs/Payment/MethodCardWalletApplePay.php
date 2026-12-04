@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card_wallet_apple_pay
  */
-final class MethodCardWalletApplePay extends \Dmorenof\SdkRuntime\DTO
+final class MethodCardWalletApplePay extends \SDKGenerator\Runtime\DTO
 {
 }

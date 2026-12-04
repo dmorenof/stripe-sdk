@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\IssuingCard;
 /**
  * issuing_card_features_param
  */
-final class CardFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $card_management;
     public bool $card_spend_dispute_management;

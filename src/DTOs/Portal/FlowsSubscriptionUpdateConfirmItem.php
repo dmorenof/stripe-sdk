@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsSubscriptionUpdateConfirmItem
  */
-final class FlowsSubscriptionUpdateConfirmItem extends \Dmorenof\SdkRuntime\DTO
+final class FlowsSubscriptionUpdateConfirmItem extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

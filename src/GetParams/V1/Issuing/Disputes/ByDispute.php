@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Issuing\Disputes;
 
-final class ByDispute extends \Dmorenof\SdkRuntime\DTO
+final class ByDispute extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPrivatePaymentMethodsCardPresentCommonWallet
  */
-final class FlowsPrivatePaymentMethodsCardPresentCommonWallet extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPrivatePaymentMethodsCardPresentCommonWallet extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Po
  *
  * The set of functionalities that the platform can restrict on the FinancialAccount.
  */
-final class PlatformRestrictionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PlatformRestrictionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\PlatformRestrictions\InboundFlowsEnum $inbound_flows;
     public \StripeSDK\Enums\V1\Treasury\FinancialAccounts\ByFinancialAccount\Post\PlatformRestrictions\OutboundFlowsEnum $outbound_flows;

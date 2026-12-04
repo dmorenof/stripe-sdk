@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryOutboundTransfersResourceACHTrackingDetails
  */
-final class OutboundTransfersResourceAchTrackingDetails extends \Dmorenof\SdkRuntime\DTO
+final class OutboundTransfersResourceAchTrackingDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'trace_id',

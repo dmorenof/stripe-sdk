@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_multi_use
  */
-final class MultiUse extends \Dmorenof\SdkRuntime\DTO
+final class MultiUse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The amount of the payment on a multi use mandate.

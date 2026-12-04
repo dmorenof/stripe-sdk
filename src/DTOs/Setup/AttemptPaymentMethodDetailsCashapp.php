@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_cashapp
  */
-final class AttemptPaymentMethodDetailsCashapp extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsCashapp extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * [Tax codes](https://stripe.com/docs/tax/tax-categories) classify goods and services for tax purposes.
  */
-final class TaxCode extends \Dmorenof\SdkRuntime\DTO
+final class TaxCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

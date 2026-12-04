@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxRateDetails
  */
-final class ResourceTaxRateDetails extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxRateDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'percentage_decimal',

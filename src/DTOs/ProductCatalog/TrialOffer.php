@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\ProductCatalog;
  * You attach a TrialOffer to a subscription item
  * using `items[current_trial][trial_offer]` when creating or updating a subscription.
  */
-final class TrialOffer extends \Dmorenof\SdkRuntime\DTO
+final class TrialOffer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'active',

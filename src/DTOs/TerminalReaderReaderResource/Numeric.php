@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Information about a number being collected using a reader
  */
-final class Numeric extends \Dmorenof\SdkRuntime\DTO
+final class Numeric extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'value' => [

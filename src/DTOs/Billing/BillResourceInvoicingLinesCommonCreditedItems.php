@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingBillResourceInvoicingLinesCommonCreditedItems
  */
-final class BillResourceInvoicingLinesCommonCreditedItems extends \Dmorenof\SdkRuntime\DTO
+final class BillResourceInvoicingLinesCommonCreditedItems extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'invoice',

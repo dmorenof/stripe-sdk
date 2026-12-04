@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * setup_intent_payment_method_options_param
  */
-final class OptionsBizumRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsBizumRequest extends \SDKGenerator\Runtime\DTO
 {
 }

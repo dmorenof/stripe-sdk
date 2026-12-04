@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
 /**
  * ChallengeDetailsResource
  */
-final class ChallengeDetails extends \Dmorenof\SdkRuntime\DTO
+final class ChallengeDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

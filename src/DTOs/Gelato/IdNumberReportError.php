@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoIdNumberReportError
  */
-final class IdNumberReportError extends \Dmorenof\SdkRuntime\DTO
+final class IdNumberReportError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reason' => [

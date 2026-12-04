@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EvidenceDuplicateRequestVariant1;
 
-final class CheckImageRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class CheckImageRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\ImageVariant2Enum::class];
     protected const array SELECTOR = [

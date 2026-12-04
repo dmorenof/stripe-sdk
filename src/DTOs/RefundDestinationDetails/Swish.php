@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\RefundDestinationDetails;
 /**
  * refund_destination_details_swish
  */
-final class Swish extends \Dmorenof\SdkRuntime\DTO
+final class Swish extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'network_decline_code' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionSchedulesResourcePauseSchedulePause
  */
-final class SchedulesResourcePauseSchedulePause extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesResourcePauseSchedulePause extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'pause_at',

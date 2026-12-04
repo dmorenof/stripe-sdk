@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Persons\Post\Documents;
 /**
  * documents_param
  */
-final class DocumentsPassportRequest extends \Dmorenof\SdkRuntime\DTO
+final class DocumentsPassportRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Collections\V1\Accounts\ByAccount\Persons\Post\Documents\Passport\PassportFilesCollection $files;
 }

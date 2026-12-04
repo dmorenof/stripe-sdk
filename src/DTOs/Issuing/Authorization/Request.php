@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing\Authorization;
 /**
  * IssuingAuthorizationRequest
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

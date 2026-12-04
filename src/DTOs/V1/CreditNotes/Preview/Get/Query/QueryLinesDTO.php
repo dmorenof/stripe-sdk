@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\CreditNotes\Preview\Get\Query;
 /**
  * credit_note_line_item_params
  */
-final class QueryLinesDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryLinesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

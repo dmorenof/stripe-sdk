@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ThreeDSecure\Authentications\Post\FutureUsage\Re
 /**
  * expiry
  */
-final class RecurringExpiryRequest extends \Dmorenof\SdkRuntime\DTO
+final class RecurringExpiryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

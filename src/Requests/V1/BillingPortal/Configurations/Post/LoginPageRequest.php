@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post;
  *
  * The hosted login page for this configuration. Learn more about the portal login page in our [integration docs](https://stripe.com/docs/billing/subscriptions/integrating-customer-portal#share).
  */
-final class LoginPageRequest extends \Dmorenof\SdkRuntime\DTO
+final class LoginPageRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

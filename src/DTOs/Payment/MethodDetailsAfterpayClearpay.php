@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_afterpay_clearpay
  */
-final class MethodDetailsAfterpayClearpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsAfterpayClearpay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'order_id' => [

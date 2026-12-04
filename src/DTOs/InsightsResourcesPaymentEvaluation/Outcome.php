@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Outcome details for this payment evaluation.
  */
-final class Outcome extends \Dmorenof\SdkRuntime\DTO
+final class Outcome extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

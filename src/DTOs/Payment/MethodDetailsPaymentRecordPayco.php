@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_payco
  */
-final class MethodDetailsPaymentRecordPayco extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordPayco extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

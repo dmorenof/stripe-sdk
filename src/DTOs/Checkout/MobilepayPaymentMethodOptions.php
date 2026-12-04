@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutMobilepayPaymentMethodOptions
  */
-final class MobilepayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class MobilepayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

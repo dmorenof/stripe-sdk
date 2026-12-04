@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceMandateNotificationSepaDebitData
  */
-final class MandateNotificationSepaDebitData extends \Dmorenof\SdkRuntime\DTO
+final class MandateNotificationSepaDebitData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'creditor_identifier' => [

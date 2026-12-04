@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `custom` PaymentMethod, this hash contains details about the Custom payment method.
  */
-final class PaymentMethodsCustomRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsCustomRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalSubscriptionUpdate
  */
-final class SubscriptionUpdate extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'default_allowed_updates',
@@ -48,7 +48,7 @@ final class SubscriptionUpdate extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'billing_cycle_anchor' => $value === null || is_string($value) ? $this->billing_cycle_anchor = $value === null ? null : \StripeSDK\Enums\Portal\SubscriptionUpdate\CycleAnchorEnum::from($value) : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
-            'products' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->products = $value === null ? null : new \StripeSDK\Collections\Portal\SubscriptionUpdate\ProductsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Portal\SubscriptionUpdateProduct::class)) : parent::assignMember($name, $value),
+            'products' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->products = $value === null ? null : new \StripeSDK\Collections\Portal\SubscriptionUpdate\ProductsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Portal\SubscriptionUpdateProduct::class)) : parent::assignMember($name, $value),
             'proration_behavior' => is_string($value) ? $this->proration_behavior = \StripeSDK\Enums\Portal\SubscriptionUpdate\ProrationBehaviorEnum::from($value) : parent::assignMember($name, $value),
             'schedule_at_period_end' => $value instanceof \stdClass ? $this->schedule_at_period_end = new \StripeSDK\DTOs\Portal\ResourceScheduleUpdateAtPeriodEnd($value) : parent::assignMember($name, $value),
             'trial_update_behavior' => is_string($value) ? $this->trial_update_behavior = \StripeSDK\Enums\Portal\SubscriptionUpdate\UpdateBehaviorEnum::from($value) : parent::assignMember($name, $value),

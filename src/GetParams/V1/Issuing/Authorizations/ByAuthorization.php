@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Issuing\Authorizations;
 
-final class ByAuthorization extends \Dmorenof\SdkRuntime\DTO
+final class ByAuthorization extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

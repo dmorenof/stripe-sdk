@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionPendingInvoiceItemInterval
  */
-final class PendingInvoiceItemInterval extends \Dmorenof\SdkRuntime\DTO
+final class PendingInvoiceItemInterval extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

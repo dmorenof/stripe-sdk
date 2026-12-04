@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\AccountLinks\Post;
  *
  * Specifies the requirements that Stripe collects from connected accounts in the Connect Onboarding flow.
  */
-final class CollectionOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CollectionOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\AccountLinks\Post\CollectionOptions\OptionsFieldsEnum $fields;
     public \StripeSDK\Enums\V1\AccountLinks\Post\CollectionOptions\FutureRequirementsEnum $future_requirements;

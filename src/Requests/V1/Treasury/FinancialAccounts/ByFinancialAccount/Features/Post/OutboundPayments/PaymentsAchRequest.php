@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\ByFinancialAccount\Fe
 /**
  * access_with_ach_details_outbound
  */
-final class PaymentsAchRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsAchRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',

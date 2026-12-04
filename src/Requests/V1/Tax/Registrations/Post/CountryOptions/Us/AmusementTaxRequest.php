@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * local_amusement_tax
  */
-final class AmusementTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class AmusementTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

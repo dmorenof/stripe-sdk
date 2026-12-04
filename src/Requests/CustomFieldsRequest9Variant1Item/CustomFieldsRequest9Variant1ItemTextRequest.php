@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomFieldsRequest9Variant1Item;
 /**
  * custom_field_text_param
  */
-final class CustomFieldsRequest9Variant1ItemTextRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsRequest9Variant1ItemTextRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_value' => [

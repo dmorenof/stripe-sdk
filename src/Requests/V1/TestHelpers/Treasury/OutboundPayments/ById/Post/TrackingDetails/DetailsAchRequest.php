@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\OutboundPayments\ById\Post\
 /**
  * ach_tracking_details_params
  */
-final class DetailsAchRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsAchRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'trace_id',

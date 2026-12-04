@@ -21,7 +21,7 @@ namespace StripeSDK\DTOs\Transfer;
  *
  * Related guide: [Reverse transfers](https://docs.stripe.com/connect/separate-charges-and-transfers#reverse-transfers)
  */
-final class Reversal extends \Dmorenof\SdkRuntime\DTO
+final class Reversal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

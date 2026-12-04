@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceCompletionBehaviorConfirmationPage
  */
-final class LinksResourceCompletionBehaviorConfirmationPage extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceCompletionBehaviorConfirmationPage extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'custom_message' => [

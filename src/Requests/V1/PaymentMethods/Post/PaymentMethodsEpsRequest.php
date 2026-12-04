@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `eps` PaymentMethod, this hash contains details about the EPS payment method.
  */
-final class PaymentMethodsEpsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsEpsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank' => [

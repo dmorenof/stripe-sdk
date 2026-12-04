@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeMultibanco extends \Dmorenof\SdkRuntime\DTO
+final class TypeMultibanco extends \SDKGenerator\Runtime\DTO
 {
     public ?string $entity;
     public ?string $reference;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodKlarnaDetailsResourcePayerDetails
  */
-final class KlarnaDetailsResourcePayerDetails extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaDetailsResourcePayerDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The payer's address

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Toggle settings for enabling/disabling an inbound ACH specific feature
  */
-final class FinancialAccountsResourceInboundAchToggleSettings extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceInboundAchToggleSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'requested',
@@ -35,7 +35,7 @@ final class FinancialAccountsResourceInboundAchToggleSettings extends \Dmorenof\
         match ($name) {
             'requested' => is_bool($value) ? $this->requested = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \StripeSDK\Enums\Treasury\FinancialAccountsResourceInboundAchToggleSettings\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'status_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->status_details = new \StripeSDK\Collections\Treasury\FinancialAccountsResourceAbaToggleSettings\StatusDetailsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Treasury\FinancialAccountsResourceTogglesSettingStatusDetails::class)) : parent::assignMember($name, $value),
+            'status_details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->status_details = new \StripeSDK\Collections\Treasury\FinancialAccountsResourceAbaToggleSettings\StatusDetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Treasury\FinancialAccountsResourceTogglesSettingStatusDetails::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

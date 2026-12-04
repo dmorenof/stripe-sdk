@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodAmazonPayDetailsResourceFunding
  */
-final class AmazonPayDetailsResourceFunding extends \Dmorenof\SdkRuntime\DTO
+final class AmazonPayDetailsResourceFunding extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod\AmazonPayDetailsResourceFundingResourceFundingCard $card;
     /**

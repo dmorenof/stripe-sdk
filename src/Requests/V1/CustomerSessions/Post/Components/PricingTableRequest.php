@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CustomerSessions\Post\Components;
 /**
  * pricing_table_param
  */
-final class PricingTableRequest extends \Dmorenof\SdkRuntime\DTO
+final class PricingTableRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

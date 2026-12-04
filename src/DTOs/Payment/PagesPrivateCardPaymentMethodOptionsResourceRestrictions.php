@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesPrivateCardPaymentMethodOptionsResourceRestrictions
  */
-final class PagesPrivateCardPaymentMethodOptionsResourceRestrictions extends \Dmorenof\SdkRuntime\DTO
+final class PagesPrivateCardPaymentMethodOptionsResourceRestrictions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The card brands to block. If a customer enters or selects a card belonging to a blocked brand, they can't complete the payment.

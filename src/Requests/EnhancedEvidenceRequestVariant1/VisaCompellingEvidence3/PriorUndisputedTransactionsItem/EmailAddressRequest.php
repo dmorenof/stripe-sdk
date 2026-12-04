@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\EnhancedEvidenceRequestVariant1\VisaCompellingEvidence3\PriorUndisputedTransactionsItem;
 
-final class EmailAddressRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class EmailAddressRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\EmailAddressRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

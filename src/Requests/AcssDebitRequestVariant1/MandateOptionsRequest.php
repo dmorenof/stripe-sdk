@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\AcssDebitRequestVariant1;
 /**
  * mandate_options_param
  */
-final class MandateOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\AcssDebitRequestVariant1\MandateOptions\TransactionTypeEnum $transaction_type;
 

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Lines\ByLineItemId\Post;
  *
  * Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline.
  */
-final class PriceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PriceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

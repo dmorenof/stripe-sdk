@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post
  *
  * Korean cards let users pay using locally issued cards from South Korea.
  */
-final class KrCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class KrCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\ByConfiguration\Post\KrCard\DisplayPreferenceRequest $display_preference;
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\PathParams\V1\Customers\ByCustomer\Sources\ById;
 
-final class Verify extends \Dmorenof\SdkRuntime\DTO
+final class Verify extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

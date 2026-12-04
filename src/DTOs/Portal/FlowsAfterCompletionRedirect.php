@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsAfterCompletionRedirect
  */
-final class FlowsAfterCompletionRedirect extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAfterCompletionRedirect extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'return_url',

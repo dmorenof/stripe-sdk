@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * Wallet-specific configuration.
  */
-final class WalletOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class WalletOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Checkout\Sessions\Post\WalletOptions\OptionsLinkRequest $link;
 }

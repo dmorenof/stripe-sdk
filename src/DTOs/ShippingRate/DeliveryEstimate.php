@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ShippingRate;
 /**
  * ShippingRateDeliveryEstimate
  */
-final class DeliveryEstimate extends \Dmorenof\SdkRuntime\DTO
+final class DeliveryEstimate extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The upper bound of the estimated range. If empty, represents no upper bound i.e., infinite.

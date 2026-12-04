@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_blik
  */
-final class PaymentMethodOptionsBlik extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBlik extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Subscription\PaymentMethodOptionsMandateOptionsBlik $mandate_options;
 

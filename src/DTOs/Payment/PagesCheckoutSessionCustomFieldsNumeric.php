@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCustomFieldsNumeric
  */
-final class PagesCheckoutSessionCustomFieldsNumeric extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCustomFieldsNumeric extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_value' => [

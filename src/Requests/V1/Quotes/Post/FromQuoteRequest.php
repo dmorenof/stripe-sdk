@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Quotes\Post;
  *
  * Clone an existing quote. The new quote will be created in `status=draft`. When using this parameter, you cannot specify any other parameters except for `expires_at`.
  */
-final class FromQuoteRequest extends \Dmorenof\SdkRuntime\DTO
+final class FromQuoteRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'quote',

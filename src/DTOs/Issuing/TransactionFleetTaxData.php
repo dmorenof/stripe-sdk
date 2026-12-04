@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionFleetTaxData
  */
-final class TransactionFleetTaxData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionFleetTaxData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Amount of state or provincial Sales Tax included in the transaction amount. Null if not reported by merchant or not subject to tax.

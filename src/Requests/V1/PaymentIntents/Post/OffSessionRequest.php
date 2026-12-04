@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentIntents\Post;
 
-final class OffSessionRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class OffSessionRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['bool', \StripeSDK\Enums\SessionVariant2Enum::class];
     protected const array SELECTOR = [

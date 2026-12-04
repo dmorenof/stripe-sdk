@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * customer_acceptance
  */
-final class Acceptance extends \Dmorenof\SdkRuntime\DTO
+final class Acceptance extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

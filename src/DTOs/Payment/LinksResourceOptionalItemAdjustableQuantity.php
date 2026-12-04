@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceOptionalItemAdjustableQuantity
  */
-final class LinksResourceOptionalItemAdjustableQuantity extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceOptionalItemAdjustableQuantity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

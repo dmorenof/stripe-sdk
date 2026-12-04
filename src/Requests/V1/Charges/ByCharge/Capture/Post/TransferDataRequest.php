@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Charges\ByCharge\Capture\Post;
  *
  * An optional dictionary including the account to automatically transfer to as part of a destination charge. [See the Connect documentation](https://docs.stripe.com/connect/destination-charges) for details.
  */
-final class TransferDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class TransferDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
 

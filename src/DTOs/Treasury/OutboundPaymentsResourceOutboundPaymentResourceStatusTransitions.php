@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Treasury;
 /**
  * TreasuryOutboundPaymentsResourceOutboundPaymentResourceStatusTransitions
  */
-final class OutboundPaymentsResourceOutboundPaymentResourceStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPaymentsResourceOutboundPaymentResourceStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp describing when an OutboundPayment changed status to `canceled`.

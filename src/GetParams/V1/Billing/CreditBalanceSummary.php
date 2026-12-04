@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Billing;
 
-final class CreditBalanceSummary extends \Dmorenof\SdkRuntime\DTO
+final class CreditBalanceSummary extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filter',

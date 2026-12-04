@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\BalanceReport;
 /**
  * base_features_param
  */
-final class ReportFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
 }

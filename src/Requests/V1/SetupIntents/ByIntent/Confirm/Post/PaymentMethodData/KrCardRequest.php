@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class KrCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class KrCardRequest extends \SDKGenerator\Runtime\DTO
 {
 }

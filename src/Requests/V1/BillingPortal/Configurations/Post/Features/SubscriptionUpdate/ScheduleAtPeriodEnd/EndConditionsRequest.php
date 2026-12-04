@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\Post\Features\Subsc
 /**
  * schedule_update_at_period_end_condition_param
  */
-final class EndConditionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class EndConditionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

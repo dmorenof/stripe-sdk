@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxTransactionShippingCost
  */
-final class ResourceTaxTransactionShippingCost extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxTransactionShippingCost extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

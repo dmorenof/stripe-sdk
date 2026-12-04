@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_interac_present_receipt
  */
-final class MethodDetailsInteracPresentReceipt extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsInteracPresentReceipt extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'application_cryptogram' => [

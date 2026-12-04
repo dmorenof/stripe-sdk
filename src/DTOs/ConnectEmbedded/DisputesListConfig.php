@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedDisputesListConfig
  */
-final class DisputesListConfig extends \Dmorenof\SdkRuntime\DTO
+final class DisputesListConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

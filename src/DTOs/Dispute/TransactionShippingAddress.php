@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeTransactionShippingAddress
  */
-final class TransactionShippingAddress extends \Dmorenof\SdkRuntime\DTO
+final class TransactionShippingAddress extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

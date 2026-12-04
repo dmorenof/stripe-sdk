@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingPersonalizationDesignCarrierText
  */
-final class PersonalizationDesignCarrierText extends \Dmorenof\SdkRuntime\DTO
+final class PersonalizationDesignCarrierText extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'footer_body' => [

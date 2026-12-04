@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Settings\Post;
  *
  * Default configuration to be used on Stripe Tax calculations.
  */
-final class SettingsDefaultsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsDefaultsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tax\Settings\Post\Defaults\TaxBehaviorEnum $tax_behavior;
     public string $tax_code;

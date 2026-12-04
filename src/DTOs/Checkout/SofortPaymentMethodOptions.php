@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSofortPaymentMethodOptions
  */
-final class SofortPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SofortPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_sepa_debit
  */
-final class SepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reference',

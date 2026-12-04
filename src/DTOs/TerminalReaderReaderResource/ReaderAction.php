@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents an action performed by the reader
  */
-final class ReaderAction extends \Dmorenof\SdkRuntime\DTO
+final class ReaderAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post;
  *
  * Encodes whether a FinancialAccount has access to a particular feature. Stripe or the platform can control features via the requested field.
  */
-final class FinancialAccountsFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features\CardIssuingRequest $card_issuing;
     public \StripeSDK\Requests\V1\Treasury\FinancialAccounts\Post\Features\DepositInsuranceRequest $deposit_insurance;

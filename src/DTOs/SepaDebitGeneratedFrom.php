@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * sepa_debit_generated_from
  */
-final class SepaDebitGeneratedFrom extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitGeneratedFrom extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the Charge that generated this PaymentMethod, if any.

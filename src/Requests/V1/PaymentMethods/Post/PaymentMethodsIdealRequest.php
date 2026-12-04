@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `ideal` PaymentMethod, this hash contains details about the iDEAL payment method.
  */
-final class PaymentMethodsIdealRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsIdealRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bank' => [

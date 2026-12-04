@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * A subset of parameters to be passed to PaymentIntent creation for Checkout Sessions in `payment` mode.
  */
-final class IntentDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class IntentDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

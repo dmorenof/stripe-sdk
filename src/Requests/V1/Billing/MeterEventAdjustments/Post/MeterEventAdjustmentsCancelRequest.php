@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\MeterEventAdjustments\Post;
  *
  * Specifies which event to cancel.
  */
-final class MeterEventAdjustmentsCancelRequest extends \Dmorenof\SdkRuntime\DTO
+final class MeterEventAdjustmentsCancelRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'identifier' => [

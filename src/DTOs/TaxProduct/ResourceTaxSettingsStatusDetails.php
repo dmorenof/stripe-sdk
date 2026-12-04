@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxSettingsStatusDetails
  */
-final class ResourceTaxSettingsStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxSettingsStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\TaxProduct\ResourceTaxSettingsStatusDetailsResourceActive $active;
     public \StripeSDK\DTOs\TaxProduct\ResourceTaxSettingsStatusDetailsResourcePending $pending;

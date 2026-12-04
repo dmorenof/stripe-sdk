@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * BillingBillResourceInvoicingLinesCommonProrationDetails
  */
-final class BillResourceInvoicingLinesCommonProrationDetails extends \Dmorenof\SdkRuntime\DTO
+final class BillResourceInvoicingLinesCommonProrationDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * For a credit proration `line_item`, the original debit line_items to which the credit proration applies.

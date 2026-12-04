@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class PromptpayVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class PromptpayVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsPromptpayRequestVariant1\FutureUsageEnum $setup_future_usage;
 

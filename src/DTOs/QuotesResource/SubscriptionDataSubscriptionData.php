@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\QuotesResource;
 /**
  * QuotesResourceSubscriptionDataSubscriptionData
  */
-final class SubscriptionDataSubscriptionData extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionDataSubscriptionData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_mode',

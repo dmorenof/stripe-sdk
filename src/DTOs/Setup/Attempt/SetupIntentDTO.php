@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Setup\Attempt;
 
-final class SetupIntentDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class SetupIntentDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Setup\Intent::class];
     protected const array SELECTOR = [

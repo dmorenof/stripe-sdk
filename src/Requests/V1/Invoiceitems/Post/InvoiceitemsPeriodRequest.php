@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoiceitems\Post;
  *
  * The period associated with this invoice item. When set to different values, the period will be rendered on the invoice. If you have [Stripe Revenue Recognition](https://docs.stripe.com/revenue-recognition) enabled, the period will be used to recognize and defer revenue. See the [Revenue Recognition documentation](https://docs.stripe.com/revenue-recognition/methodology/subscriptions-and-invoicing) for details.
  */
-final class InvoiceitemsPeriodRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceitemsPeriodRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

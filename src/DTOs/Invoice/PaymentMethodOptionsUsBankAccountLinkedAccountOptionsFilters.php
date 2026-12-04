@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_us_bank_account_linked_account_options_filters
  */
-final class PaymentMethodOptionsUsBankAccountLinkedAccountOptionsFilters extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsUsBankAccountLinkedAccountOptionsFilters extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The account subcategories to use to filter for possible accounts to link. Valid subcategories are `checking` and `savings`.

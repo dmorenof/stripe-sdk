@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCustomFieldsOption
  */
-final class PagesCheckoutSessionCustomFieldsOption extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCustomFieldsOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

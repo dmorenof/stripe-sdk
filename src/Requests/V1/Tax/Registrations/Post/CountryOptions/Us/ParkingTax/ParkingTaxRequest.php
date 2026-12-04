@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us\Parking
 /**
  * parking_tax
  */
-final class ParkingTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class ParkingTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

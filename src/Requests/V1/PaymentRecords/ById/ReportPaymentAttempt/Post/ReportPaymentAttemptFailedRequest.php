@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ById\ReportPaymentAttempt\Post;
  *
  * Information about the payment attempt failure.
  */
-final class ReportPaymentAttemptFailedRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReportPaymentAttemptFailedRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'failed_at',

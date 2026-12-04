@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Details about installment payments
  */
-final class Installment extends \Dmorenof\SdkRuntime\DTO
+final class Installment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'expiry',

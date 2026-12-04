@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceBalanceAPIResourceCashBalance
  */
-final class BalanceApiResourceCashBalance extends \Dmorenof\SdkRuntime\DTO
+final class BalanceApiResourceCashBalance extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The funds available to the account holder. Typically this is the current balance after subtracting any outbound pending transactions and adding any inbound pending transactions.

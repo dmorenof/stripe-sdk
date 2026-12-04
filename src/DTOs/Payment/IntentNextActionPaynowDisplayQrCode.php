@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionPaynowDisplayQrCode
  */
-final class IntentNextActionPaynowDisplayQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionPaynowDisplayQrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

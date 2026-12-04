@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains information about the future authorisations related to this authentication
  */
-final class FutureUsage extends \Dmorenof\SdkRuntime\DTO
+final class FutureUsage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

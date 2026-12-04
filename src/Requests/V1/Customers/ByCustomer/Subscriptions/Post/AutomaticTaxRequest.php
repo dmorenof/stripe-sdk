@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post;
  *
  * Automatic tax settings for this subscription.
  */
-final class AutomaticTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class AutomaticTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

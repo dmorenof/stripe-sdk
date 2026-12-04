@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post\CustomText;
 
-final class ShippingAddressRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ShippingAddressRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\ShippingAddressRequest3Variant1\Request3Variant1Request::class, \StripeSDK\Enums\ShippingAddressRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Event reported for this payment evaluation.
  */
-final class Event extends \Dmorenof\SdkRuntime\DTO
+final class Event extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'occurred_at',

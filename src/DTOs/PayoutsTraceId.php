@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * PayoutsTraceID
  */
-final class PayoutsTraceId extends \Dmorenof\SdkRuntime\DTO
+final class PayoutsTraceId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

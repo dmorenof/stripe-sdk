@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs\Treasury;
  * Stripe Treasury for Platforms provides users with a container for money called a FinancialAccount that is separate from their Payments balance.
  * FinancialAccounts serve as the source and destination of Treasury for Platform’s money movement APIs.
  */
-final class FinancialAccount extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'balance',
@@ -128,7 +128,7 @@ final class FinancialAccount extends \Dmorenof\SdkRuntime\DTO
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'created' => is_int($value) ? $this->created = $value : parent::assignMember($name, $value),
             'features' => $value instanceof \stdClass ? $this->features = new \StripeSDK\DTOs\Treasury\FinancialAccountFeatures($value) : parent::assignMember($name, $value),
-            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\Treasury\FinancialAccount\FinancialAddressesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Treasury\FinancialAccountsResourceFinancialAddress::class)) : parent::assignMember($name, $value),
+            'financial_addresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->financial_addresses = new \StripeSDK\Collections\Treasury\FinancialAccount\FinancialAddressesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Treasury\FinancialAccountsResourceFinancialAddress::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'is_default' => is_bool($value) ? $this->is_default = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),

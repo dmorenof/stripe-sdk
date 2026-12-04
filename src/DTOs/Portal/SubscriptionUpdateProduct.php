@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalSubscriptionUpdateProduct
  */
-final class SubscriptionUpdateProduct extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionUpdateProduct extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'adjustable_quantity',

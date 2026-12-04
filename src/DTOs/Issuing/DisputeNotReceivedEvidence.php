@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingDisputeNotReceivedEvidence
  */
-final class DisputeNotReceivedEvidence extends \Dmorenof\SdkRuntime\DTO
+final class DisputeNotReceivedEvidence extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'explanation' => [

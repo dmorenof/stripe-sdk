@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_single_use
  */
-final class SingleUse extends \Dmorenof\SdkRuntime\DTO
+final class SingleUse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

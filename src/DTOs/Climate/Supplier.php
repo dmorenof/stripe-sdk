@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Climate;
  *
  * A supplier of carbon removal.
  */
-final class Supplier extends \Dmorenof\SdkRuntime\DTO
+final class Supplier extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
@@ -90,7 +90,7 @@ final class Supplier extends \Dmorenof\SdkRuntime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'info_url' => is_string($value) ? $this->info_url = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
-            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \StripeSDK\Collections\Climate\Supplier\LocationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\ClimateRemovals\Location::class)) : parent::assignMember($name, $value),
+            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \StripeSDK\Collections\Climate\Supplier\LocationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\ClimateRemovals\Location::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Climate\Supplier\ObjectEnum::from($value) : parent::assignMember($name, $value),
             'removal_pathway' => is_string($value) ? $this->removal_pathway = \StripeSDK\Enums\Climate\Supplier\RemovalPathwayEnum::from($value) : parent::assignMember($name, $value),

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_interac_present
  */
-final class MethodOptionsInteracPresent extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsInteracPresent extends \SDKGenerator\Runtime\DTO
 {
 }

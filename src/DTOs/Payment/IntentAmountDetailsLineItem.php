@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntent LineItem
  */
-final class IntentAmountDetailsLineItem extends \Dmorenof\SdkRuntime\DTO
+final class IntentAmountDetailsLineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

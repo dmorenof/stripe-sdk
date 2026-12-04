@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_billie
  */
-final class PaymentMethodOptionsBillie extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsBillie extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

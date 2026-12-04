@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\Post;
  *
  * The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
  */
-final class ByInvoiceIssuerRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByInvoiceIssuerRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

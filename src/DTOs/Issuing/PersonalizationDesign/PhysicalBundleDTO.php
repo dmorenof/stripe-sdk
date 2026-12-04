@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Issuing\PersonalizationDesign;
 
-final class PhysicalBundleDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class PhysicalBundleDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Issuing\PhysicalBundle::class];
     protected const array SELECTOR = [

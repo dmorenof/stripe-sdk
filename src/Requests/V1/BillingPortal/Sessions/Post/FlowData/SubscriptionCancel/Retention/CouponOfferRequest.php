@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Sessions\Post\FlowData\Subscriptio
 /**
  * coupon_offer_param
  */
-final class CouponOfferRequest extends \Dmorenof\SdkRuntime\DTO
+final class CouponOfferRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'coupon',

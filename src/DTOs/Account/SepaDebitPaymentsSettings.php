@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountSepaDebitPaymentsSettings
  */
-final class SepaDebitPaymentsSettings extends \Dmorenof\SdkRuntime\DTO
+final class SepaDebitPaymentsSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'creditor_id' => [

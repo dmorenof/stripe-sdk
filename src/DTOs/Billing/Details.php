@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Billing;
 /**
  * billing_details
  */
-final class Details extends \Dmorenof\SdkRuntime\DTO
+final class Details extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'email' => [

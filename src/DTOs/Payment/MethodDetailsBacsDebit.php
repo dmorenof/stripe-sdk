@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_bacs_debit
  */
-final class MethodDetailsBacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsBacsDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'expected_debit_date' => [

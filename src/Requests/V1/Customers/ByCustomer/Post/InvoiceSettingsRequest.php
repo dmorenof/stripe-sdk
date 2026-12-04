@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Post;
  *
  * Default invoice settings for this customer.
  */
-final class InvoiceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'default_payment_method' => [

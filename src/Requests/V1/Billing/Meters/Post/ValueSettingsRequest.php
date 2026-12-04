@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\Meters\Post;
  *
  * Fields that specify how to calculate a meter event's value.
  */
-final class ValueSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ValueSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event_payload_key',

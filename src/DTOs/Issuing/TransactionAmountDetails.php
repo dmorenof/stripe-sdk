@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionAmountDetails
  */
-final class TransactionAmountDetails extends \Dmorenof\SdkRuntime\DTO
+final class TransactionAmountDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The fee charged by the ATM for the cash withdrawal.

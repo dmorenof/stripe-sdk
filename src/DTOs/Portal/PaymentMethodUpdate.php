@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalPaymentMethodUpdate
  */
-final class PaymentMethodUpdate extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodUpdate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

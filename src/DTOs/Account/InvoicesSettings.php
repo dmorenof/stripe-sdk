@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountInvoicesSettings
  */
-final class InvoicesSettings extends \Dmorenof\SdkRuntime\DTO
+final class InvoicesSettings extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The list of default Account Tax IDs to automatically include on invoices. Account Tax IDs get added when an invoice is finalized.

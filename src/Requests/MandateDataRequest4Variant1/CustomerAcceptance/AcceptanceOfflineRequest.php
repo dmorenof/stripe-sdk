@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\MandateDataRequest4Variant1\CustomerAcceptance;
 /**
  * offline_param
  */
-final class AcceptanceOfflineRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptanceOfflineRequest extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\SetReaderDisplay\Post;
  *
  * Cart details to display on the reader screen, including line items, amounts, and currency.
  */
-final class SetReaderDisplayCartRequest extends \Dmorenof\SdkRuntime\DTO
+final class SetReaderDisplayCartRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

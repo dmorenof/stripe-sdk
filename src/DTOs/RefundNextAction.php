@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * RefundNextAction
  */
-final class RefundNextAction extends \Dmorenof\SdkRuntime\DTO
+final class RefundNextAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

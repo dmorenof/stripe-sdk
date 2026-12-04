@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardFraudWarning
  */
-final class CardFraudWarning extends \Dmorenof\SdkRuntime\DTO
+final class CardFraudWarning extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp of the most recent fraud warning.

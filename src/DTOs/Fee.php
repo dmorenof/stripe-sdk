@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * Fee
  */
-final class Fee extends \Dmorenof\SdkRuntime\DTO
+final class Fee extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

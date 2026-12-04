@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ProductCatalog\TrialOffers\Post\EndBehavior;
 /**
  * trial_offer_end_behavior_transition_param
  */
-final class BehaviorTransitionRequest extends \Dmorenof\SdkRuntime\DTO
+final class BehaviorTransitionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'price',

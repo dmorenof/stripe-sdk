@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Balance;
 /**
  * BalanceSettingsResourceStartOfDay
  */
-final class SettingsResourceStartOfDay extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResourceStartOfDay extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hour',

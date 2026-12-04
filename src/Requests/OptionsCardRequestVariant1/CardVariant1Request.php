@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsCardRequestVariant1;
 /**
  * subscription_payment_method_options_param
  */
-final class CardVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class CardVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'network' => [

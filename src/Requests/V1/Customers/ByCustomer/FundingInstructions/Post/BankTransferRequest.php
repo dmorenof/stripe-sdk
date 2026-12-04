@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\FundingInstructions\Post;
  *
  * Additional parameters for `bank_transfer` funding types
  */
-final class BankTransferRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankTransferRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs\Radar;
  *
  * Related guide: [Early fraud warnings](https://docs.stripe.com/disputes/measuring#early-fraud-warnings)
  */
-final class EarlyFraudWarning extends \Dmorenof\SdkRuntime\DTO
+final class EarlyFraudWarning extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'actionable',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeAchCreditTransfer extends \Dmorenof\SdkRuntime\DTO
+final class TypeAchCreditTransfer extends \SDKGenerator\Runtime\DTO
 {
     public ?string $account_number;
     public ?string $bank_name;

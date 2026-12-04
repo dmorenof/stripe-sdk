@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_upi
  */
-final class PaymentMethodOptionsUpi extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsUpi extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Invoice\PaymentMethodOptionsMandateOptionsUpi $mandate_options;
 

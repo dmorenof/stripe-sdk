@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * Related guide: [Usage based billing](https://docs.stripe.com/billing/subscriptions/usage-based)
  */
-final class Meter extends \Dmorenof\SdkRuntime\DTO
+final class Meter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

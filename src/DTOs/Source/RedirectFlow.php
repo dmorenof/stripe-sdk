@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceRedirectFlow
  */
-final class RedirectFlow extends \Dmorenof\SdkRuntime\DTO
+final class RedirectFlow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'return_url',

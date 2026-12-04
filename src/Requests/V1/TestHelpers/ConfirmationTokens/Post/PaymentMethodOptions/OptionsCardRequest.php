@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * card_param
  */
-final class OptionsCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMethodOptions\Card\CardInstallmentsRequest $installments;
 }

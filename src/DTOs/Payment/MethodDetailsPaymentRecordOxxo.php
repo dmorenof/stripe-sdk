@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_oxxo
  */
-final class MethodDetailsPaymentRecordOxxo extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordOxxo extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'number' => [

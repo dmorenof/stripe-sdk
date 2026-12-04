@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\UpdateProductsRequest2Variant1Item;
 /**
  * subscription_update_product_adjustable_quantity_param
  */
-final class AdjustableQuantityRequest extends \Dmorenof\SdkRuntime\DTO
+final class AdjustableQuantityRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class RevolutPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class RevolutPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutAffirmPaymentMethodOptions
  */
-final class AffirmPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class AffirmPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

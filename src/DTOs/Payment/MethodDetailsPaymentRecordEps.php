@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_payment_record_eps
  */
-final class MethodDetailsPaymentRecordEps extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPaymentRecordEps extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'verified_name' => [

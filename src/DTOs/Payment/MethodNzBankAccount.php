@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_nz_bank_account
  */
-final class MethodNzBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class MethodNzBankAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank_code',

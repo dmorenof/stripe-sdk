@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourcePaymentMethodOptions
  */
-final class LinksResourcePaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourcePaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Configuration for `card` payment methods.

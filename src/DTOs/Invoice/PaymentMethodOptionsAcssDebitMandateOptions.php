@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_acss_debit_mandate_options
  */
-final class PaymentMethodOptionsAcssDebitMandateOptions extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsAcssDebitMandateOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Transaction type of the mandate.

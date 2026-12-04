@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\CollectPaymentMethod\P
 /**
  * tipping_config
  */
-final class ConfigTippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfigTippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount_eligible;
 

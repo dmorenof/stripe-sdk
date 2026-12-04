@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * A Tax Transaction Line Item represents an individual item in a Tax Transaction.
  */
-final class TransactionLineItem extends \Dmorenof\SdkRuntime\DTO
+final class TransactionLineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

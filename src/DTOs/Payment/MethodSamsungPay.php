@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_samsung_pay
  */
-final class MethodSamsungPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodSamsungPay extends \SDKGenerator\Runtime\DTO
 {
 }

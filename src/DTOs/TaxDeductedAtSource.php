@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TaxDeductedAtSource
  */
-final class TaxDeductedAtSource extends \Dmorenof\SdkRuntime\DTO
+final class TaxDeductedAtSource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

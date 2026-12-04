@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * PlanTier
  */
-final class PlanTier extends \Dmorenof\SdkRuntime\DTO
+final class PlanTier extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Price for the entire tier.

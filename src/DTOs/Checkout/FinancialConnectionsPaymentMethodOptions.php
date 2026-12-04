@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutFinancialConnectionsPaymentMethodOptions
  */
-final class FinancialConnectionsPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FinancialConnectionsPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'return_url' => [

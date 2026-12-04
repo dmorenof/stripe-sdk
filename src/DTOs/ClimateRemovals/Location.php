@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ClimateRemovals;
 /**
  * ClimateRemovalsLocation
  */
-final class Location extends \Dmorenof\SdkRuntime\DTO
+final class Location extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

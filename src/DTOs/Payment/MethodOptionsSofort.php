@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_sofort
  */
-final class MethodOptionsSofort extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsSofort extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Preferred language of the SOFORT authorization page that the customer is redirected to.

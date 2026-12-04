@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post;
  *
  * Documents that may be submitted to satisfy various informational requests.
  */
-final class AccountsDocumentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsDocumentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\Post\Documents\OwnershipVerificationRequest $bank_account_ownership_verification;
     public \StripeSDK\Requests\V1\Accounts\Post\Documents\CompanyLicenseRequest $company_license;

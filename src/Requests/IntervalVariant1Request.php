@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * pending_invoice_item_interval_params
  */
-final class IntervalVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class IntervalVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interval',

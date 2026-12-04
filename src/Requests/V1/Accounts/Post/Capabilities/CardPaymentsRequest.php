@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities;
 /**
  * protectable_capability_param
  */
-final class CardPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

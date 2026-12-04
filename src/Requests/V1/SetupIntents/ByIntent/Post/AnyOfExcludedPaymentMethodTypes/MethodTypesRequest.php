@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\AnyOfExcludedPaymentMethodTypes;
 
-final class MethodTypesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class MethodTypesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\MethodTypesRequest9Variant1Array\Request9Variant1Collection::class, \StripeSDK\Enums\MethodTypesRequest9Variant2\Request9Variant2Enum::class];
     protected const array SELECTOR = [

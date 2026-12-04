@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceCellularConfig
  */
-final class TerminalConfigurationConfigurationResourceCellularConfig extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceCellularConfig extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Pos
 /**
  * customer_update_updating_param
  */
-final class CustomerUpdateRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerUpdateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\Features\CustomerUpdate\AllowedUpdatesRequest $allowed_updates;
     public bool $enabled;

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * Shipping
  */
-final class Shipping extends \Dmorenof\SdkRuntime\DTO
+final class Shipping extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'carrier' => [

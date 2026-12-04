@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * paypal_seller_protection
  */
-final class PaypalSellerProtection extends \Dmorenof\SdkRuntime\DTO
+final class PaypalSellerProtection extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\EnhancedEvidenceRequest2Variant1;
 /**
  * mastercard_compliance
  */
-final class MastercardComplianceRequest extends \Dmorenof\SdkRuntime\DTO
+final class MastercardComplianceRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $fee_acknowledged;
 

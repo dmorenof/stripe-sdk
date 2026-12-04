@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\Post\Capabilities;
 /**
  * capability_param
  */
-final class MobilepayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MobilepayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

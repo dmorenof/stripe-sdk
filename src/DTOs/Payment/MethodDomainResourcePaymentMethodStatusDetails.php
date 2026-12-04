@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Payment;
  *
  * Contains additional details about the status of a payment method for a specific payment method domain.
  */
-final class MethodDomainResourcePaymentMethodStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class MethodDomainResourcePaymentMethodStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error_message',

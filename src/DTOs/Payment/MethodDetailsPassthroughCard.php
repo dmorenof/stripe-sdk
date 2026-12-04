@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_passthrough_card
  */
-final class MethodDetailsPassthroughCard extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsPassthroughCard extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'brand' => [

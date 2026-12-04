@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Using Issuing Elements](https://docs.stripe.com/issuing/elements).
  */
-final class EphemeralKey extends \Dmorenof\SdkRuntime\DTO
+final class EphemeralKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

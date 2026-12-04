@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class NaverPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class NaverPayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\TestHelpers\ConfirmationTokens\Post\PaymentMethodData\NaverPay\PayFundingEnum $funding;
 

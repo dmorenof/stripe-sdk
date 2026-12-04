@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `bacs_debit` PaymentMethod, this hash contains details about the Bacs Direct Debit bank account.
  */
-final class BacsDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'account_number' => [

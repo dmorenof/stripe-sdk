@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Radar\PaymentEvaluations\Post\PaymentDetails;
 /**
  * payment_method_details
  */
-final class MethodDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payment_method',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\PauseSchedulesRequestVariant1ItemResumeRequestVaria
 /**
  * resume_at_params
  */
-final class ResumeAtRequest extends \Dmorenof\SdkRuntime\DTO
+final class ResumeAtRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

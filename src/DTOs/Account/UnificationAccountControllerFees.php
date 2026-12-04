@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountUnificationAccountControllerFees
  */
-final class UnificationAccountControllerFees extends \Dmorenof\SdkRuntime\DTO
+final class UnificationAccountControllerFees extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'payer',

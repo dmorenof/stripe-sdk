@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `cashapp` PaymentMethod, this hash contains details about the Cash App Pay payment method.
  */
-final class PaymentMethodsCashappRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsCashappRequest extends \SDKGenerator\Runtime\DTO
 {
 }

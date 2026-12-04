@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\OptionsBillieRequest6Variant1;
 
-final class CompanyDetailsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class CompanyDetailsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CompanyDetailsRequest6Variant1\Request6Variant1Request::class, \StripeSDK\Enums\CompanyDetailsRequest6Variant2\Request6Variant2Enum::class];
     protected const array SELECTOR = [

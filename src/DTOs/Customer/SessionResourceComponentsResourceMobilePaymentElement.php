@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Customer;
  *
  * This hash contains whether the mobile payment element is enabled and the features it supports.
  */
-final class SessionResourceComponentsResourceMobilePaymentElement extends \Dmorenof\SdkRuntime\DTO
+final class SessionResourceComponentsResourceMobilePaymentElement extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

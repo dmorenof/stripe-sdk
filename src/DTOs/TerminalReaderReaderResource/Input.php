@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents an input to be collected using the reader
  */
-final class Input extends \Dmorenof\SdkRuntime\DTO
+final class Input extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',
@@ -54,7 +54,7 @@ final class Input extends \Dmorenof\SdkRuntime\DTO
             'signature' => $value instanceof \stdClass ? $this->signature = new \StripeSDK\DTOs\TerminalReaderReaderResource\Signature($value) : parent::assignMember($name, $value),
             'skipped' => is_bool($value) ? $this->skipped = $value : parent::assignMember($name, $value),
             'text' => $value instanceof \stdClass ? $this->text = new \StripeSDK\DTOs\TerminalReaderReaderResource\Text($value) : parent::assignMember($name, $value),
-            'toggles' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->toggles = $value === null ? null : new \StripeSDK\Collections\TerminalReaderReaderResource\Input\TogglesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\Toggle::class)) : parent::assignMember($name, $value),
+            'toggles' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->toggles = $value === null ? null : new \StripeSDK\Collections\TerminalReaderReaderResource\Input\TogglesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\Toggle::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \StripeSDK\Enums\TerminalReaderReaderResource\Input\TypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

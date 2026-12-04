@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\BillingPortal\Configurations\ByConfiguration\Post\Features\CustomerUpdate;
 
-final class AllowedUpdatesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class AllowedUpdatesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\Request3Variant1Collection::class, \StripeSDK\Enums\AllowedUpdatesRequest3Variant2\Request3Variant2Enum::class];
     protected const array SELECTOR = [

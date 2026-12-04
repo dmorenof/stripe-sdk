@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\PaymentsPrimitivesPaymentRecordsResourcePaymentMethod;
 /**
  * PaymentsPrimitivesPaymentRecordsResourcePaymentMethodCardDetailsResourceChecks
  */
-final class CardDetailsResourceChecks extends \Dmorenof\SdkRuntime\DTO
+final class CardDetailsResourceChecks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * If you provide a value for `address.line1`, the check result is one of `pass`, `fail`, `unavailable`, or `unchecked`.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\IntentPaymentMethodOptions\AnyOfUsBankAccount;
 
-final class BankAccountDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class BankAccountDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Payment\IntentPaymentMethodOptionsUsBankAccount::class, \StripeSDK\DTOs\Payment\IntentTypeSpecificPaymentMethodOptionsClient::class];
     protected const array SELECTOR = [

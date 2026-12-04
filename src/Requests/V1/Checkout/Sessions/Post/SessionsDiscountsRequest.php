@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
 /**
  * discount_params
  */
-final class SessionsDiscountsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SessionsDiscountsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'coupon' => [

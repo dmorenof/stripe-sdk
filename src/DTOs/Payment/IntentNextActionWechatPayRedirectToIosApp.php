@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionWechatPayRedirectToIOSApp
  */
-final class IntentNextActionWechatPayRedirectToIosApp extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionWechatPayRedirectToIosApp extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'native_url',

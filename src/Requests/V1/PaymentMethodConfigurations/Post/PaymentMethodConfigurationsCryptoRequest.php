@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethodConfigurations\Post;
  *
  * [Stablecoin payments](https://docs.stripe.com/payments/stablecoin-payments) enable customers to pay in stablecoins like USDC from 100s of wallets including Phantom and Metamask.
  */
-final class PaymentMethodConfigurationsCryptoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodConfigurationsCryptoRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentMethodConfigurations\Post\Crypto\DisplayPreferenceRequest $display_preference;
 }

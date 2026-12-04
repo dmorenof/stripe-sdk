@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us\StateSa
 /**
  * state_sales_tax_election
  */
-final class TaxElectionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TaxElectionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

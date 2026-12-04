@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions;
 /**
  * payment_method_options_param
  */
-final class OptionsGrabpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsGrabpayRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\PaymentMethodOptions\Grabpay\FutureUsageEnum $setup_future_usage;
 

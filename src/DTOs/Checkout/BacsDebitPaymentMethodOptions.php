@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutBacsDebitPaymentMethodOptions
  */
-final class BacsDebitPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class BacsDebitPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

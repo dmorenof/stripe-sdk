@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingNetworkTokenDevice
  */
-final class NetworkTokenDevice extends \Dmorenof\SdkRuntime\DTO
+final class NetworkTokenDevice extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'device_fingerprint' => [

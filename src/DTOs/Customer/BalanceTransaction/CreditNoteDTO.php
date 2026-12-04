@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Customer\BalanceTransaction;
 
-final class CreditNoteDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CreditNoteDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Credit\Note::class, 'null'];
     protected const array SELECTOR = [

@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_kakao_pay
  */
-final class MethodKakaoPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodKakaoPay extends \SDKGenerator\Runtime\DTO
 {
 }

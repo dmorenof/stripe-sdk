@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionCustomTextPosition
  */
-final class PagesCheckoutSessionCustomTextPosition extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionCustomTextPosition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionNameCollection
  */
-final class PagesCheckoutSessionNameCollection extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionNameCollection extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\PagesCheckoutSessionBusinessName $business;
     public \StripeSDK\DTOs\Payment\PagesCheckoutSessionIndividualName $individual;

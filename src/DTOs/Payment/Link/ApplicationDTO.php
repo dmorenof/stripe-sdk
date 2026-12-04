@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Payment\Link;
 
-final class ApplicationDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class ApplicationDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Application::class, \StripeSDK\DTOs\Deleted\Application::class, 'null'];
     protected const array SELECTOR = [

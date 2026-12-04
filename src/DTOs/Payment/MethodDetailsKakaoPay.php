@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_kakao_pay
  */
-final class MethodDetailsKakaoPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsKakaoPay extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buyer_id' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\ThreeDSecure;
 
-final class Authentications extends \Dmorenof\SdkRuntime\DTO
+final class Authentications extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

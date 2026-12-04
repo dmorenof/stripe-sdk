@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\FinancialConnections;
  *
  * Describes an owner of an account.
  */
-final class AccountOwner extends \Dmorenof\SdkRuntime\DTO
+final class AccountOwner extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

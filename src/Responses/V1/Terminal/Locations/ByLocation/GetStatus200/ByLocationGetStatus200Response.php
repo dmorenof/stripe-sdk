@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Responses\V1\Terminal\Locations\ByLocation\GetStatus200;
 
-final class ByLocationGetStatus200Response extends \Dmorenof\SdkRuntime\AnyOf
+final class ByLocationGetStatus200Response extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Terminal\Location::class, \StripeSDK\DTOs\DeletedTerminal\Location::class];
     protected const array SELECTOR = [

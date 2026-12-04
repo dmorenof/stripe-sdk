@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentMethods\ByPaymentMethod\Post;
  *
  * Billing information associated with the PaymentMethod that may be used or required by particular types of payment methods.
  */
-final class BillingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'tax_id' => [

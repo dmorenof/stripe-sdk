@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Products\ById\Post;
 
-final class ByIdImagesRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ByIdImagesRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\StringCollection::class, \StripeSDK\Enums\ImagesVariant2Enum::class];
     protected const array SELECTOR = [

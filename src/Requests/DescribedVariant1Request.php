@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * merchandise_not_as_described
  */
-final class DescribedVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DescribedVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\AsDescribedRequestVariant1\AdditionalDocumentationRequest $additional_documentation;
     public \StripeSDK\Requests\AsDescribedRequestVariant1\AsDescribedRequestVariant1ExplanationRequest $explanation;

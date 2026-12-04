@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TransformUsage
  */
-final class TransformUsage extends \Dmorenof\SdkRuntime\DTO
+final class TransformUsage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'divide_by',

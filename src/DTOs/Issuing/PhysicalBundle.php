@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * A Physical Bundle represents the bundle of physical items - card stock, carrier letter, and envelope - that is shipped to a cardholder when you create a physical card.
  */
-final class PhysicalBundle extends \Dmorenof\SdkRuntime\DTO
+final class PhysicalBundle extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'features',

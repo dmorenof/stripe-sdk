@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Jp;
 /**
  * standard
  */
-final class JpStandardRequest extends \Dmorenof\SdkRuntime\DTO
+final class JpStandardRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Tax\Registrations\Post\CountryOptions\Jp\Standard\SupplySchemeEnum $place_of_supply_scheme;
 

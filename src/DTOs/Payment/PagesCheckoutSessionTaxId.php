@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionTaxID
  */
-final class PagesCheckoutSessionTaxId extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionTaxId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

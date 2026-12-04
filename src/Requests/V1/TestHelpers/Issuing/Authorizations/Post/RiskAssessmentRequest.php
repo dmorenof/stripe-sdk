@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post;
  *
  * Stripe’s assessment of the fraud risk for this authorization.
  */
-final class RiskAssessmentRequest extends \Dmorenof\SdkRuntime\DTO
+final class RiskAssessmentRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\RiskAssessment\TestingRiskRequest $card_testing_risk;
     public \StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\RiskAssessment\FraudRiskRequest $fraud_risk;

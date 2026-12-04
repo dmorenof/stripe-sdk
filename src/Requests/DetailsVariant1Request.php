@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * company_details_param
  */
-final class DetailsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DetailsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'registered_name' => [

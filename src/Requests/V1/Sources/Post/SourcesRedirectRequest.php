@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Sources\Post;
  *
  * Parameters required for the redirect flow. Required if the source is authenticated by a redirect (`flow` is `redirect`).
  */
-final class SourcesRedirectRequest extends \Dmorenof\SdkRuntime\DTO
+final class SourcesRedirectRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'return_url',

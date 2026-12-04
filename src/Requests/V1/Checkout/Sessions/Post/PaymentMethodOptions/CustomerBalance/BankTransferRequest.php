@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\PaymentMethodOptions\Cust
 /**
  * bank_transfer_param
  */
-final class BankTransferRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankTransferRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

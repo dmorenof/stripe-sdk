@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post;
  *
  * Automations to be run during the PaymentIntent lifecycle
  */
-final class ConfirmHooksRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmHooksRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\Hooks\HooksInputsRequest $inputs;
 }

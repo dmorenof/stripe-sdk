@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Customer;
 /**
  * CustomerBalanceCustomerBalanceSettings
  */
-final class BalanceCustomerBalanceSettings extends \Dmorenof\SdkRuntime\DTO
+final class BalanceCustomerBalanceSettings extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reconciliation_mode',

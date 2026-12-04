@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Account capabilities](https://docs.stripe.com/connect/account-capabilities)
  */
-final class Capability extends \Dmorenof\SdkRuntime\DTO
+final class Capability extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account',

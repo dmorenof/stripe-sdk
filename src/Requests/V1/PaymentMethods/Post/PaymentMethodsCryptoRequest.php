@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a Crypto PaymentMethod, this hash contains details about the Crypto payment method.
  */
-final class PaymentMethodsCryptoRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsCryptoRequest extends \SDKGenerator\Runtime\DTO
 {
 }

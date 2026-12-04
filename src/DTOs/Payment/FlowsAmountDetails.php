@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetails
  */
-final class FlowsAmountDetails extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetails extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The total discount applied on the transaction represented in the [smallest currency unit](https://docs.stripe.com/currencies#zero-decimal). An integer greater than 0.

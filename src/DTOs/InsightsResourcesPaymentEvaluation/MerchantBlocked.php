@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Details of a merchant_blocked outcome attached to this payment evaluation.
  */
-final class MerchantBlocked extends \Dmorenof\SdkRuntime\DTO
+final class MerchantBlocked extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reason',

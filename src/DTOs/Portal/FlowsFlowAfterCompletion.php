@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsFlowAfterCompletion
  */
-final class FlowsFlowAfterCompletion extends \Dmorenof\SdkRuntime\DTO
+final class FlowsFlowAfterCompletion extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

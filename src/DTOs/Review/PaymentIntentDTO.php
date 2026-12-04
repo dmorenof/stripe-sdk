@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Review;
 
-final class PaymentIntentDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class PaymentIntentDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Payment\Intent::class];
     protected const array SELECTOR = [

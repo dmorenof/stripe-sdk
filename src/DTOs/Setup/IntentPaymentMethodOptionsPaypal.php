@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_paypal
  */
-final class IntentPaymentMethodOptionsPaypal extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsPaypal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'billing_agreement_id' => [

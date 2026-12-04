@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Mandate;
 /**
  * mandate_us_bank_account
  */
-final class UsBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class UsBankAccount extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Mandate collection method

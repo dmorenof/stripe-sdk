@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\DeletedTestHelpers;
 /**
  * DeletedTestClock
  */
-final class TestClock extends \Dmorenof\SdkRuntime\DTO
+final class TestClock extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

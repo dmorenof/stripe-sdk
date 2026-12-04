@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SubscriptionSchedules\Post;
 /**
  * phase_configuration_params
  */
-final class SubscriptionSchedulesPhasesRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionSchedulesPhasesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'items',

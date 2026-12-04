@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Tax;
  *
  * A Tax Calculation Line Item represents a single item in a tax calculation.
  */
-final class CalculationLineItem extends \Dmorenof\SdkRuntime\DTO
+final class CalculationLineItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -139,7 +139,7 @@ final class CalculationLineItem extends \Dmorenof\SdkRuntime\DTO
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
             'reference' => is_string($value) ? $this->reference = $value : parent::assignMember($name, $value),
             'tax_behavior' => is_string($value) ? $this->tax_behavior = \StripeSDK\Enums\Tax\CalculationLineItem\TaxBehaviorEnum::from($value) : parent::assignMember($name, $value),
-            'tax_breakdown' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_breakdown = $value === null ? null : new \StripeSDK\Collections\Tax\CalculationLineItem\TaxBreakdownCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceLineItemTaxBreakdown::class)) : parent::assignMember($name, $value),
+            'tax_breakdown' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->tax_breakdown = $value === null ? null : new \StripeSDK\Collections\Tax\CalculationLineItem\TaxBreakdownCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TaxProduct\ResourceLineItemTaxBreakdown::class)) : parent::assignMember($name, $value),
             'tax_code' => is_string($value) ? $this->tax_code = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

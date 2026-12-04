@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Customer\Session;
 
-final class CustomerDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CustomerDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Customer::class];
     protected const array SELECTOR = [

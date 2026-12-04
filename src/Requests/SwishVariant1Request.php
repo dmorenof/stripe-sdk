@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_intent_payment_method_options_param
  */
-final class SwishVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class SwishVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\OptionsSwishRequestVariant1\OptionsSwishRequestVariant1ReferenceRequest $reference;
     public \StripeSDK\Enums\OptionsSwishRequestVariant1\FutureUsageEnum $setup_future_usage;

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace StripeSDK\Collections\SubscriptionsResource\BillingSchedules;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\StripeSDK\DTOs\SubscriptionsResource\BillingSchedulesAppliesTo> */
-final class AppliesToCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\StripeSDK\DTOs\SubscriptionsResource\BillingSchedulesAppliesTo> */
+final class AppliesToCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \StripeSDK\DTOs\SubscriptionsResource\BillingSchedulesAppliesTo::class;
 }

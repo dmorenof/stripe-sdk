@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\OnboardingLinks\Post;
  *
  * Specific fields needed to generate the desired link type.
  */
-final class LinkOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LinkOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Terminal\OnboardingLinks\Post\LinkOptions\AndConditionsRequest $apple_terms_and_conditions;
 }

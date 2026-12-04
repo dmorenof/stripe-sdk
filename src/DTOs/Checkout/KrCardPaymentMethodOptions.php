@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutKrCardPaymentMethodOptions
  */
-final class KrCardPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class KrCardPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

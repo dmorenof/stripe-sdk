@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Company;
 /**
  * company_ownership_declaration
  */
-final class OwnershipDeclarationRequest extends \Dmorenof\SdkRuntime\DTO
+final class OwnershipDeclarationRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'user_agent' => [

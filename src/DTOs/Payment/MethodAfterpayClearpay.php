@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_afterpay_clearpay
  */
-final class MethodAfterpayClearpay extends \Dmorenof\SdkRuntime\DTO
+final class MethodAfterpayClearpay extends \SDKGenerator\Runtime\DTO
 {
 }

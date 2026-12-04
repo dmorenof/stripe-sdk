@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings;
 /**
  * branding_settings_specs
  */
-final class SettingsBrandingRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsBrandingRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'icon' => [

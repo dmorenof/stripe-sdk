@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountBrandingSettings
  */
-final class BrandingSettings extends \Dmorenof\SdkRuntime\DTO
+final class BrandingSettings extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'primary_color' => [

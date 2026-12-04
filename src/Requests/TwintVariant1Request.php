@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * payment_method_options_param
  */
-final class TwintVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class TwintVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\OptionsTwintRequestVariant1\FutureUsageEnum $setup_future_usage;
 

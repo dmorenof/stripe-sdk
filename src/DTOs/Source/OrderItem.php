@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceOrderItem
  */
-final class OrderItem extends \Dmorenof\SdkRuntime\DTO
+final class OrderItem extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'parent' => 'parent_',

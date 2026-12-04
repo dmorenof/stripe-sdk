@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\
 /**
  * setup_intent_payment_method_options_mandate_options_param
  */
-final class MandateOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandateOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\Payto\MandateOptions\OptionsAmountRequest $amount;
     public \StripeSDK\Enums\V1\SetupIntents\ByIntent\Post\PaymentMethodOptions\Payto\MandateOptions\AmountTypeEnum $amount_type;

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\CustomFieldsItem;
 /**
  * custom_field_dropdown_param
  */
-final class FieldsItemDropdownRequest extends \Dmorenof\SdkRuntime\DTO
+final class FieldsItemDropdownRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'options',

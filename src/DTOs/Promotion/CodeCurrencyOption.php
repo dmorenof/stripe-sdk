@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Promotion;
 /**
  * PromotionCodeCurrencyOption
  */
-final class CodeCurrencyOption extends \Dmorenof\SdkRuntime\DTO
+final class CodeCurrencyOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'minimum_amount',

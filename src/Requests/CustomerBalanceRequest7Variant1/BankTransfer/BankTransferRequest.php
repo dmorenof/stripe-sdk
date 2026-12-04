@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomerBalanceRequest7Variant1\BankTransfer;
 /**
  * eu_bank_transfer_params
  */
-final class BankTransferRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankTransferRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

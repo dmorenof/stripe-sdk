@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceCurrencySpecificConfig
  */
-final class TerminalConfigurationConfigurationResourceCurrencySpecificConfig extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceCurrencySpecificConfig extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Fixed amounts displayed when collecting a tip

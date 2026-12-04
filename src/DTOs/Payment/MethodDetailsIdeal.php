@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_details_ideal
  */
-final class MethodDetailsIdeal extends \Dmorenof\SdkRuntime\DTO
+final class MethodDetailsIdeal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'iban_last4' => [

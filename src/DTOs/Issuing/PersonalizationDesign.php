@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Issuing;
  *
  * A Personalization Design is a logical grouping of a Physical Bundle, card logo, and carrier text that represents a product line.
  */
-final class PersonalizationDesign extends \Dmorenof\SdkRuntime\DTO
+final class PersonalizationDesign extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

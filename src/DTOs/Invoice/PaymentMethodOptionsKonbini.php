@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * invoice_payment_method_options_konbini
  */
-final class PaymentMethodOptionsKonbini extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsKonbini extends \SDKGenerator\Runtime\DTO
 {
 }

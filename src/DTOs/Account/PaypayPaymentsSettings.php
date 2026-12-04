@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountPaypayPaymentsSettings
  */
-final class PaypayPaymentsSettings extends \Dmorenof\SdkRuntime\DTO
+final class PaypayPaymentsSettings extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Additional files that are required to support the onboarding process of your business.

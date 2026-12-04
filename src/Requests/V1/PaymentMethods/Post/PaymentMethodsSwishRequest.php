@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `swish` PaymentMethod, this hash contains details about the Swish payment method.
  */
-final class PaymentMethodsSwishRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsSwishRequest extends \SDKGenerator\Runtime\DTO
 {
 }

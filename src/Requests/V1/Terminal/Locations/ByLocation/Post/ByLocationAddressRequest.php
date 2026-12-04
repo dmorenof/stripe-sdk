@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Locations\ByLocation\Post;
  *
  * The full address of the location. You can't change the location's `country`. If you need to modify the `country` field, create a new `Location` object and re-register any existing readers to that location.
  */
-final class ByLocationAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByLocationAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

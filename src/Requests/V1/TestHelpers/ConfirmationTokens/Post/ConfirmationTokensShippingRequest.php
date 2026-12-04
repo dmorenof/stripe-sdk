@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post;
  *
  * Shipping information for this ConfirmationToken.
  */
-final class ConfirmationTokensShippingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfirmationTokensShippingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

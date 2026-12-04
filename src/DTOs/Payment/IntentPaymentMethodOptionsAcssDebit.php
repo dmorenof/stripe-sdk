@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_acss_debit
  */
-final class IntentPaymentMethodOptionsAcssDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsAcssDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

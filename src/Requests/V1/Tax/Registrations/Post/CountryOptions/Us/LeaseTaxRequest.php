@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * local_lease_tax
  */
-final class LeaseTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class LeaseTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

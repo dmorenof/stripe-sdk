@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingTransactionReceiptData
  */
-final class TransactionReceiptData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionReceiptData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

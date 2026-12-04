@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutGrabPayPaymentMethodOptions
  */
-final class GrabPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class GrabPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates that you intend to make future payments with this PaymentIntent's payment method.

@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is an `AfterpayClearpay` PaymentMethod, this hash contains details about the AfterpayClearpay payment method.
  */
-final class AfterpayClearpayRequest extends \Dmorenof\SdkRuntime\DTO
+final class AfterpayClearpayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

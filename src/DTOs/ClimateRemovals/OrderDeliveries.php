@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ClimateRemovals;
  *
  * The delivery of a specified quantity of carbon for an order.
  */
-final class OrderDeliveries extends \Dmorenof\SdkRuntime\DTO
+final class OrderDeliveries extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'delivered_at',

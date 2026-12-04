@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Card;
 /**
  * CardIssuingAccountTermsOfService
  */
-final class IssuingAccountTermsOfService extends \Dmorenof\SdkRuntime\DTO
+final class IssuingAccountTermsOfService extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip' => [

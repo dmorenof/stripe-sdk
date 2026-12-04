@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post\BrandingSettings;
 /**
  * icon_params
  */
-final class SettingsIconRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsIconRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

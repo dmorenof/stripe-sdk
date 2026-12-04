@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * token_card_networks
  */
-final class TokenCardNetworks extends \Dmorenof\SdkRuntime\DTO
+final class TokenCardNetworks extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred' => [

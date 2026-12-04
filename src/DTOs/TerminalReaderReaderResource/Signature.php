@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Information about a signature being collected using a reader
  */
-final class Signature extends \Dmorenof\SdkRuntime\DTO
+final class Signature extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'value' => [

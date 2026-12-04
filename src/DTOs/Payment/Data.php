@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_data
  */
-final class Data extends \Dmorenof\SdkRuntime\DTO
+final class Data extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

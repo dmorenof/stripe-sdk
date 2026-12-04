@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Transactions\CreateUnlinkedR
 /**
  * flight_specs
  */
-final class DetailsFlightRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsFlightRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'passenger_name' => [

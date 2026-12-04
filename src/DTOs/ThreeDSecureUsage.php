@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * three_d_secure_usage
  */
-final class ThreeDSecureUsage extends \Dmorenof\SdkRuntime\DTO
+final class ThreeDSecureUsage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'supported',

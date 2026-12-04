@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSessionMatchingOptions
  */
-final class SessionMatchingOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionMatchingOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Strictness of the DOB matching policy to apply.

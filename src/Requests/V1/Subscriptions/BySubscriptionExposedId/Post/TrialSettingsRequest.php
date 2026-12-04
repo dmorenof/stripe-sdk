@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
  *
  * Settings related to subscription trials.
  */
-final class TrialSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrialSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_behavior',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalFlowsCouponOffer
  */
-final class FlowsCouponOffer extends \Dmorenof\SdkRuntime\DTO
+final class FlowsCouponOffer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'coupon',

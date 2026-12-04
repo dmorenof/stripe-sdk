@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\LinkedAccounts;
 
-final class ByAccount extends \Dmorenof\SdkRuntime\DTO
+final class ByAccount extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

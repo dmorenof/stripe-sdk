@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\Fleet\Re
 /**
  * fleet_reported_breakdown_non_fuel_specs
  */
-final class NonFuelRequest extends \Dmorenof\SdkRuntime\DTO
+final class NonFuelRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: decimal

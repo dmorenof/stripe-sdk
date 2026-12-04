@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Issuing\Cardholders\Post\Individual;
 /**
  * date_of_birth_specs
  */
-final class IndividualDobRequest extends \Dmorenof\SdkRuntime\DTO
+final class IndividualDobRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'day',

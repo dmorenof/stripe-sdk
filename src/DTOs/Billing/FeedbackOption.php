@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs\Billing;
  *
  * Related guide: [Customer management](/customer-management)
  */
-final class FeedbackOption extends \Dmorenof\SdkRuntime\DTO
+final class FeedbackOption extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

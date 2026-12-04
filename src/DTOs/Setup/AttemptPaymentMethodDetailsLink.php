@@ -7,6 +7,6 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_attempt_payment_method_details_link
  */
-final class AttemptPaymentMethodDetailsLink extends \Dmorenof\SdkRuntime\DTO
+final class AttemptPaymentMethodDetailsLink extends \SDKGenerator\Runtime\DTO
 {
 }

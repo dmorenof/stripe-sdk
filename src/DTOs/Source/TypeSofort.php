@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Source;
 
-final class TypeSofort extends \Dmorenof\SdkRuntime\DTO
+final class TypeSofort extends \SDKGenerator\Runtime\DTO
 {
     public ?string $bank_code;
     public ?string $bank_name;

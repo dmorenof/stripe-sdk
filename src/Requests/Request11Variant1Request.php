@@ -7,7 +7,7 @@ namespace StripeSDK\Requests;
 /**
  * invoice_payment_method_options_param
  */
-final class Request11Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request11Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\BankAccountRequest11Variant1\FinancialConnectionsRequest $financial_connections;
     public \StripeSDK\Enums\BankAccountRequest11Variant1\VerificationMethodEnum $verification_method;

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Terminal\Readers\ByReader\PresentPay
  *
  * Simulated data for the card payment method.
  */
-final class PresentPaymentMethodCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class PresentPaymentMethodCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'exp_month',

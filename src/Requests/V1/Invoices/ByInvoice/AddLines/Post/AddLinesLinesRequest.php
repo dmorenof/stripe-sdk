@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\ByInvoice\AddLines\Post;
 /**
  * lines_data_param
  */
-final class AddLinesLinesRequest extends \Dmorenof\SdkRuntime\DTO
+final class AddLinesLinesRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

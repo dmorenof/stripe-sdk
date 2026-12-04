@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * The current trial attached to the subscription item.
  */
-final class SubscriptionsTrialsResourceCurrentTrial extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsTrialsResourceCurrentTrial extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TerminalConfigurationConfigurationResourceOfflineConfig
  */
-final class TerminalConfigurationConfigurationResourceOfflineConfig extends \Dmorenof\SdkRuntime\DTO
+final class TerminalConfigurationConfigurationResourceOfflineConfig extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Determines whether to allow transactions to be collected while reader is offline. Defaults to false.

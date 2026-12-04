@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * InboundTransfers contains inbound transfers features for a FinancialAccount.
  */
-final class FinancialAccountsResourceInboundTransfers extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceInboundTransfers extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceInboundAchToggleSettings $ach;
 

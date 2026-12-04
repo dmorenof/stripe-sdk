@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\PaymentMethodData;
 /**
  * param
  */
-final class BecsDebitRequest extends \Dmorenof\SdkRuntime\DTO
+final class BecsDebitRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_number',

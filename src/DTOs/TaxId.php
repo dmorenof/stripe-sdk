@@ -12,7 +12,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Customer tax identification numbers](https://docs.stripe.com/billing/taxes/tax-ids), [Account tax IDs](https://docs.stripe.com/invoicing/connect#account-tax-ids)
  */
-final class TaxId extends \Dmorenof\SdkRuntime\DTO
+final class TaxId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

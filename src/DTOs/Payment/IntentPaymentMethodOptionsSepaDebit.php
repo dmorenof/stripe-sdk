@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_sepa_debit
  */
-final class IntentPaymentMethodOptionsSepaDebit extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsSepaDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

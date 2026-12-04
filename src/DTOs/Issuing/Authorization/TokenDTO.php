@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Issuing\Authorization;
 
-final class TokenDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class TokenDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Issuing\Token::class, 'null'];
     protected const array SELECTOR = [

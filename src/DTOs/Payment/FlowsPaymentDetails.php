@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsPaymentDetails
  */
-final class FlowsPaymentDetails extends \Dmorenof\SdkRuntime\DTO
+final class FlowsPaymentDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'customer_reference' => [

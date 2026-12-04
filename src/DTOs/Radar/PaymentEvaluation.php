@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Radar;
  *
  * Payment Evaluations represent the risk lifecycle of an externally processed payment. It includes the Radar risk score from Stripe, payment outcome taken by the merchant or processor, and any post transaction events, such as refunds or disputes. See the [Radar API guide](/radar/multiprocessor) for integration steps.
  */
-final class PaymentEvaluation extends \Dmorenof\SdkRuntime\DTO
+final class PaymentEvaluation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',
@@ -83,7 +83,7 @@ final class PaymentEvaluation extends \Dmorenof\SdkRuntime\DTO
             'client_device_metadata_details' => $value instanceof \stdClass ? $this->client_device_metadata_details = new \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\ClientDeviceMetadata($value) : parent::assignMember($name, $value),
             'created_at' => is_int($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'customer_details' => $value instanceof \stdClass ? $this->customer_details = new \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\CustomerDetails($value) : parent::assignMember($name, $value),
-            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \StripeSDK\Collections\Radar\PaymentEvaluation\EventsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\Event::class)) : parent::assignMember($name, $value),
+            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \StripeSDK\Collections\Radar\PaymentEvaluation\EventsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\InsightsResourcesPaymentEvaluation\Event::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
             'object' => is_string($value) ? $this->object_ = \StripeSDK\Enums\Radar\PaymentEvaluation\ObjectEnum::from($value) : parent::assignMember($name, $value),

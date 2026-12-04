@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * This hash contains details about the online acceptance.
  */
-final class MandateDataResourceCustomerAcceptanceResourceOnline extends \Dmorenof\SdkRuntime\DTO
+final class MandateDataResourceCustomerAcceptanceResourceOnline extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip_address' => [

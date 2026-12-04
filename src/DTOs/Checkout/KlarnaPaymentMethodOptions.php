@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutKlarnaPaymentMethodOptions
  */
-final class KlarnaPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class KlarnaPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

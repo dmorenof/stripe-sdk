@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components\PaymentDisputes;
 /**
  * payment_disputes_features_param
  */
-final class DisputesFeaturesRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisputesFeaturesRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $destination_on_behalf_of_charge_management;
     public bool $dispute_management;

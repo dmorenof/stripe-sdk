@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Climate\Orders\Post;
  *
  * Publicly sharable reference for the end beneficiary of carbon removal. Assumed to be the Stripe account if not set.
  */
-final class OrdersBeneficiaryRequest extends \Dmorenof\SdkRuntime\DTO
+final class OrdersBeneficiaryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'public_name',

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Billing\Meters\Post;
  *
  * Fields that specify how to map a meter event to a customer.
  */
-final class CustomerMappingRequest extends \Dmorenof\SdkRuntime\DTO
+final class CustomerMappingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'event_payload_key',

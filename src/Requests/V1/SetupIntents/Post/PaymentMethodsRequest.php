@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\SetupIntents\Post;
  *
  * When you enable this parameter, this SetupIntent accepts payment methods that you enable in the Dashboard and that are compatible with its other parameters.
  */
-final class PaymentMethodsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

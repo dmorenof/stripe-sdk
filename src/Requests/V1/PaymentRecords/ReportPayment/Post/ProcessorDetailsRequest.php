@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ReportPayment\Post;
  *
  * Processor information for this payment.
  */
-final class ProcessorDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ProcessorDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

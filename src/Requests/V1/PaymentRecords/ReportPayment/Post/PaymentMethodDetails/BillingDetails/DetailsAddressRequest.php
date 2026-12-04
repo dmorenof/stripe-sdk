@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentRecords\ReportPayment\Post\PaymentMethodD
 /**
  * address
  */
-final class DetailsAddressRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsAddressRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'city' => [

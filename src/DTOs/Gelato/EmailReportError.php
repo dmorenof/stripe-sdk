@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoEmailReportError
  */
-final class EmailReportError extends \Dmorenof\SdkRuntime\DTO
+final class EmailReportError extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reason' => [

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class WechatPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class WechatPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ShippingDetailsRequestVariant1;
 /**
  * recipient_shipping_with_optional_fields_address
  */
-final class DetailsVariant1Request extends \Dmorenof\SdkRuntime\DTO
+final class DetailsVariant1Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

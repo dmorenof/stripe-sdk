@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Confirm\Post\PaymentMethod
 /**
  * param
  */
-final class SamsungPayRequest extends \Dmorenof\SdkRuntime\DTO
+final class SamsungPayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

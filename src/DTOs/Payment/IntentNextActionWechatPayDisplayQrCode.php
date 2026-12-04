@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentNextActionWechatPayDisplayQrCode
  */
-final class IntentNextActionWechatPayDisplayQrCode extends \Dmorenof\SdkRuntime\DTO
+final class IntentNextActionWechatPayDisplayQrCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

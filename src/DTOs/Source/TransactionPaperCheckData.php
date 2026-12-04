@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceTransactionPaperCheckData
  */
-final class TransactionPaperCheckData extends \Dmorenof\SdkRuntime\DTO
+final class TransactionPaperCheckData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'available_at' => [

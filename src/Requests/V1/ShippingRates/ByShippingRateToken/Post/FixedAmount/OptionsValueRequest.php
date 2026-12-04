@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ShippingRates\ByShippingRateToken\Post\FixedAmou
 /**
  * currency_option_update
  */
-final class OptionsValueRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsValueRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
     public \StripeSDK\Enums\V1\ShippingRates\ByShippingRateToken\Post\FixedAmount\CurrencyOptionsValue\TaxBehaviorEnum $tax_behavior;

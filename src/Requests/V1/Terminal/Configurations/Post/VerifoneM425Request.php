@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Terminal\Configurations\Post;
  *
  * An object containing device type specific settings for Verifone M425 readers.
  */
-final class VerifoneM425Request extends \Dmorenof\SdkRuntime\DTO
+final class VerifoneM425Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Terminal\Configurations\Post\VerifoneM425\M425SplashscreenRequest $splashscreen;
 }

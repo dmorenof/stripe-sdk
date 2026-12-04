@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\Post\NameCollection;
 /**
  * name_collection_individual_params
  */
-final class CollectionIndividualRequest extends \Dmorenof\SdkRuntime\DTO
+final class CollectionIndividualRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

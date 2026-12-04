@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Portal;
 /**
  * PortalBusinessProfile
  */
-final class BusinessProfile extends \Dmorenof\SdkRuntime\DTO
+final class BusinessProfile extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'headline' => [

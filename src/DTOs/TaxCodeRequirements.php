@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TaxCodeRequirements
  */
-final class TaxCodeRequirements extends \Dmorenof\SdkRuntime\DTO
+final class TaxCodeRequirements extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'performance_location',

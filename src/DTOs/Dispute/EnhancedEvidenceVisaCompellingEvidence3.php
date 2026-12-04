@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Dispute;
 /**
  * DisputeEnhancedEvidenceVisaCompellingEvidence3
  */
-final class EnhancedEvidenceVisaCompellingEvidence3 extends \Dmorenof\SdkRuntime\DTO
+final class EnhancedEvidenceVisaCompellingEvidence3 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'prior_undisputed_transactions',
@@ -26,7 +26,7 @@ final class EnhancedEvidenceVisaCompellingEvidence3 extends \Dmorenof\SdkRuntime
     {
         match ($name) {
             'disputed_transaction' => $value === null || $value instanceof \stdClass ? $this->disputed_transaction = $value === null ? null : new \StripeSDK\DTOs\Dispute\VisaCompellingEvidence3DisputedTransaction($value) : parent::assignMember($name, $value),
-            'prior_undisputed_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->prior_undisputed_transactions = new \StripeSDK\Collections\Dispute\EnhancedEvidenceVisaCompellingEvidence3\UndisputedTransactionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Dispute\VisaCompellingEvidence3PriorUndisputedTransaction::class)) : parent::assignMember($name, $value),
+            'prior_undisputed_transactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->prior_undisputed_transactions = new \StripeSDK\Collections\Dispute\EnhancedEvidenceVisaCompellingEvidence3\UndisputedTransactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Dispute\VisaCompellingEvidence3PriorUndisputedTransaction::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

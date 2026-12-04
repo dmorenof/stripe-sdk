@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Responses\V1\Terminal\Readers\ByReader\CancelAction\PostStatus200;
 
-final class CancelActionPostStatus200Response extends \Dmorenof\SdkRuntime\AnyOf
+final class CancelActionPostStatus200Response extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\DTOs\Terminal\Reader::class, \StripeSDK\DTOs\DeletedTerminal\Reader::class];
     protected const array SELECTOR = [

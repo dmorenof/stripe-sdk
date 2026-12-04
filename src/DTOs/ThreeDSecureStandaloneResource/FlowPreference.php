@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ThreeDSecureStandaloneResource;
  *
  * Contains details of the flow preference used for a standalone 3DS Authentication.
  */
-final class FlowPreference extends \Dmorenof\SdkRuntime\DTO
+final class FlowPreference extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

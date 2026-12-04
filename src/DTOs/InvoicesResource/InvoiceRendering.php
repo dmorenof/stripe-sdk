@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\InvoicesResource;
 /**
  * InvoicesResourceInvoiceRendering
  */
-final class InvoiceRendering extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceRendering extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'amount_tax_display' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CustomFieldsRequest9Variant1Item\Dropdown;
 /**
  * custom_field_option_param
  */
-final class DropdownOptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DropdownOptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'label',

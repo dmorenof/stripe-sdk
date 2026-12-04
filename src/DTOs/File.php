@@ -15,7 +15,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [File upload guide](https://docs.stripe.com/file-upload)
  */
-final class File extends \Dmorenof\SdkRuntime\DTO
+final class File extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

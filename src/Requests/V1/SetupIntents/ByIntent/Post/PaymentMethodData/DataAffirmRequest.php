@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\SetupIntents\ByIntent\Post\PaymentMethodData;
 /**
  * param
  */
-final class DataAffirmRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataAffirmRequest extends \SDKGenerator\Runtime\DTO
 {
 }

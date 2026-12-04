@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * online_acceptance
  */
-final class OnlineAcceptance extends \Dmorenof\SdkRuntime\DTO
+final class OnlineAcceptance extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ip_address' => [

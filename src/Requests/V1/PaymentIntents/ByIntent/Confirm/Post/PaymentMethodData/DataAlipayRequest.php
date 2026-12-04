@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\PaymentIntents\ByIntent\Confirm\Post\PaymentMeth
 /**
  * param
  */
-final class DataAlipayRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataAlipayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

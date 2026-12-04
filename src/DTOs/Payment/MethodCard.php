@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_card
  */
-final class MethodCard extends \Dmorenof\SdkRuntime\DTO
+final class MethodCard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'brand',

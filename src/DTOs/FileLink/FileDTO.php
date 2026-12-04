@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\FileLink;
 
-final class FileDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class FileDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\File::class];
     protected const array SELECTOR = [

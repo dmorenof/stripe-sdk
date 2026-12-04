@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_mobilepay
  */
-final class IntentPaymentMethodOptionsMobilepay extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsMobilepay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

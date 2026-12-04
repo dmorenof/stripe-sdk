@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Invoices\ByInvoice\UpdateLines\Post\LinesItem;
 
-final class LinesItemDiscountsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class LinesItemDiscountsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\LinesItemDiscountsRequest2Variant1Array\Request2Variant1Collection::class, \StripeSDK\Enums\LinesItemDiscountsRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

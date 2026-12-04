@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\AsDescribedRequest4Variant1;
 /**
  * service_not_as_described
  */
-final class Request4Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request4Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\AsDescribedRequest4Variant1\AdditionalDocumentationRequest $additional_documentation;
     public \StripeSDK\Requests\AsDescribedRequest4Variant1\CanceledAtRequest $canceled_at;

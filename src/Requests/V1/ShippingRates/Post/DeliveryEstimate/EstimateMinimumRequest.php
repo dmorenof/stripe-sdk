@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\ShippingRates\Post\DeliveryEstimate;
 /**
  * delivery_estimate_bound
  */
-final class EstimateMinimumRequest extends \Dmorenof\SdkRuntime\DTO
+final class EstimateMinimumRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'unit',

@@ -9,6 +9,6 @@ namespace StripeSDK\Requests\V1\PaymentMethods\Post;
  *
  * If this is a `mobilepay` PaymentMethod, this hash contains details about the MobilePay payment method.
  */
-final class PaymentMethodsMobilepayRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodsMobilepayRequest extends \SDKGenerator\Runtime\DTO
 {
 }

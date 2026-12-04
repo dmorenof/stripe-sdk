@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Capabilities\SamsungPayP
 /**
  * capability_param
  */
-final class PayPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $requested;
 

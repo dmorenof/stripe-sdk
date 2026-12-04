@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_revolut_pay
  */
-final class MethodOptionsRevolutPay extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsRevolutPay extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

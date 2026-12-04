@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\BySubscriptionExposedId\Post\PaymentSettings\PaymentMethodOptions;
 
-final class SepaDebitRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class SepaDebitRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\SepaDebitRequest2Variant1\Request2Variant1Request::class, \StripeSDK\Enums\SepaDebitRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

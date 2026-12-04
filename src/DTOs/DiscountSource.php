@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * DiscountSource
  */
-final class DiscountSource extends \Dmorenof\SdkRuntime\DTO
+final class DiscountSource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

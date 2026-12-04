@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * TransformQuantity
  */
-final class TransformQuantity extends \Dmorenof\SdkRuntime\DTO
+final class TransformQuantity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'divide_by',

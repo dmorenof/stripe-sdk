@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsClient
  */
-final class FlowsAmountDetailsClient extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsClient extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\FlowsAmountDetailsClientResourceTip $tip;
 

@@ -18,7 +18,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guides: [Sources API](https://docs.stripe.com/sources) and [Sources & Customers](https://docs.stripe.com/sources/customers).
  */
-final class Source extends \Dmorenof\SdkRuntime\DTO
+final class Source extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_secret',

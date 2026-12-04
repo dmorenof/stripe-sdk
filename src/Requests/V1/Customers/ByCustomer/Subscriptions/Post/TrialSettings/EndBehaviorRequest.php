@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post\TrialSet
 /**
  * end_behavior
  */
-final class EndBehaviorRequest extends \Dmorenof\SdkRuntime\DTO
+final class EndBehaviorRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Customers\ByCustomer\Subscriptions\Post\TrialSettings\EndBehavior\CycleAnchorEnum $billing_cycle_anchor;
     public \StripeSDK\Enums\V1\Customers\ByCustomer\Subscriptions\Post\TrialSettings\EndBehavior\PaymentMethodEnum $missing_payment_method;

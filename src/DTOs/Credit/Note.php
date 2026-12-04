@@ -11,7 +11,7 @@ namespace StripeSDK\DTOs\Credit;
  *
  * Related guide: [Credit notes](https://docs.stripe.com/billing/invoices/credit-notes)
  */
-final class Note extends \Dmorenof\SdkRuntime\DTO
+final class Note extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',
@@ -238,7 +238,7 @@ final class Note extends \Dmorenof\SdkRuntime\DTO
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
             'customer_account' => $value === null || is_string($value) ? $this->customer_account = $value : parent::assignMember($name, $value),
             'discount_amount' => is_int($value) ? $this->discount_amount = $value : parent::assignMember($name, $value),
-            'discount_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discount_amounts = new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
+            'discount_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->discount_amounts = new \StripeSDK\Collections\Credit\Note\DiscountAmountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\DiscountsResourceDiscountAmount::class)) : parent::assignMember($name, $value),
             'effective_at' => $value === null || is_int($value) ? $this->effective_at = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'livemode' => is_bool($value) ? $this->livemode = $value : parent::assignMember($name, $value),
@@ -249,16 +249,16 @@ final class Note extends \Dmorenof\SdkRuntime\DTO
             'pdf' => is_string($value) ? $this->pdf = $value : parent::assignMember($name, $value),
             'post_payment_amount' => is_int($value) ? $this->post_payment_amount = $value : parent::assignMember($name, $value),
             'pre_payment_amount' => is_int($value) ? $this->pre_payment_amount = $value : parent::assignMember($name, $value),
-            'pretax_credit_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pretax_credit_amounts = new \StripeSDK\Collections\Credit\Note\CreditAmountsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Credit\NotesPretaxCreditAmount::class)) : parent::assignMember($name, $value),
+            'pretax_credit_amounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pretax_credit_amounts = new \StripeSDK\Collections\Credit\Note\CreditAmountsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Credit\NotesPretaxCreditAmount::class)) : parent::assignMember($name, $value),
             'reason' => $value === null || is_string($value) ? $this->reason = $value === null ? null : \StripeSDK\Enums\Credit\Note\ReasonEnum::from($value) : parent::assignMember($name, $value),
-            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \StripeSDK\Collections\Credit\Note\RefundsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Credit\NoteRefund::class)) : parent::assignMember($name, $value),
+            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \StripeSDK\Collections\Credit\Note\RefundsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Credit\NoteRefund::class)) : parent::assignMember($name, $value),
             'shipping_cost' => $value === null || $value instanceof \stdClass ? $this->shipping_cost = $value === null ? null : new \StripeSDK\DTOs\InvoicesResource\ShippingCost($value) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \StripeSDK\Enums\Credit\Note\StatusEnum::from($value) : parent::assignMember($name, $value),
             'subtotal' => is_int($value) ? $this->subtotal = $value : parent::assignMember($name, $value),
             'subtotal_excluding_tax' => $value === null || is_int($value) ? $this->subtotal_excluding_tax = $value : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
             'total_excluding_tax' => $value === null || is_int($value) ? $this->total_excluding_tax = $value : parent::assignMember($name, $value),
-            'total_taxes' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_taxes = $value === null ? null : new \StripeSDK\Collections\Credit\Note\TotalTaxesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Billing\BillResourceInvoicingTaxesTax::class)) : parent::assignMember($name, $value),
+            'total_taxes' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->total_taxes = $value === null ? null : new \StripeSDK\Collections\Credit\Note\TotalTaxesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Billing\BillResourceInvoicingTaxesTax::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \StripeSDK\Enums\Credit\Note\TypeEnum::from($value) : parent::assignMember($name, $value),
             'voided_at' => $value === null || is_int($value) ? $this->voided_at = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

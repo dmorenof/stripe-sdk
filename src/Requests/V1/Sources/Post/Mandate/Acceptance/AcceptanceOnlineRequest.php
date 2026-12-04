@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Sources\Post\Mandate\Acceptance;
 /**
  * mandate_online_acceptance_params
  */
-final class AcceptanceOnlineRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptanceOnlineRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'user_agent' => [

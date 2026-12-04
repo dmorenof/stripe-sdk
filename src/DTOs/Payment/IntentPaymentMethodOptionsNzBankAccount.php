@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_intent_payment_method_options_nz_bank_account
  */
-final class IntentPaymentMethodOptionsNzBankAccount extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsNzBankAccount extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'target_date' => [

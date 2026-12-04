@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_payto
  */
-final class MethodPayto extends \Dmorenof\SdkRuntime\DTO
+final class MethodPayto extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'bsb_number' => [

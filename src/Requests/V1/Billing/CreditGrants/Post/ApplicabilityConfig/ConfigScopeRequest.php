@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Billing\CreditGrants\Post\ApplicabilityConfig;
 /**
  * scope_param
  */
-final class ConfigScopeRequest extends \Dmorenof\SdkRuntime\DTO
+final class ConfigScopeRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Billing\CreditGrants\Post\ApplicabilityConfig\Scope\PriceTypeEnum $price_type;
     public \StripeSDK\Collections\V1\Billing\CreditGrants\Post\ApplicabilityConfig\Scope\ScopePricesCollection $prices;

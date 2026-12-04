@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Invoices\CreatePreview\Post;
 /**
  * invoice_item_preview_params
  */
-final class InvoiceItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

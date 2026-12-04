@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Setup;
 /**
  * setup_intent_payment_method_options_pix
  */
-final class IntentPaymentMethodOptionsPix extends \Dmorenof\SdkRuntime\DTO
+final class IntentPaymentMethodOptionsPix extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodOptionsMandateOptionsPix $mandate_options;
 

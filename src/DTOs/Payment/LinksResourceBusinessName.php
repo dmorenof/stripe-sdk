@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourceBusinessName
  */
-final class LinksResourceBusinessName extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourceBusinessName extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

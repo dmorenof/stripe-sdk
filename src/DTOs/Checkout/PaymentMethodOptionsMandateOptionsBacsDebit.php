@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * checkout_payment_method_options_mandate_options_bacs_debit
  */
-final class PaymentMethodOptionsMandateOptionsBacsDebit extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsMandateOptionsBacsDebit extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference_prefix' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * refund_destination_details
  */
-final class RefundDestinationDetails extends \Dmorenof\SdkRuntime\DTO
+final class RefundDestinationDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

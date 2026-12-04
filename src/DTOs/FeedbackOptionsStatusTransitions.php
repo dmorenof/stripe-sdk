@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * FeedbackOptionsStatusTransitions
  */
-final class FeedbackOptionsStatusTransitions extends \Dmorenof\SdkRuntime\DTO
+final class FeedbackOptionsStatusTransitions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The time the feedback option was deactivated, if any. Measured in seconds since Unix epoch.

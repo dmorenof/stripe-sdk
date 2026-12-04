@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * subscription_payment_method_options_mandate_options_pix
  */
-final class PaymentMethodOptionsMandateOptionsPix extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsMandateOptionsPix extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'end_date' => [

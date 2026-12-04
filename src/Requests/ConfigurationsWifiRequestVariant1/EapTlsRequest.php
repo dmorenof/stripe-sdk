@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\ConfigurationsWifiRequestVariant1;
 /**
  * enterprise_tls_config
  */
-final class EapTlsRequest extends \Dmorenof\SdkRuntime\DTO
+final class EapTlsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_certificate_file',

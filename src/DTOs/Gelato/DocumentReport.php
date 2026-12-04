@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Gelato;
  *
  * Result from a document check
  */
-final class DocumentReport extends \Dmorenof\SdkRuntime\DTO
+final class DocumentReport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

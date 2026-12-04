@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Terminal\Readers\ByReader\SetReaderDisplay\Post\
 /**
  * line_item
  */
-final class LineItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LineItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

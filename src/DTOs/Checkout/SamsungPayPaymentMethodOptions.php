@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutSamsungPayPaymentMethodOptions
  */
-final class SamsungPayPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class SamsungPayPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

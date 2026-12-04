@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Charges\Post;
 
-final class ChargesCardRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class ChargesCardRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Requests\CardVariant1Request::class, 'string'];
     protected const array SELECTOR = [

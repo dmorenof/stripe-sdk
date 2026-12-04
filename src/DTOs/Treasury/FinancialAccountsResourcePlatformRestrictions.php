@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * Restrictions that a Connect Platform has placed on this FinancialAccount.
  */
-final class FinancialAccountsResourcePlatformRestrictions extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourcePlatformRestrictions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Restricts all inbound money movement.

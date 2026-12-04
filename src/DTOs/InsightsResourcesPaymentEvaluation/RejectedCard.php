@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\InsightsResourcesPaymentEvaluation;
  *
  * Details of an rejected card outcome attached to this payment evaluation.
  */
-final class RejectedCard extends \Dmorenof\SdkRuntime\DTO
+final class RejectedCard extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address_line1_check',

@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Tax\Registrations\Post\CountryOptions\Us;
 /**
  * gross_receipts_tax
  */
-final class ReceiptsTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReceiptsTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'jurisdiction',

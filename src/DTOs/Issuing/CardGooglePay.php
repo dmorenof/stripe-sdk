@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardGooglePay
  */
-final class CardGooglePay extends \Dmorenof\SdkRuntime\DTO
+final class CardGooglePay extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'eligible',

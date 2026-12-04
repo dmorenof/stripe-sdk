@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentMethodConfigResourcePaymentMethodProperties
  */
-final class MethodConfigResourcePaymentMethodProperties extends \Dmorenof\SdkRuntime\DTO
+final class MethodConfigResourcePaymentMethodProperties extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available',

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentFlowsAmountDetailsResourceLineItemsListResourceLineItemResourcePaymentMethodOptions
  */
-final class FlowsAmountDetailsResourceLineItemsListResourceLineItemResourcePaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class FlowsAmountDetailsResourceLineItemsListResourceLineItemResourcePaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\FlowsPrivatePaymentMethodsCardPaymentIntentAmountDetailsLineItemPaymentMethodOptions $card;
     public \StripeSDK\DTOs\Payment\FlowsPrivatePaymentMethodsCardPresentAmountDetailsLineItemPaymentMethodOptions $card_present;

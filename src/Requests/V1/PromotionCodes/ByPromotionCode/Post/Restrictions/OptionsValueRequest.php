@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PromotionCodes\ByPromotionCode\Post\Restrictions
 /**
  * currency_option
  */
-final class OptionsValueRequest extends \Dmorenof\SdkRuntime\DTO
+final class OptionsValueRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $minimum_amount;
 

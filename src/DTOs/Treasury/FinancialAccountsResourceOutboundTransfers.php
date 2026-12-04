@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\Treasury;
  *
  * OutboundTransfers contains outbound transfers features for a FinancialAccount.
  */
-final class FinancialAccountsResourceOutboundTransfers extends \Dmorenof\SdkRuntime\DTO
+final class FinancialAccountsResourceOutboundTransfers extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceOutboundAchToggleSettings $ach;
     public \StripeSDK\DTOs\Treasury\FinancialAccountsResourceToggleSettings $us_domestic_wire;

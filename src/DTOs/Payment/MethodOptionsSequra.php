@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * payment_method_options_sequra
  */
-final class MethodOptionsSequra extends \Dmorenof\SdkRuntime\DTO
+final class MethodOptionsSequra extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

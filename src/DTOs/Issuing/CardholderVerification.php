@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Issuing;
 /**
  * IssuingCardholderVerification
  */
-final class CardholderVerification extends \Dmorenof\SdkRuntime\DTO
+final class CardholderVerification extends \SDKGenerator\Runtime\DTO
 {
     /**
      * An identifying document, either a passport or local ID card.

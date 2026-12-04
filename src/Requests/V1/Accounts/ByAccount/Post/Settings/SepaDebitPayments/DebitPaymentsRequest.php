@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\SepaDebitPaymen
 /**
  * sepa_debit_payments_specs
  */
-final class DebitPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DebitPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $creditor_id;
 

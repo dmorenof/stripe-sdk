@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Accounts\ByAccount\Post\Settings\CardPayments;
 
-final class PrefixKanaRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class PrefixKanaRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\Enums\PrefixKanaRequest2Variant2\Request2Variant2Enum::class];
     protected const array SELECTOR = [

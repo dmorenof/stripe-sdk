@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Represents a cart to be displayed on the reader
  */
-final class Cart extends \Dmorenof\SdkRuntime\DTO
+final class Cart extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',
@@ -39,7 +39,7 @@ final class Cart extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'currency' => is_string($value) ? $this->currency = $value : parent::assignMember($name, $value),
-            'line_items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->line_items = new \StripeSDK\Collections\TerminalReaderReaderResource\Cart\LineItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\LineItem::class)) : parent::assignMember($name, $value),
+            'line_items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->line_items = new \StripeSDK\Collections\TerminalReaderReaderResource\Cart\LineItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\TerminalReaderReaderResource\LineItem::class)) : parent::assignMember($name, $value),
             'tax' => $value === null || is_int($value) ? $this->tax = $value : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

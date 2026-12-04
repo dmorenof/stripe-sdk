@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Account;
 /**
  * AccountCardIssuingSettings
  */
-final class CardIssuingSettings extends \Dmorenof\SdkRuntime\DTO
+final class CardIssuingSettings extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Card\IssuingAccountTermsOfService $tos_acceptance;
 

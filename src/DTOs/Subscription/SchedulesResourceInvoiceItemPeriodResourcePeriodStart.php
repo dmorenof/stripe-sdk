@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Subscription;
 /**
  * SubscriptionSchedulesResourceInvoiceItemPeriodResourcePeriodStart
  */
-final class SchedulesResourceInvoiceItemPeriodResourcePeriodStart extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesResourceInvoiceItemPeriodResourcePeriodStart extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

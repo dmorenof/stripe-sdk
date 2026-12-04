@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Gelato;
 /**
  * GelatoSessionPhoneOptions
  */
-final class SessionPhoneOptions extends \Dmorenof\SdkRuntime\DTO
+final class SessionPhoneOptions extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Request one time password verification of `provided_details.phone`.

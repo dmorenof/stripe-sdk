@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Source;
 /**
  * SourceMandateNotificationBacsDebitData
  */
-final class MandateNotificationBacsDebitData extends \Dmorenof\SdkRuntime\DTO
+final class MandateNotificationBacsDebitData extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'last4' => [

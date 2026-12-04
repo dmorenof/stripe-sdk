@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Tax\Transactions\CreateReversal\Post;
  *
  * The shipping cost to reverse.
  */
-final class ShippingCostRequest extends \Dmorenof\SdkRuntime\DTO
+final class ShippingCostRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

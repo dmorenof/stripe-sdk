@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Accounts\ByAccount\People\Post;
  *
  * Documents that may be submitted to satisfy various informational requests.
  */
-final class PeopleDocumentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PeopleDocumentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Accounts\ByAccount\People\Post\Documents\CompanyAuthorizationRequest $company_authorization;
     public \StripeSDK\Requests\V1\Accounts\ByAccount\People\Post\Documents\DocumentsPassportRequest $passport;

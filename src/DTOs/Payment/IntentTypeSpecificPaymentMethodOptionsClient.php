@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentIntentTypeSpecificPaymentMethodOptionsClient
  */
-final class IntentTypeSpecificPaymentMethodOptionsClient extends \Dmorenof\SdkRuntime\DTO
+final class IntentTypeSpecificPaymentMethodOptionsClient extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Controls when the funds will be captured from the customer's account.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1;
 
-final class PaymentLinks extends \Dmorenof\SdkRuntime\DTO
+final class PaymentLinks extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

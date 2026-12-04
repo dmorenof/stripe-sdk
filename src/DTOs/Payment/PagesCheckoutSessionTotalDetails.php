@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionTotalDetails
  */
-final class PagesCheckoutSessionTotalDetails extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionTotalDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount_discount',

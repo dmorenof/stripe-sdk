@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CardPresentRequest2Variant1;
 /**
  * routing_payment_method_options_param
  */
-final class CardPresentRequest2Variant1RoutingRequest extends \Dmorenof\SdkRuntime\DTO
+final class CardPresentRequest2Variant1RoutingRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\CardPresentRequest2Variant1\Routing\RequestedPriorityEnum $requested_priority;
 

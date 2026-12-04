@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\LegalEntity;
 /**
  * LegalEntityPersonVerification
  */
-final class PersonVerification extends \Dmorenof\SdkRuntime\DTO
+final class PersonVerification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

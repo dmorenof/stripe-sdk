@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\AccountSessions\Post\Components;
 /**
  * issuing_card_config_param
  */
-final class IssuingCardRequest extends \Dmorenof\SdkRuntime\DTO
+final class IssuingCardRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs;
  *
  * Processor information associated with this payment.
  */
-final class PaymentsPrimitivesPaymentRecordsResourceProcessorDetails extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPrimitivesPaymentRecordsResourceProcessorDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\ConfirmationTokensResource;
  *
  * Installment configuration for payments.
  */
-final class PaymentMethodOptionsResourceCardResourceInstallment extends \Dmorenof\SdkRuntime\DTO
+final class PaymentMethodOptionsResourceCardResourceInstallment extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\DTOs\Payment\MethodDetailsCardInstallmentsPlan $plan;
 

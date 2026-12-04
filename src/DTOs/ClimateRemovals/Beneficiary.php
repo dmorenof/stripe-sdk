@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ClimateRemovals;
 /**
  * ClimateRemovalsBeneficiary
  */
-final class Beneficiary extends \Dmorenof\SdkRuntime\DTO
+final class Beneficiary extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'public_name',

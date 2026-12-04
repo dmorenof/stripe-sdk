@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\CurrencyOptionsRequestVariant1Value;
 /**
  * tier
  */
-final class CurrencyOptionsRequestVariant1ValueTiersRequest extends \Dmorenof\SdkRuntime\DTO
+final class CurrencyOptionsRequestVariant1ValueTiersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'up_to',

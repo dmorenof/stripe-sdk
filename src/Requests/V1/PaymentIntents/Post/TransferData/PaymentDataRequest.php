@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\PaymentIntents\Post\TransferData;
 /**
  * transfer_data_payment_data_params
  */
-final class PaymentDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

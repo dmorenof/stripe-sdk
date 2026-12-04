@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ProductMarketingFeature
  */
-final class ProductMarketingFeature extends \Dmorenof\SdkRuntime\DTO
+final class ProductMarketingFeature extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs;
 /**
  * ApplePayDomain
  */
-final class ApplePayDomain extends \Dmorenof\SdkRuntime\DTO
+final class ApplePayDomain extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

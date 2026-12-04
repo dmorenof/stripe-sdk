@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TaxProduct;
  *
  * Tax details contains information about the data that was used to calculate taxes.
  */
-final class TaxDetailsResourceTaxDetails extends \Dmorenof\SdkRuntime\DTO
+final class TaxDetailsResourceTaxDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'performance_location' => [

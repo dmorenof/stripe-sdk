@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\ConnectEmbedded;
 /**
  * ConnectEmbeddedAccountFeaturesClaim
  */
-final class AccountFeaturesClaim extends \Dmorenof\SdkRuntime\DTO
+final class AccountFeaturesClaim extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'disable_stripe_user_authentication',

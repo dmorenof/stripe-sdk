@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\TaxProduct;
 /**
  * TaxProductResourceTaxTransactionResourceReversal
  */
-final class ResourceTaxTransactionResourceReversal extends \Dmorenof\SdkRuntime\DTO
+final class ResourceTaxTransactionResourceReversal extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'original_transaction' => [

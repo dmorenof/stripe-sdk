@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\DTOs\Billing\CreditBalanceTransaction;
 
-final class CreditGrantDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class CreditGrantDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', \StripeSDK\DTOs\Billing\CreditGrant::class];
     protected const array SELECTOR = [

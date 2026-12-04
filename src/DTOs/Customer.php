@@ -10,7 +10,7 @@ namespace StripeSDK\DTOs;
  * This object represents a customer of your business. Use it to [create recurring charges](https://docs.stripe.com/invoicing/customer), [save payment](https://docs.stripe.com/payments/save-during-payment) and contact information,
  * and track payments that belong to the same customer.
  */
-final class Customer extends \Dmorenof\SdkRuntime\DTO
+final class Customer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

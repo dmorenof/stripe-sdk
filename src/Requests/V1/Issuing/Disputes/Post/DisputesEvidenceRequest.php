@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Disputes\Post;
  *
  * Evidence provided for the dispute.
  */
-final class DisputesEvidenceRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisputesEvidenceRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Requests\V1\Issuing\Disputes\Post\Evidence\EvidenceCanceledRequest $canceled;
     public \StripeSDK\Requests\V1\Issuing\Disputes\Post\Evidence\EvidenceDuplicateRequest $duplicate;

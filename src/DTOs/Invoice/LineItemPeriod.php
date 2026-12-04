@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * InvoiceLineItemPeriod
  */
-final class LineItemPeriod extends \Dmorenof\SdkRuntime\DTO
+final class LineItemPeriod extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end',

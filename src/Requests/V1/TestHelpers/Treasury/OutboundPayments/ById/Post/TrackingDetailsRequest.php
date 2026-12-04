@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Treasury\OutboundPayments\ById\Post;
  *
  * Details about network-specific tracking information.
  */
-final class TrackingDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrackingDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

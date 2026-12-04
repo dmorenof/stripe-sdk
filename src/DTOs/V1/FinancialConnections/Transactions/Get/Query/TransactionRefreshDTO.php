@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\V1\FinancialConnections\Transactions\Get\Query;
 /**
  * transaction_refresh_params
  */
-final class TransactionRefreshDTO extends \Dmorenof\SdkRuntime\DTO
+final class TransactionRefreshDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'after',

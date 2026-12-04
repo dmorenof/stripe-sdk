@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentLinksResourcePaymentIntentData
  */
-final class LinksResourcePaymentIntentData extends \Dmorenof\SdkRuntime\DTO
+final class LinksResourcePaymentIntentData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'metadata',

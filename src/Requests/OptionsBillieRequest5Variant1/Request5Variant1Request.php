@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\OptionsBillieRequest5Variant1;
 /**
  * payment_method_options_param
  */
-final class Request5Variant1Request extends \Dmorenof\SdkRuntime\DTO
+final class Request5Variant1Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

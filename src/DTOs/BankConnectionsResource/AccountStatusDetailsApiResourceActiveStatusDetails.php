@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\BankConnectionsResource;
 /**
  * BankConnectionsResourceAccountStatusDetailsAPIResourceActiveStatusDetails
  */
-final class AccountStatusDetailsApiResourceActiveStatusDetails extends \Dmorenof\SdkRuntime\DTO
+final class AccountStatusDetailsApiResourceActiveStatusDetails extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

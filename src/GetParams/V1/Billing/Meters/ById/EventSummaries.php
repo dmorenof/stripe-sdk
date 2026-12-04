@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\GetParams\V1\Billing\Meters\ById;
 
-final class EventSummaries extends \Dmorenof\SdkRuntime\DTO
+final class EventSummaries extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

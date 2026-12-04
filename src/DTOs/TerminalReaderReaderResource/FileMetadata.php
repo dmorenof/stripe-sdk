@@ -9,7 +9,7 @@ namespace StripeSDK\DTOs\TerminalReaderReaderResource;
  *
  * Metadata of an uploaded file
  */
-final class FileMetadata extends \Dmorenof\SdkRuntime\DTO
+final class FileMetadata extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

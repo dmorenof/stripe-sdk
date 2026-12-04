@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\CreditNotes\Post;
 /**
  * credit_note_refund_params
  */
-final class CreditNotesRefundsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreditNotesRefundsRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $amount_refunded;
     public \StripeSDK\Requests\V1\CreditNotes\Post\RefundsItem\RecordRefundRequest $payment_record_refund;

@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Subscriptions\BySubscriptionExposedId\Post;
  *
  * Details about why this subscription was cancelled
  */
-final class CancellationDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CancellationDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'feedback_option' => [

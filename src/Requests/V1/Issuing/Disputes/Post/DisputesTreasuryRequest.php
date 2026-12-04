@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Issuing\Disputes\Post;
  *
  * Params for disputes related to Treasury FinancialAccounts
  */
-final class DisputesTreasuryRequest extends \Dmorenof\SdkRuntime\DTO
+final class DisputesTreasuryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'received_debit',

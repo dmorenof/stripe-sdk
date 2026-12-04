@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\Customers\ByCustomer\Subscriptions\Post;
  *
  * All invoices will be billed using the specified settings.
  */
-final class InvoiceSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class InvoiceSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

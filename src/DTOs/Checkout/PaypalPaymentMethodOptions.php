@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Checkout;
 /**
  * CheckoutPaypalPaymentMethodOptions
  */
-final class PaypalPaymentMethodOptions extends \Dmorenof\SdkRuntime\DTO
+final class PaypalPaymentMethodOptions extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'preferred_locale' => [

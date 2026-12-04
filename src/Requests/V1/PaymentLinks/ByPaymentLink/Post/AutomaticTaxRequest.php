@@ -9,7 +9,7 @@ namespace StripeSDK\Requests\V1\PaymentLinks\ByPaymentLink\Post;
  *
  * Configuration for automatic tax collection.
  */
-final class AutomaticTaxRequest extends \Dmorenof\SdkRuntime\DTO
+final class AutomaticTaxRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

@@ -7,6 +7,6 @@ namespace StripeSDK\Requests\V1\TestHelpers\ConfirmationTokens\Post\PaymentMetho
 /**
  * param
  */
-final class DataBizumRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataBizumRequest extends \SDKGenerator\Runtime\DTO
 {
 }

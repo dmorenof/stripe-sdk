@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Invoice;
 /**
  * InvoiceSettingCustomerSetting
  */
-final class SettingCustomerSetting extends \Dmorenof\SdkRuntime\DTO
+final class SettingCustomerSetting extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'footer' => [
@@ -40,7 +40,7 @@ final class SettingCustomerSetting extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'custom_fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->custom_fields = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\SettingCustomField::class)) : parent::assignMember($name, $value),
+            'custom_fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->custom_fields = $value === null ? null : new \StripeSDK\Collections\Invoice\CustomFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \StripeSDK\DTOs\Invoice\SettingCustomField::class)) : parent::assignMember($name, $value),
             'footer' => $value === null || is_string($value) ? $this->footer = $value : parent::assignMember($name, $value),
             'rendering_options' => $value === null || $value instanceof \stdClass ? $this->rendering_options = $value === null ? null : new \StripeSDK\DTOs\Invoice\SettingCustomerRenderingOptions($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

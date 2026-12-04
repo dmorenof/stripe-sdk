@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace StripeSDK\Requests\V1\Invoices\ByInvoice\UpdateLines\Post\LinesItem;
 
-final class TaxAmountsRequest extends \Dmorenof\SdkRuntime\AnyOf
+final class TaxAmountsRequest extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = [\StripeSDK\Collections\TaxAmountsRequest4Variant1Array\Request4Variant1Collection::class, \StripeSDK\Enums\TaxAmountsRequest4Variant2\Request4Variant2Enum::class];
     protected const array SELECTOR = [

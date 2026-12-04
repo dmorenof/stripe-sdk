@@ -7,7 +7,7 @@ namespace StripeSDK\Requests\V1\TestHelpers\Issuing\Authorizations\Post\Verifica
 /**
  * three_d_secure_specs
  */
-final class DSecureRequest extends \Dmorenof\SdkRuntime\DTO
+final class DSecureRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'result',

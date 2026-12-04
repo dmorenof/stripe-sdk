@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\DeletedRadar;
 /**
  * RadarListDeletedListItem
  */
-final class ValueListItem extends \Dmorenof\SdkRuntime\DTO
+final class ValueListItem extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'deleted',

@@ -11,7 +11,7 @@ namespace StripeSDK\Requests\V1\Checkout\Sessions\Post;
  *
  * For specific permissions, please refer to their dedicated subsections, such as `permissions.update_shipping_details`.
  */
-final class SessionsPermissionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SessionsPermissionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \StripeSDK\Enums\V1\Checkout\Sessions\Post\Permissions\ShippingDetailsEnum $update_shipping_details;
 

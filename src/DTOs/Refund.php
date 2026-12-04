@@ -13,7 +13,7 @@ namespace StripeSDK\DTOs;
  *
  * Related guide: [Refunds](https://docs.stripe.com/refunds)
  */
-final class Refund extends \Dmorenof\SdkRuntime\DTO
+final class Refund extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

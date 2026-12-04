@@ -7,7 +7,7 @@ namespace StripeSDK\DTOs\Payment;
 /**
  * PaymentPagesCheckoutSessionBrandingSettingsLogo
  */
-final class PagesCheckoutSessionBrandingSettingsLogo extends \Dmorenof\SdkRuntime\DTO
+final class PagesCheckoutSessionBrandingSettingsLogo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',
